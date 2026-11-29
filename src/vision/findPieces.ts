@@ -33,6 +33,7 @@ export const findPieces = ({ model, video, setText, setFps, setOrientation, setR
   // opponent's moves come from Lichess, through the store (see below). Record mode times each move, for the PGN.
   const recorder = createRecorder({
     model, video, start: initial.game.start, timed: mode === "record", play: mode === "play",
+    color: (mode === "play") ? initial.playColor : null,
     onUpdate: (game: Game) => {
       useStore.setState({ game });
     },
@@ -49,11 +50,16 @@ export const findPieces = ({ model, video, setText, setFps, setOrientation, setR
   recorder.setGame(initial.game);
 
   let trackerResets: number = initial.trackerResets;
+  let playColor = initial.playColor;
   const unsubscribe = useStore.subscribe((state) => {
     // A reset (upload mode) starts the tracker afresh, as its beliefs about the board no longer hold
     if (state.trackerResets !== trackerResets) {
       trackerResets = state.trackerResets;
       recorder.reset(state.game.start);
+    }
+    if ((mode === "play") && (state.playColor !== playColor)) {
+      playColor = state.playColor;
+      recorder.setColor(playColor);
     }
     // Does nothing for the recorder's own moves, which the store already has
     recorder.setGame(state.game);
