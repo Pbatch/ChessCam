@@ -53,7 +53,7 @@ const storage: PersistStorage<SavedState> = {
 export const useStore = create<RootState>()(persist(
   (): RootState => ({
     game: initialGame, clock: null, user: initialUser, engineChoice: null, detecting: false, errors: [], analysis: null,
-    trackerResets: 0
+    trackerResets: 0, playColor: null
   }),
   {
     name: storageKey,

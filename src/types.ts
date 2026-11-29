@@ -1,4 +1,4 @@
-import type { CornerName, Game, Model, Roi } from "@chesscam/recorder";
+import type { Color, CornerName, Game, Model, Roi } from "@chesscam/recorder";
 import type { Analysis } from "./engine/stockfish";
 interface Study {
   id: string,
@@ -52,7 +52,9 @@ interface RootState {
   // doesn't jump back to even
   analysis: Analysis | null,
   // Counts the times the tracker was reset, so detection knows to start a new one
-  trackerResets: number
+  trackerResets: number,
+  // The side the user plays in play mode, so PlayTracker ignores moves on the opponent's turn
+  playColor: Color | null
 }
 
 type Mode = "record" | "upload" | "broadcast" | "play";

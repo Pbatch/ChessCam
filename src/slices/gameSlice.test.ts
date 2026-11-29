@@ -87,6 +87,20 @@ describe("gameSync", () => {
     expect(getGame().moves).toBe("1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. O-O");
   });
 
+  it("marks fromOpponent when Lichess confirms an opponent move already in local state", () => {
+    setGame(makeGame("1. e4"));
+    // User is Black, so after 1. e4 it is Black's turn: must still update with fromOpponent: true
+    gameSync(makeGame().start, ["e2e4"], "black");
+    expect(getGame()).toMatchObject({ moves: "1. e4", fromOpponent: true });
+  });
+
+  it("does not overwrite fromOpponent when Lichess echoes our own move", () => {
+    setGame(makeGame("1. e4"));
+    // User is White, so after 1. e4 it is Black's turn: keep fromOpponent: false
+    gameSync(makeGame().start, ["e2e4"], "white");
+    expect(getGame()).toMatchObject({ moves: "1. e4", fromOpponent: false });
+  });
+
   it("refuses a move that is illegal from the start position", () => {
     expect(() => gameSync(start, ["e2e4"])).toThrow("illegal");
     expect(getGame()).toEqual(makeGame());

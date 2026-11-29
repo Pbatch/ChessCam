@@ -10,7 +10,7 @@ import { describeLichessError, isTransientError, LichessError, lichessPlayMove, 
 import { errorClear, errorShow } from "../../slices/errorSlice";
 import type { BoardStreamEvent } from "../../api/lichess";
 import type { Color } from "@chesscam/recorder";
-import { gameSync, useGame } from "../../slices/gameSlice";
+import { gameSync, playColorSet, useGame } from "../../slices/gameSlice";
 import { clockSet } from "../../slices/clockSlice";
 import GamesButton from "./gamesButton";
 import { START_FEN } from "../../utils/constants";
@@ -155,6 +155,13 @@ const PlaySidebar = ({ camera,
   useEffect(() => {
     setGameSelected(gameId !== undefined);
   }, [gameId, setGameSelected]);
+
+  useEffect(() => {
+    playColorSet(color ?? null);
+    return () => {
+      playColorSet(null);
+    };
+  }, [color]);
 
   return (
     // The board and clock always show, so pausing detection moves nothing. Detection is controlled from the bar

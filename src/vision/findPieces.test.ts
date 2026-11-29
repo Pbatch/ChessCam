@@ -1,13 +1,14 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { GameChange, Model, RecorderOptions } from "@chesscam/recorder";
+import type { Color, GameChange, Model, RecorderOptions } from "@chesscam/recorder";
 import { useStore } from "../store";
-import { gameReset, gameSync, trackerReset } from "../slices/gameSlice";
+import { gameReset, gameSync, playColorSet, trackerReset } from "../slices/gameSlice";
 import { makeGame } from "../test/helpers";
 
 // A recorder that only records what it is asked, so the bridge to the store can be checked without a model
 const fake = vi.hoisted(() => ({
   options: null as RecorderOptions | null,
   setGame: [] as GameChange[],
+  setColor: [] as (Color | null)[],
   reset: [] as (string | undefined)[],
   destroyed: false
 }));
@@ -18,6 +19,7 @@ vi.mock("@chesscam/recorder", async (importOriginal) => ({
     fake.options = options;
     return {
       setGame: (change: GameChange) => fake.setGame.push(change),
+      setColor: (color: Color | null) => fake.setColor.push(color),
       reset: (start?: string) => fake.reset.push(start),
       destroy: () => {
         fake.destroyed = true;
@@ -41,7 +43,7 @@ const lastSetGame = () => fake.setGame[fake.setGame.length - 1];
 
 beforeEach(() => {
   useStore.setState(useStore.getInitialState(), true);
-  Object.assign(fake, { options: null, setGame: [], reset: [], destroyed: false });
+  Object.assign(fake, { options: null, setGame: [], setColor: [], reset: [], destroyed: false });
 });
 
 afterEach(() => {
@@ -87,6 +89,14 @@ describe("findPieces", () => {
     start("upload");
     trackerReset();
     expect(fake.reset).toEqual([makeGame().start]);
+  });
+
+  it("passes playColor changes to the recorder in play mode", () => {
+    start("play");
+    playColorSet("black");
+    expect(fake.setColor).toEqual(["black"]);
+    playColorSet(null);
+    expect(fake.setColor).toEqual(["black", null]);
   });
 
   it("stops listening to the store once stopped", () => {

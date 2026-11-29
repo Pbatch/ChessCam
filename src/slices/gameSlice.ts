@@ -1,6 +1,6 @@
 import { useStore, initialGame } from '../store';
 import type { Game } from '../types';
-import { GameBoard, makeBoard, makePgn, makeUpdatePayload } from '@chesscam/recorder';
+import { type Color, GameBoard, makeBoard, makePgn, makeUpdatePayload } from '@chesscam/recorder';
 
 const setGame = (update: (game: Game) => Game) => {
   useStore.setState((state) => ({ game: update(state.game) }));
@@ -28,9 +28,14 @@ export const newGame = () => {
   }));
 }
 
+// Sets the side the user plays in play mode, or null outside a game
+export const playColorSet = (playColor: Color | null) => {
+  useStore.setState({ playColor });
+}
+
 // Brings the game in line with Lichess's, from its start position and UCI moves. Lichess is the truth,
 // except for moves it has not seen yet, which are ours still being sent.
-export const gameSync = (start: string, uciMoves: string[]) => {
+export const gameSync = (start: string, uciMoves: string[], color: Color | null = useStore.getState().playColor) => {
   const board = new GameBoard(start);
   for (const move of uciMoves) {
     if (board.playUci(move) === null) {
@@ -41,7 +46,11 @@ export const gameSync = (start: string, uciMoves: string[]) => {
   const game: Game = useStore.getState().game;
   if (game.start === start) {
     const local = makeBoard(game).history;
-    const ahead: boolean = (local.length >= board.history.length) &&
+    // If local matched the opponent's move without fromOpponent (e.g. detected before Lichess), still sync it so
+    // PlayTracker restarts for the user's turn instead of staying stuck on #done.
+    const needsRestart: boolean = (local.length === board.history.length) && !game.fromOpponent &&
+      (color !== null) && (board.position.turn === color);
+    const ahead: boolean = !needsRestart && (local.length >= board.history.length) &&
       board.history.every(({ san }, index) => local[index].san === san);
     if (ahead) {
       return;
