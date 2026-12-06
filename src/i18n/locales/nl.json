@@ -310,7 +310,7 @@
     },
     "licences": {
       "question": "Welke licenties gelden voor het model voor bordherkenning?",
-      "answer": "Het model is een ChessQueries-model met een MobileNetV4-encoder, gepubliceerd op <hf>Hugging Face</hf>. De gewichten zijn beschikbaar onder de <polyform>PolyForm Noncommercial License 1.0.0</polyform>. Zie de <notice>NOTICE</notice> voor details."
+      "answer": "Het model is een MobileNetV4-encoder met een eigen transformer-decoder, gepubliceerd op <hf>Hugging Face</hf>. De gewichten zijn beschikbaar onder de <license>MIT-licentie</license>. Zie de <notice>NOTICE</notice> voor details."
     },
     "openSource": {
       "question": "Is ChessCam open source?",

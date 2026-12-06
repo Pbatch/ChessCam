@@ -310,7 +310,7 @@
     },
     "licences": {
       "question": "Welche Lizenzen gelten für das Modell zur Bretterkennung?",
-      "answer": "Das Modell ist ein ChessQueries-Modell mit einem MobileNetV4-Encoder und ist auf <hf>Hugging Face</hf> veröffentlicht. Seine Gewichte sind unter der <polyform>PolyForm Noncommercial License 1.0.0</polyform> verfügbar. Details stehen in der <notice>NOTICE</notice>."
+      "answer": "Das Modell besteht aus einem MobileNetV4-Encoder und einem eigenen Transformer-Decoder und ist auf <hf>Hugging Face</hf> veröffentlicht. Seine Gewichte sind unter der <license>MIT-Lizenz</license> verfügbar. Details stehen in der <notice>NOTICE</notice>."
     },
     "openSource": {
       "question": "Ist ChessCam Open Source?",
