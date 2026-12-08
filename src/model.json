@@ -1,6 +1,6 @@
 {
   "repo": "PBatch23888/chesscam-mobilenetv4",
-  "commit": "4bb817234eef6fcfda2badce469cde5ba8b8f709",
-  "file": "chesscam-mobilenetv4-320-v4-cal-fp16.tflite",
-  "sha256": "8126fcd7b932ec2cb39d245963919c799e150344234130f801c848a93401ad2e"
+  "commit": "32f77664af84a98363d0b6e9988ebb3535fe59c2",
+  "file": "chesscam-mobilenetv4-320-v5-cal-fp16.tflite",
+  "sha256": "3cff3a3fb69d2143551b17987d9cfbed1716346e3dc3cbd4973644010e9adf3d"
 }
