@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 
-// Detection speed over the video's top-right corner, clear of a corner marker when one is there
+// Detection speed over the video's top-right corner
 const FpsDisplay = ({ fps }: { fps: number | null }) => {
   const { t } = useTranslation();
   if (fps === null) {

@@ -217,7 +217,7 @@
       "step1": "Postaw telefon lub kamerę na statywie z boku szachownicy, w poziomie.",
       "step2": "Upewnij się, że statyw stoi stabilnie, a kamera widzi całą szachownicę.",
       "step3": "Upewnij się, że najwyższa bierka (król lub hetman) nadal mieści się w kadrze, gdy stoi na polu najdalej od kamery.",
-      "step4": "Jeśli szachownica jest w kadrze mała, dotknij <b>Zaznacz obszar</b> i przeciągnij wokół niej ramkę.",
+      "step4": "ChessCam sam znajduje szachownicę. Gdy ją znajdzie, reszta wideo zostaje przyciemniona.",
       "step5": "ChessCam oddala obraz kamery najbardziej, jak się da. Aby użyć innej kamery, wybierz ją z menu <b>Urządzenie</b>.",
       "halfZoom": "Ustawienie z zoomem 0,5x",
       "halfZoomCaption": "Moje ustawienie z zoomem 0,5x",
@@ -226,7 +226,7 @@
     },
     "moving": {
       "question": "Czy aplikacja zadziała, jeśli szachownica lub kamera przesuną się w trakcie partii?",
-      "answer": "Tak, o ile cała szachownica pozostaje w obszarze. Jeśli nie zaznaczono obszaru, cała szachownica musi pozostać w kadrze."
+      "answer": "Tak. Jeśli szachownica lub kamera się poruszy, ChessCam znajdzie szachownicę ponownie. Podczas szukania ruchy nie są odczytywane, więc trzymaj całą szachownicę w kadrze."
     },
     "power": {
       "question": "Jak wydajne musi być moje urządzenie?",
@@ -243,9 +243,8 @@
       "question": "Jak przesłać partię?",
       "step1": "Dotknij <b>Prześlij</b> na stronie głównej albo przejdź od razu do <upload>https://www.chesscam.net/upload</upload>.",
       "step2": "Dotknij <b>Wybierz wideo</b> i wybierz nagranie partii. Pliki MP4 (H.264/AAC) i WebM działają w większości przeglądarek.",
-      "step3": "Jeśli szachownica jest na wideo mała, dotknij <b>Zaznacz obszar</b> i przeciągnij wokół niej ramkę.",
-      "step4": "Naciśnij przycisk odtwarzania nad wideo lub klawisz <b>K</b>, aby zacząć rozpoznawać ruchy.",
-      "speed": "Przycisk prędkości nad wideo przełącza między 1x, 2x i 4x. 1x jest najdokładniejsze.",
+      "step3": "Naciśnij przycisk odtwarzania nad wideo lub klawisz <b>K</b>, aby zacząć rozpoznawać ruchy.",
+      "speed": "Przycisk prędkości nad wideo przełącza między 1x, 2x i 4x.",
       "seek": "Użyj paska przewijania lub strzałek, aby przeskakiwać w wideo. Przeskakiwanie wstrzymuje wideo, więc możesz sprawdzić szachownicę przed kontynuacją. Przycisk z gumką przywraca partię do pozycji początkowej.",
       "eval": "Pasek obok wideo pokazuje ocenę pozycji przez Stockfisha. Jest włączony po otwarciu trybu Prześlij i wyłączony po otwarciu trybów Nagrywaj i Transmituj, bo gracze przy szachownicy mogliby go widzieć. Przełączysz go opcją <b>Ocena silnika</b> w menu w prawym górnym rogu. Nigdy nie jest wyświetlany podczas gry na Lichess."
     },
@@ -276,10 +275,6 @@
       "white": "<b>Wykryj (ruch białych)</b>: odczytuje pozycję z kamery, z białymi na posunięciu.",
       "black": "<b>Wykryj (ruch czarnych)</b>: odczytuje pozycję z kamery, z czarnymi na posunięciu.",
       "check": "Po wykryciu sprawdź szachownicę w panelu bocznym, bo źle odczytana bierka uniemożliwi rozpoznanie kolejnych ruchów."
-    },
-    "corners": {
-      "question": "Co oznaczają etykiety w rogach wideo?",
-      "answer": "Podczas rozpoznawania ruchów aplikacja oznacza każdy róg obszaru (lub całego wideo, jeśli nie zaznaczono obszaru) polem, które według niej tam jest: a1, a8, h1 lub h8. Jeśli etykiety są błędne, ruchy będą źle odczytywane. Najczęściej zdarza się to, gdy szachownica jest ustawiona pod kątem około 45 stopni do kamery, więc obróć szachownicę lub kamerę, aż jej krawędzie będą bliżej krawędzi wideo."
     },
     "save": {
       "question": "Jak zapisać partię?",

@@ -217,7 +217,7 @@
       "step1": "Metti il telefono o la fotocamera su un supporto a lato della scacchiera, in orizzontale.",
       "step2": "Assicurati che il supporto sia stabile e che la fotocamera veda tutta la scacchiera.",
       "step3": "Assicurati che il pezzo più alto (il re o la donna) resti inquadrato quando è sulla casa più lontana dalla fotocamera.",
-      "step4": "Se la scacchiera è piccola nell'inquadratura, tocca <b>Disegna area</b> e trascina un riquadro intorno a essa.",
+      "step4": "ChessCam trova la scacchiera da sola. Una volta trovata, il resto del video viene oscurato.",
       "step5": "ChessCam riduce lo zoom della fotocamera il più possibile. Per usare un'altra fotocamera, sceglila dal menu <b>Dispositivo</b>.",
       "halfZoom": "Configurazione con zoom 0,5x",
       "halfZoomCaption": "La mia configurazione con zoom 0,5x",
@@ -226,7 +226,7 @@
     },
     "moving": {
       "question": "L'app funziona se la scacchiera o la fotocamera si spostano durante la partita?",
-      "answer": "Sì, purché tutta la scacchiera resti dentro l'area. Se non hai disegnato un'area, tutta la scacchiera deve restare inquadrata."
+      "answer": "Sì. Se la scacchiera o la fotocamera si spostano, ChessCam ritrova la scacchiera. Mentre la cerca non legge mosse, quindi tieni tutta la scacchiera inquadrata."
     },
     "power": {
       "question": "Quanto deve essere potente il mio dispositivo?",
@@ -243,9 +243,8 @@
       "question": "Come carico una partita?",
       "step1": "Tocca <b>Carica</b> nella pagina iniziale, oppure vai direttamente su <upload>https://www.chesscam.net/upload</upload>.",
       "step2": "Tocca <b>Scegli video</b> e seleziona un video della partita. I file MP4 (H.264/AAC) e WebM funzionano nella maggior parte dei browser.",
-      "step3": "Se la scacchiera è piccola nel video, tocca <b>Disegna area</b> e trascina un riquadro intorno a essa.",
-      "step4": "Premi il pulsante di riproduzione sopra il video, o il tasto <b>K</b>, per iniziare a rilevare le mosse.",
-      "speed": "Il pulsante della velocità sopra il video passa tra 1x, 2x e 4x. 1x è la più precisa.",
+      "step3": "Premi il pulsante di riproduzione sopra il video, o il tasto <b>K</b>, per iniziare a rilevare le mosse.",
+      "speed": "Il pulsante della velocità sopra il video passa tra 1x, 2x e 4x.",
       "seek": "Usa la barra di avanzamento o i tasti freccia per spostarti nel video. Spostarsi mette in pausa il video, così puoi controllare la scacchiera prima di continuare. Il pulsante con la gomma riporta la partita alla posizione iniziale.",
       "eval": "La barra accanto al video mostra la valutazione della posizione di Stockfish. È attiva quando apri Carica, e spenta quando apri Registra o Trasmetti, perché i giocatori alla scacchiera potrebbero vederla. Cambiala con <b>Valutazione del motore</b> nel menu in alto a destra. Non compare mai quando giochi su Lichess."
     },
@@ -276,10 +275,6 @@
       "white": "<b>Rileva (muove il Bianco)</b>: legge la posizione dalla fotocamera, con il Bianco al tratto.",
       "black": "<b>Rileva (muove il Nero)</b>: legge la posizione dalla fotocamera, con il Nero al tratto.",
       "check": "Controlla la scacchiera nella barra laterale dopo il rilevamento, perché un pezzo letto male impedirà di riconoscere le mosse successive."
-    },
-    "corners": {
-      "question": "Cosa sono le etichette negli angoli del video?",
-      "answer": "Mentre l'app rileva le mosse, etichetta ogni angolo dell'area (o dell'intero video, se non hai disegnato un'area) con la casa che pensa ci sia: a1, a8, h1 o h8. Se le etichette sono sbagliate, le mosse verranno lette male. Succede soprattutto quando la scacchiera è a circa 45 gradi rispetto alla fotocamera, quindi ruota la scacchiera o la fotocamera finché i suoi bordi non sono più vicini ai bordi del video."
     },
     "save": {
       "question": "Come salvo la mia partita?",

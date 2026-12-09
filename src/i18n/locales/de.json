@@ -217,7 +217,7 @@
       "step1": "Stell dein Handy oder deine Kamera im Querformat auf eine Halterung neben dem Brett.",
       "step2": "Achte darauf, dass die Halterung stabil steht und die Kamera das ganze Brett sieht.",
       "step3": "Achte darauf, dass die höchste Figur (König oder Dame) noch im Bild ist, wenn sie auf dem Feld steht, das am weitesten von der Kamera entfernt ist.",
-      "step4": "Wenn das Brett im Bild klein ist, tippe auf <b>Bereich zeichnen</b> und zieh einen Rahmen darum.",
+      "step4": "ChessCam findet das Brett von selbst. Sobald es gefunden ist, wird der Rest des Videos abgedunkelt.",
       "step5": "ChessCam zoomt die Kamera so weit wie möglich heraus. Um eine andere Kamera zu verwenden, wähle sie im Menü <b>Gerät</b>.",
       "halfZoom": "Aufbau mit 0,5x-Zoom",
       "halfZoomCaption": "Mein Aufbau mit 0,5x-Zoom",
@@ -226,7 +226,7 @@
     },
     "moving": {
       "question": "Funktioniert die App, wenn sich das Brett oder die Kamera zwischendurch bewegen?",
-      "answer": "Ja, solange das ganze Brett innerhalb des Bereichs bleibt. Wenn du keinen Bereich gezeichnet hast, muss das ganze Brett im Bild bleiben."
+      "answer": "Ja. Wenn sich das Brett oder die Kamera bewegt, findet ChessCam das Brett erneut. Während der Suche werden keine Züge erkannt, also halte das ganze Brett im Bild."
     },
     "power": {
       "question": "Wie leistungsstark muss mein Gerät sein?",
@@ -243,9 +243,8 @@
       "question": "Wie lade ich eine Partie hoch?",
       "step1": "Tippe auf der Startseite auf <b>Hochladen</b> oder geh direkt zu <upload>https://www.chesscam.net/upload</upload>.",
       "step2": "Tippe auf <b>Video wählen</b> und wähle ein Video der Partie. MP4- (H.264/AAC) und WebM-Dateien funktionieren in den meisten Browsern.",
-      "step3": "Wenn das Brett im Video klein ist, tippe auf <b>Bereich zeichnen</b> und zieh einen Rahmen darum.",
-      "step4": "Drück den Abspielknopf über dem Video oder die Taste <b>K</b>, um mit der Zugerkennung zu beginnen.",
-      "speed": "Der Geschwindigkeitsknopf über dem Video wechselt zwischen 1x, 2x und 4x. 1x ist am genauesten.",
+      "step3": "Drück den Abspielknopf über dem Video oder die Taste <b>K</b>, um mit der Zugerkennung zu beginnen.",
+      "speed": "Der Geschwindigkeitsknopf über dem Video wechselt zwischen 1x, 2x und 4x.",
       "seek": "Mit der Zeitleiste oder den Pfeiltasten kannst du im Video springen. Dabei wird das Video pausiert, damit du das Brett prüfen kannst, bevor es weitergeht. Der Radiergummi-Knopf setzt die Partie auf die Ausgangsstellung zurück.",
       "eval": "Der Balken neben dem Video zeigt die Stockfish-Bewertung der Stellung. Er ist an, wenn du Hochladen öffnest, und aus, wenn du Aufnehmen oder Übertragen öffnest, da die Spieler am Brett ihn sehen könnten. Schalte ihn mit <b>Engine-Bewertung</b> im Menü oben rechts um. Beim Spielen auf Lichess wird er nie angezeigt."
     },
@@ -276,10 +275,6 @@
       "white": "<b>Erkennen (Weiß am Zug)</b>: liest die Stellung von der Kamera ab, mit Weiß am Zug.",
       "black": "<b>Erkennen (Schwarz am Zug)</b>: liest die Stellung von der Kamera ab, mit Schwarz am Zug.",
       "check": "Prüfe nach dem Erkennen das Brett in der Seitenleiste, denn eine falsch erkannte Figur verhindert, dass spätere Züge erkannt werden."
-    },
-    "corners": {
-      "question": "Was bedeuten die Beschriftungen in den Ecken des Videos?",
-      "answer": "Während die App Züge erkennt, beschriftet sie jede Ecke des Bereichs (oder des ganzen Videos, wenn du keinen Bereich gezeichnet hast) mit dem Feld, das sie dort vermutet: a1, a8, h1 oder h8. Wenn die Beschriftungen falsch sind, werden Züge falsch erkannt. Das passiert am ehesten, wenn das Brett etwa im 45-Grad-Winkel zur Kamera steht. Dreh dann das Brett oder die Kamera, bis die Brettkanten näher an den Kanten des Videos liegen."
     },
     "save": {
       "question": "Wie speichere ich meine Partie?",

@@ -217,7 +217,7 @@
       "step1": "Pon el teléfono o la cámara en un soporte a un lado del tablero, en horizontal.",
       "step2": "Asegúrate de que el soporte es estable y de que la cámara ve todo el tablero.",
       "step3": "Asegúrate de que la pieza más alta (el rey o la dama) sigue en el encuadre cuando está en la casilla más alejada de la cámara.",
-      "step4": "Si el tablero se ve pequeño, pulsa <b>Dibujar región</b> y arrastra un recuadro a su alrededor.",
+      "step4": "ChessCam encuentra el tablero por sí solo. Cuando lo encuentra, el resto del video se oscurece.",
       "step5": "ChessCam aleja el zoom de la cámara todo lo posible. Para usar otra cámara, elígela en el menú <b>Dispositivo</b>.",
       "halfZoom": "Montaje con zoom de 0,5x",
       "halfZoomCaption": "Mi montaje con zoom de 0,5x",
@@ -226,7 +226,7 @@
     },
     "moving": {
       "question": "¿Funciona la aplicación si el tablero o la cámara se mueven a mitad de partida?",
-      "answer": "Sí, siempre que todo el tablero quede dentro de la región. Si no has dibujado una región, todo el tablero debe seguir en el encuadre."
+      "answer": "Sí. Si el tablero o la cámara se mueven, ChessCam vuelve a encontrar el tablero. Mientras lo busca no se leen jugadas, así que mantén todo el tablero en el encuadre."
     },
     "power": {
       "question": "¿Qué potencia necesita mi dispositivo?",
@@ -243,9 +243,8 @@
       "question": "¿Cómo subo una partida?",
       "step1": "Pulsa <b>Subir</b> en la página de inicio, o ve directamente a <upload>https://www.chesscam.net/upload</upload>.",
       "step2": "Pulsa <b>Elegir video</b> y elige un video de la partida. Los archivos MP4 (H.264/AAC) y WebM funcionan en la mayoría de los navegadores.",
-      "step3": "Si el tablero se ve pequeño en el video, pulsa <b>Dibujar región</b> y arrastra un recuadro a su alrededor.",
-      "step4": "Pulsa el botón de reproducir sobre el video, o pulsa <b>K</b>, para empezar a detectar jugadas.",
-      "speed": "El botón de velocidad sobre el video cambia entre 1x, 2x y 4x. 1x es la más precisa.",
+      "step3": "Pulsa el botón de reproducir sobre el video, o pulsa <b>K</b>, para empezar a detectar jugadas.",
+      "speed": "El botón de velocidad sobre el video cambia entre 1x, 2x y 4x.",
       "seek": "Usa la barra de progreso o las flechas del teclado para moverte por el video. Al hacerlo, el video se pausa, para que puedas comprobar el tablero antes de seguir. El botón de la goma reinicia la partida a la posición inicial.",
       "eval": "La barra junto al video muestra la evaluación de Stockfish de la posición. Está activada al abrir Subir y desactivada al abrir Grabar o Retransmitir, ya que los jugadores del tablero podrían verla. Cámbiala con <b>Evaluación del motor</b> en el menú de arriba a la derecha. Nunca aparece al jugar en Lichess."
     },
@@ -276,10 +275,6 @@
       "white": "<b>Detectar (juegan blancas)</b>: lee la posición desde la cámara, con turno de las blancas.",
       "black": "<b>Detectar (juegan negras)</b>: lee la posición desde la cámara, con turno de las negras.",
       "check": "Comprueba el tablero de la barra lateral después de detectar, ya que una pieza mal leída impedirá que se reconozcan las jugadas siguientes."
-    },
-    "corners": {
-      "question": "¿Qué son las etiquetas de las esquinas del video?",
-      "answer": "Mientras la aplicación detecta jugadas, marca cada esquina de la región (o de todo el video, si no has dibujado una región) con la casilla que cree que está ahí: a1, a8, h1 o h8. Si las etiquetas son incorrectas, las jugadas se leerán mal. Es más probable cuando el tablero está a unos 45 grados de la cámara, así que gira el tablero o la cámara hasta que sus bordes queden más alineados con los bordes del video."
     },
     "save": {
       "question": "¿Cómo guardo mi partida?",

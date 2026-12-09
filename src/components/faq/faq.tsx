@@ -61,7 +61,7 @@ const ITEMS: { question: Key, blocks: Block[] }[] = [
   {
     question: "faq.upload.question",
     blocks: [
-      { ol: ["faq.upload.step1", "faq.upload.step2", "faq.upload.step3", "faq.upload.step4"] },
+      { ol: ["faq.upload.step1", "faq.upload.step2", "faq.upload.step3"] },
       { p: "faq.upload.speed" },
       { p: "faq.upload.seek" },
       { p: "faq.upload.eval" },
@@ -93,7 +93,6 @@ const ITEMS: { question: Key, blocks: Block[] }[] = [
       { p: "faq.position.check" },
     ],
   },
-  { question: "faq.corners.question", blocks: [{ p: "faq.corners.answer" }] },
   { question: "faq.save.question", blocks: [{ p: "faq.save.answer" }] },
   {
     question: "faq.export.question",
@@ -107,11 +106,7 @@ const ITEMS: { question: Key, blocks: Block[] }[] = [
   { question: "faq.illegal.question", blocks: [{ p: "faq.illegal.answer" }] },
   { question: "faq.variants.question", blocks: [{ p: "faq.variants.answer" }] },
   { question: "faq.privacy.question", blocks: [{ p: "faq.privacy.answer" }] },
-  {
-    question: "faq.licences.question",
-    // The licence's required notice, word for word in every language
-    blocks: [{ p: "faq.licences.answer" }, { node: <p>Required Notice: Copyright (c) 2026 Joël Seytre.</p> }],
-  },
+  { question: "faq.licences.question", blocks: [{ p: "faq.licences.answer" }] },
   { question: "faq.openSource.question", blocks: [{ p: "faq.openSource.answer" }] },
   { question: "faq.contact.question", blocks: [{ p: "faq.contact.answer" }, { p: "faq.contact.happy" }] },
 ];
@@ -128,8 +123,7 @@ export const SECTIONS: { title: Key, questions: Key[] }[] = [
   },
   {
     title: "faq.sections.detection",
-    questions: ["faq.position.question", "faq.corners.question", "faq.moving.question", "faq.illegal.question",
-      "faq.variants.question"],
+    questions: ["faq.position.question", "faq.moving.question", "faq.illegal.question", "faq.variants.question"],
   },
   { title: "faq.sections.saving", questions: ["faq.save.question", "faq.export.question"] },
   {

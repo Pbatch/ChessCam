@@ -17,12 +17,11 @@ const keyForElement = (e: KeyboardEvent): boolean => {
 // What YouTube-style controls over a video share. They show while paused, and while playing until the pointer has
 // been still a while; `held` keeps them showing too, e.g. while the seek bar is hovered. Clicking the video, Space and
 // K toggle playing (a tap on a touch screen shows hidden controls first), and `onKey` can take other keys, returning
-// whether it did. `onVisible` says when they show, so the corner markers can move clear of them.
-export const useOverlayControls = ({ videoRef, playing, togglePlay, onVisible, held = false, onKey }: {
+// whether it did.
+export const useOverlayControls = ({ videoRef, playing, togglePlay, held = false, onKey }: {
   videoRef: VideoRef,
   playing: boolean,
   togglePlay: () => void,
-  onVisible: (visible: boolean) => void,
   held?: boolean,
   onKey?: (e: KeyboardEvent) => boolean
 }) => {
@@ -31,7 +30,6 @@ export const useOverlayControls = ({ videoRef, playing, togglePlay, onVisible, h
   const barRef = useRef<HTMLDivElement>(null);
 
   const visible = !playing || active || held;
-  useEffect(() => onVisible(visible), [visible, onVisible]);
 
   // Shows the controls, and hides them again after a while if the pointer stays still
   const poke = useCallback(() => {

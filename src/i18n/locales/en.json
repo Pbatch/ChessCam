@@ -217,7 +217,7 @@
       "step1": "Put your phone or camera on a stand to the side of the board, in landscape.",
       "step2": "Make sure that the stand is stable and that the camera can see the whole board.",
       "step3": "Make sure that the tallest piece (the king or queen) is still in shot when placed on the furthest square from the camera.",
-      "step4": "If the board is small in the shot, click <b>Draw Region</b> and drag a box around it.",
+      "step4": "ChessCam finds the board by itself. Once it has, the rest of the video is shaded.",
       "step5": "ChessCam zooms the camera out as far as it can. To use a different camera, choose it from the <b>Device</b> menu.",
       "halfZoom": "0.5x zoom setup",
       "halfZoomCaption": "My setup with 0.5x zoom",
@@ -226,7 +226,7 @@
     },
     "moving": {
       "question": "Will the app work if the board or the camera move mid-way through?",
-      "answer": "Yes, as long as the whole board stays inside the region. If you have not drawn a region, the whole board must stay in shot."
+      "answer": "Yes. If the board or the camera moves, ChessCam finds the board again. Moves aren't read while it's looking, so keep the whole board in shot."
     },
     "power": {
       "question": "How powerful does my device have to be?",
@@ -243,9 +243,8 @@
       "question": "How do I upload a game?",
       "step1": "Click <b>Upload</b> on the Home page, or go straight to <upload>https://www.chesscam.net/upload</upload>.",
       "step2": "Click <b>Choose Video</b> and pick a video of the game. MP4 (H.264/AAC) and WebM files work in most browsers.",
-      "step3": "If the board is small in the video, click <b>Draw Region</b> and drag a box around it.",
-      "step4": "Press the play button over the video, or press <b>K</b>, to start detecting moves.",
-      "speed": "The speed button over the video switches between 1x, 2x and 4x. 1x is the most accurate.",
+      "step3": "Press the play button over the video, or press <b>K</b>, to start detecting moves.",
+      "speed": "The speed button over the video switches between 1x, 2x and 4x.",
       "seek": "Use the seek bar or the arrow keys to skip through the video. Skipping pauses the video, so you can check the board before going on. The eraser button resets the game to the start position.",
       "eval": "The bar beside the video shows Stockfish's evaluation of the position. It's on when you open Upload, and off when you open Record or Broadcast, as the players at the board could see it. Switch it with <b>Engine evaluation</b> in the menu at the top right. It never shows when playing on Lichess."
     },
@@ -276,10 +275,6 @@
       "white": "<b>Detect (White to move)</b>: reads the position from the camera, with White to move.",
       "black": "<b>Detect (Black to move)</b>: reads the position from the camera, with Black to move.",
       "check": "Check the board in the sidebar after detecting, as a misread piece will stop later moves from being recognised."
-    },
-    "corners": {
-      "question": "What are the labels in the corners of the video?",
-      "answer": "While the app is detecting moves, it labels each corner of the region (or of the whole video, if you have not drawn a region) with the square it thinks is there: a1, a8, h1 or h8. If the labels are wrong, moves will be misread. This is most likely when the board is at about 45 degrees to the camera, so turn the board or the camera until its edges are closer to the edges of the video."
     },
     "save": {
       "question": "How do I save my game?",
