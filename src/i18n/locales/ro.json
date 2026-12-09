@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Conținut nou disponibil. Reîncarci?"
+  },
+  "home": {
+    "upload": "Încarcă",
+    "uploadDescription": "Transformă un video de șah în PGN",
+    "record": "Înregistrează",
+    "recordDescription": "Înregistrează o partidă live cu o cameră",
+    "play": "Joacă",
+    "playDescription": "Joacă o partidă Lichess pe o tablă reală",
+    "broadcast": "Transmite",
+    "broadcastDescription": "Transmite o partidă live pe Lichess"
+  },
+  "common": {
+    "language": "Limbă",
+    "goHome": "Mergi la pagina principală",
+    "backHome": "Înapoi la pagina principală",
+    "setup": "Configurare",
+    "status": "Stare",
+    "game": "Partidă",
+    "gameActions": "Acțiuni partidă",
+    "copyPgn": "Copiază PGN",
+    "copiedPgn": "PGN copiat",
+    "copyPgnFailed": "PGN-ul nu poate fi copiat",
+    "signInLichess": "Conectează-te cu Lichess",
+    "dismissError": "Închide eroarea",
+    "noStudies": "Niciun studiu găsit",
+    "rotate": "Rotește dispozitivul în modul peisaj",
+    "loadingModel": "Se încarcă recunoașterea tablei...",
+    "modelFailed": "ChessCam nu a putut încărca modelul de recunoaștere a tablei. Reîncarcă pagina și încearcă din nou.",
+    "modelFailedReason": "ChessCam nu a putut încărca modelul de recunoaștere a tablei ({{reason}}). Reîncarcă pagina și încearcă din nou.",
+    "close": "Închide"
+  },
+  "account": {
+    "menu": "Cont și setări",
+    "signIn": "Conectare",
+    "signOut": "Deconectare",
+    "engine": "Evaluarea motorului",
+    "engineNotInPlay": "Indisponibil când joci pe Lichess",
+    "help": "Ajutor",
+    "videoGuides": "Ghiduri video",
+    "pauseToSignOut": "Pune pauză ca să te deconectezi"
+  },
+  "errorPage": {
+    "title": "Ceva n-a mers bine",
+    "unexpected": "ChessCam a întâmpinat o eroare neașteptată.",
+    "help": "Dacă reîncărcarea nu ajută, ștergerea datelor salvate ar trebui să rezolve problema. Asta te deconectează și de la Lichess.",
+    "reload": "Reîncarcă",
+    "clearData": "Șterge datele salvate"
+  },
+  "device": {
+    "select": "Alege un dispozitiv",
+    "selected": "Dispozitiv: {{name}}"
+  },
+  "position": {
+    "label": "Poziție: {{option}}",
+    "standard": "Standard",
+    "detectWhite": "Detectează (mută Albul)",
+    "detectBlack": "Detectează (mută Negrul)",
+    "detectFailed": "Poziția de start nu poate fi dedusă",
+    "invalid": "FEN invalid:",
+    "set": "Setează FEN-ul de start",
+    "errors": {
+      "empty": "Tabla este goală",
+      "kings": "Fiecare parte trebuie să aibă exact un rege",
+      "oppositeCheck": "Partea la mutare dă șah adversarului",
+      "pawnsOnBackrank": "Pioni pe primul sau ultimul rând"
+    }
+  },
+  "board": {
+    "label": "Poziția curentă: {{pieces}}",
+    "empty": "tablă goală",
+    "pieceOn": "{{piece}} pe {{square}}",
+    "pieces": {
+      "whiteKing": "rege alb",
+      "whiteQueen": "damă albă",
+      "whiteRook": "turn alb",
+      "whiteBishop": "nebun alb",
+      "whiteKnight": "cal alb",
+      "whitePawn": "pion alb",
+      "blackKing": "rege negru",
+      "blackQueen": "damă neagră",
+      "blackRook": "turn negru",
+      "blackBishop": "nebun negru",
+      "blackKnight": "cal negru",
+      "blackPawn": "pion negru"
+    }
+  },
+  "video": {
+    "choose": "Alege video",
+    "chooseTitle": "Alege video",
+    "selected": "Video: {{name}}",
+    "remove": "Elimină video: {{name}}",
+    "playFailed": "Acest video nu poate fi redat",
+    "loadFailed": "Acest video nu poate fi încărcat",
+    "formatHint": "Folosește un fișier MP4 H.264/AAC sau WebM acceptat de browser",
+    "play": "Redă (k)",
+    "pause": "Pauză (k)",
+    "replay": "Redă din nou",
+    "seek": "Derulare",
+    "seekValue": "{{time}} din {{duration}}",
+    "resetTracker": "Resetează urmărirea la poziția de start",
+    "trackerWasReset": "Urmărire resetată",
+    "pgnWasReset": "PGN resetat la poziția de start",
+    "speed": "Viteza de redare",
+    "speedLabel": "Viteza de redare {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Înregistrează",
+    "startDetecting": "Începe detectarea",
+    "startKey": "{{action}} (k)",
+    "pause": "Pauză (k)",
+    "rec": "REC",
+    "reset": "Resetează la poziția de start",
+    "wasReset": "Resetat la poziția de start",
+    "detecting": "Se detectează mutările",
+    "fps": "{{fps}} FPS",
+    "unavailable": "Camera nu este disponibilă",
+    "needsHttps": "Camera are nevoie de o conexiune securizată (https)",
+    "blocked": "Accesul la cameră a fost blocat",
+    "allowAccess": "Permite accesul la cameră din setările browserului",
+    "notFound": "Nicio cameră găsită",
+    "connectAnother": "Conectează o cameră sau alege alt dispozitiv",
+    "inUse": "Camera este folosită",
+    "closeOthers": "Închide alte aplicații care folosesc camera",
+    "startFailed": "Camera nu poate porni",
+    "selectGameFirst": "Alege mai întâi o partidă",
+    "selectStudyBoardFirst": "Alege mai întâi un studiu și o tablă"
+  },
+  "reset": {
+    "confirmTitle": "Apasă din nou pentru a reseta partida",
+    "confirm": "Resetezi?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Trimite partida pe Lichess",
+    "open": "Deschide pe Lichess",
+    "opened": "Partidă deschisă pe Lichess",
+    "openFailed": "Partida nu poate fi deschisă pe Lichess",
+    "addToStudy": "Adaugă într-un studiu",
+    "exported": "Partidă exportată în",
+    "exportFailed": "Partida nu poate fi exportată în studiul Lichess",
+    "signInWarning": "Conectarea părăsește această pagină, așa că partida se va pierde. Copiază mai întâi PGN-ul ca s-o păstrezi.",
+    "signInAnyway": "Conectează-te oricum"
+  },
+  "study": {
+    "select": "Alege un studiu",
+    "selected": "Studiu: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Alege o tablă",
+    "selected": "Tabla: {{number}}",
+    "item": "Tabla {{number}}"
+  },
+  "play": {
+    "selectGame": "Alege o partidă",
+    "selectedGame": "Partidă: {{opponent}}",
+    "starting": "Partida începe",
+    "whiteVs": "Alb vs {{opponent}}",
+    "blackVs": "Negru vs {{opponent}}",
+    "loadGamesFailed": "Partidele Lichess nu pot fi încărcate",
+    "refused": "Lichess a refuzat {{move}}. Verifică dacă tabla se potrivește cu partida de pe Lichess.",
+    "refusedReason": "Lichess a refuzat {{move}} ({{reason}}). Verifică dacă tabla se potrivește cu partida de pe Lichess.",
+    "sendFailed": "Mutarea ta nu poate fi trimisă pe Lichess. {{reason}}",
+    "retrying": "{{message}} Se reîncearcă...",
+    "lostConnection": "Conexiunea cu partida Lichess s-a pierdut. {{reason}}",
+    "reconnecting": "{{message}} Se reconectează...",
+    "followFailed": "Partida Lichess nu poate fi urmărită."
+  },
+  "broadcast": {
+    "updateFailed": "Transmisia Lichess nu poate fi actualizată. {{reason}}",
+    "willRetry": "{{message}} Se va reîncerca la următoarea mutare."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Conectarea la Lichess a eșuat. {{reason}}",
+    "needsAccount": "Pentru asta e nevoie de contul tău Lichess.",
+    "playReason": "ChessCam joacă mutările pe care le faci pe tablă în partidele tale de pe Lichess, deci are nevoie de contul tău Lichess.",
+    "broadcastReason": "ChessCam transmite partida de pe tabla ta într-una dintre transmisiile tale de pe Lichess, deci are nevoie de contul tău Lichess.",
+    "expired": "Conectarea ta la Lichess a expirat. Conectează-te din nou.",
+    "forbidden": "Lichess nu a permis asta. O nouă conectare ar putea ajuta.",
+    "notFound": "Lichess nu a găsit asta.",
+    "rateLimited": "Lichess limitează cererile. Încearcă din nou peste un minut.",
+    "serverError": "Lichess are probleme. Încearcă din nou în curând.",
+    "refusedReason": "Lichess a refuzat cererea: {{reason}}",
+    "refusedStatus": "Lichess a refuzat cererea ({{status}}).",
+    "unreachable": "Lichess nu poate fi accesat. Verifică-ți conexiunea."
+  },
+  "detection": {
+    "failed": "Detectarea pieselor a eșuat",
+    "stopped": "Detectarea pieselor s-a oprit. Reîncarcă pagina."
+  },
+  "engine": {
+    "failed": "Stockfish nu poate rula în acest browser."
+  },
+  "faq": {
+    "title": "Întrebări frecvente",
+    "sections": {
+      "gettingStarted": "Primii pași",
+      "modes": "Moduri",
+      "detection": "Detectare",
+      "saving": "Salvarea partidei",
+      "about": "Despre ChessCam"
+    },
+    "stand": {
+      "question": "De unde pot cumpăra un suport?",
+      "answer": "Poți cumpăra un suport cu 12,99 £ de la <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Există ghiduri video?",
+      "answer": "Da. Playlistul „How to use ChessCam” de pe YouTube are un video scurt pentru fiecare mod. Deschide-l din <b>Ghiduri video</b>, în meniul din dreapta sus."
+    },
+    "camera": {
+      "question": "Cum îmi poziționez camera?",
+      "step1": "Pune telefonul sau camera pe un suport lângă tablă, în modul peisaj.",
+      "step2": "Asigură-te că suportul este stabil și că camera vede toată tabla.",
+      "step3": "Asigură-te că cea mai înaltă piesă (regele sau dama) rămâne în cadru când e pusă pe câmpul cel mai îndepărtat de cameră.",
+      "step4": "ChessCam găsește singur tabla. După ce o găsește, restul videoclipului se întunecă.",
+      "step5": "ChessCam micșorează zoomul camerei cât poate de mult. Pentru altă cameră, alege-o din meniul <b>Dispozitiv</b>.",
+      "halfZoom": "Configurație cu zoom 0,5x",
+      "halfZoomCaption": "Configurația mea cu zoom 0,5x",
+      "fullZoom": "Configurație cu zoom 1x",
+      "fullZoomCaption": "Configurația mea cu zoom 1x"
+    },
+    "moving": {
+      "question": "Funcționează aplicația dacă tabla sau camera se mișcă în timpul partidei?",
+      "answer": "Da. Dacă tabla sau camera se mișcă, ChessCam găsește din nou tabla. Cât timp caută, mutările nu sunt citite, așa că ține toată tabla în cadru."
+    },
+    "power": {
+      "question": "Cât de puternic trebuie să fie dispozitivul meu?",
+      "answer": "Aplicația trebuie să ruleze la cel puțin 1 FPS. Viteza apare în colțul din dreapta sus al videoclipului."
+    },
+    "record": {
+      "question": "Cum înregistrez?",
+      "step1": "Apasă <b>Înregistrează</b> pe pagina principală sau mergi direct la <record>https://www.chesscam.net/record</record>.",
+      "step2": "Poziționează camera (vezi „Cum îmi poziționez camera?”).",
+      "step3": "Apasă butonul roșu de înregistrare de deasupra videoclipului sau tasta <b>K</b> ca să începi înregistrarea. Apasă din nou pentru pauză.",
+      "reset": "Ca să o iei de la capăt, apasă butonul cu radieră de deasupra videoclipului. Dacă partida are mutări, apasă-l a doua oară pentru confirmare."
+    },
+    "upload": {
+      "question": "Cum încarc o partidă?",
+      "step1": "Apasă <b>Încarcă</b> pe pagina principală sau mergi direct la <upload>https://www.chesscam.net/upload</upload>.",
+      "step2": "Apasă <b>Alege video</b> și alege un video cu partida. Fișierele MP4 (H.264/AAC) și WebM merg în majoritatea browserelor.",
+      "step3": "Apasă butonul de redare de deasupra videoclipului sau tasta <b>K</b> ca să începi detectarea mutărilor.",
+      "speed": "Butonul de viteză de deasupra videoclipului comută între 1x, 2x și 4x.",
+      "seek": "Folosește bara de derulare sau tastele săgeți ca să sari prin videoclip. Săritura pune videoclipul pe pauză, ca să poți verifica tabla înainte să continui. Butonul cu radieră resetează partida la poziția de start.",
+      "eval": "Bara de lângă videoclip arată evaluarea poziției de către Stockfish. Este pornită când deschizi Încarcă și oprită când deschizi Înregistrează sau Transmite, fiindcă jucătorii de la tablă ar putea-o vedea. Pornește sau oprește bara din <b>Evaluarea motorului</b>, în meniul din dreapta sus. Nu apare niciodată când joci pe Lichess."
+    },
+    "play": {
+      "question": "Cum joc o partidă Lichess pe o tablă reală?",
+      "step1": "Începe o partidă pe Lichess.",
+      "step2": "Apasă <b>Joacă</b> pe pagina principală sau mergi direct la <play>https://www.chesscam.net/play</play>. Conectează-te cu Lichess dacă ți se cere.",
+      "step3": "Poziționează camera (vezi „Cum îmi poziționez camera?”).",
+      "step4": "Alege partida din <b>Alege o partidă</b>.",
+      "step5": "Apasă butonul de redare de deasupra videoclipului sau tasta <b>K</b> ca să începi detectarea mutărilor.",
+      "moves": "Mutările pe care le faci pe tablă sunt trimise pe Lichess. Mutările adversarului apar pe tabla din bara laterală, ca să le poți face pe tabla ta.",
+      "limits": "Lichess permite asta doar în partidele Rapid, Clasic și prin Corespondență."
+    },
+    "broadcast": {
+      "question": "Cum transmit o partidă pe Lichess?",
+      "step1": "Creează o transmisie pe site-ul Lichess, dacă nu ai deja una.",
+      "step2": "Apasă <b>Transmite</b> pe pagina principală sau mergi direct la <broadcast>https://www.chesscam.net/broadcast</broadcast>. Conectează-te cu Lichess dacă ți se cere.",
+      "step3": "Poziționează camera (vezi „Cum îmi poziționez camera?”).",
+      "step4": "Alege runda transmisiei din <b>Alege un studiu</b>. Apar doar rundele pe care le poți edita.",
+      "step5": "Alege numărul tablei, de la 1 la 64, din <b>Alege o tablă</b>.",
+      "step6": "Apasă butonul roșu de înregistrare de deasupra videoclipului sau tasta <b>K</b> ca să începi transmisia.",
+      "moves": "Fiecare mutare e trimisă în transmisie imediat ce e detectată, împreună cu toată partida de până atunci. Dacă trimiterea eșuează din cauza unei probleme de conexiune, apare o eroare în partea de sus a ecranului, iar următoarea mutare completează ce a lipsit. Până atunci nu se retrimite nimic, așa că dacă ultima mutare a partidei nu se trimite, verifică transmisia pe Lichess."
+    },
+    "position": {
+      "question": "Pot începe dintr-o poziție personalizată?",
+      "intro": "Da, când înregistrezi sau încarci. Înainte de a începe, așază poziția pe tablă, apoi alege o opțiune din meniul <b>Poziție</b>:",
+      "standard": "<b>Standard</b>: poziția de start obișnuită.",
+      "white": "<b>Detectează (mută Albul)</b>: citește poziția prin cameră, cu Albul la mutare.",
+      "black": "<b>Detectează (mută Negrul)</b>: citește poziția prin cameră, cu Negrul la mutare.",
+      "check": "Verifică tabla din bara laterală după detectare, fiindcă o piesă citită greșit va împiedica recunoașterea mutărilor următoare."
+    },
+    "save": {
+      "question": "Cum îmi salvez partida?",
+      "answer": "Apasă <b>Copiază PGN</b> în bara laterală ca să copiezi partida în clipboard. Partidele înregistrate includ timpul folosit la fiecare mutare, din momentul în care a fost văzută, cu o precizie de aproximativ o secundă. Timpul de pauză nu se numără."
+    },
+    "export": {
+      "question": "Cum îmi trimit partida pe Lichess?",
+      "intro": "După ce înregistrezi sau încarci o partidă, apasă <b>Lichess</b> în bara laterală, lângă <b>Copiază PGN</b>:",
+      "open": "<b>Deschide pe Lichess</b> importă partida pe Lichess și o deschide într-o filă nouă. Nu trebuie să te conectezi.",
+      "study": "<b>Adaugă într-un studiu</b> salvează partida într-unul dintre studiile tale de pe Lichess, cu numele datei și orei curente. Conectează-te mai întâi cu Lichess din meniu. Dacă nu apare niciun studiu, creează unul pe site-ul Lichess.",
+      "signIn": "Conectarea părăsește pagina, așa că o partidă în desfășurare se pierde. Copiază mai întâi PGN-ul ca s-o păstrezi."
+    },
+    "offline": {
+      "question": "Funcționează aplicația offline?",
+      "answer": "După ce ai folosit Înregistrează sau Încarcă cu o conexiune la internet, funcționează și offline. Jocul, transmisia și trimiterea partidelor pe Lichess au nevoie de conexiune, dar poți copia oricând PGN-ul."
+    },
+    "illegal": {
+      "question": "Cum sunt tratate mutările ilegale?",
+      "answer": "Aplicația ignoră mutările ilegale."
+    },
+    "variants": {
+      "question": "Sunt acceptate variantele?",
+      "answer": "Deocamdată nu."
+    },
+    "privacy": {
+      "question": "Videoclipurile mele rămân private?",
+      "answer": "Da. Videoclipurile încărcate și imaginea camerei sunt procesate pe dispozitivul tău. ChessCam nu le primește niciodată."
+    },
+    "licences": {
+      "question": "Ce licențe acoperă modelul de recunoaștere a tablei?",
+      "answer": "Modelul este un encoder MobileNetV4 cu un decoder transformer propriu, publicat pe <hf>Hugging Face</hf>. Ponderile sale sunt disponibile sub <license>licența MIT</license>. Vezi <notice>NOTICE</notice> pentru detalii."
+    },
+    "openSource": {
+      "question": "Este ChessCam open source?",
+      "answer": "Da. Codul este pe <github>GitHub</github>, sub licența AGPL-3.0, iar modelul de recunoaștere a tablei este pe <hf>Hugging Face</hf>. Poți raporta erori și propune idei tot pe GitHub."
+    },
+    "contact": {
+      "question": "Cum iau legătura cu tine?",
+      "answer": "Scrie-mi pe Lichess: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Îmi face mereu plăcere să discut despre orice idei sau probleme ai!"
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Novo conteúdo disponível. Recarregar?"
+  },
+  "home": {
+    "upload": "Enviar",
+    "uploadDescription": "Transforme um vídeo de xadrez em PGN",
+    "record": "Gravar",
+    "recordDescription": "Grave uma partida ao vivo com uma câmera",
+    "play": "Jogar",
+    "playDescription": "Jogue uma partida do Lichess em um tabuleiro real",
+    "broadcast": "Transmitir",
+    "broadcastDescription": "Transmita uma partida ao vivo no Lichess"
+  },
+  "common": {
+    "language": "Idioma",
+    "goHome": "Ir para o início",
+    "backHome": "Voltar ao início",
+    "setup": "Configuração",
+    "status": "Status",
+    "game": "Partida",
+    "gameActions": "Ações da partida",
+    "copyPgn": "Copiar PGN",
+    "copiedPgn": "PGN copiado",
+    "copyPgnFailed": "Não foi possível copiar o PGN",
+    "signInLichess": "Entrar com Lichess",
+    "dismissError": "Fechar erro",
+    "noStudies": "Nenhum estudo encontrado",
+    "rotate": "Gire o aparelho para a horizontal",
+    "loadingModel": "Carregando reconhecimento do tabuleiro...",
+    "modelFailed": "O ChessCam não conseguiu carregar o modelo de reconhecimento do tabuleiro. Recarregue a página e tente de novo.",
+    "modelFailedReason": "O ChessCam não conseguiu carregar o modelo de reconhecimento do tabuleiro ({{reason}}). Recarregue a página e tente de novo.",
+    "close": "Fechar"
+  },
+  "account": {
+    "menu": "Conta e configurações",
+    "signIn": "Entrar",
+    "signOut": "Sair",
+    "engine": "Avaliação do motor",
+    "engineNotInPlay": "Indisponível ao jogar no Lichess",
+    "help": "Ajuda",
+    "videoGuides": "Guias em vídeo",
+    "pauseToSignOut": "Pause para sair"
+  },
+  "errorPage": {
+    "title": "Algo deu errado",
+    "unexpected": "O ChessCam encontrou um erro inesperado.",
+    "help": "Se recarregar não ajudar, apagar os dados salvos deve resolver. Isso também desconecta você do Lichess.",
+    "reload": "Recarregar",
+    "clearData": "Apagar dados salvos"
+  },
+  "device": {
+    "select": "Selecione um dispositivo",
+    "selected": "Dispositivo: {{name}}"
+  },
+  "position": {
+    "label": "Posição: {{option}}",
+    "standard": "Padrão",
+    "detectWhite": "Detectar (brancas jogam)",
+    "detectBlack": "Detectar (pretas jogam)",
+    "detectFailed": "Não foi possível identificar a posição inicial",
+    "invalid": "FEN inválido:",
+    "set": "Definir FEN inicial",
+    "errors": {
+      "empty": "O tabuleiro está vazio",
+      "kings": "Cada lado precisa de exatamente um rei",
+      "oppositeCheck": "O lado que joga está dando xeque no adversário",
+      "pawnsOnBackrank": "Peões na primeira ou na última fileira"
+    }
+  },
+  "board": {
+    "label": "Posição atual: {{pieces}}",
+    "empty": "tabuleiro vazio",
+    "pieceOn": "{{piece}} em {{square}}",
+    "pieces": {
+      "whiteKing": "rei branco",
+      "whiteQueen": "dama branca",
+      "whiteRook": "torre branca",
+      "whiteBishop": "bispo branco",
+      "whiteKnight": "cavalo branco",
+      "whitePawn": "peão branco",
+      "blackKing": "rei preto",
+      "blackQueen": "dama preta",
+      "blackRook": "torre preta",
+      "blackBishop": "bispo preto",
+      "blackKnight": "cavalo preto",
+      "blackPawn": "peão preto"
+    }
+  },
+  "video": {
+    "choose": "Escolher vídeo",
+    "chooseTitle": "Escolher vídeo",
+    "selected": "Vídeo: {{name}}",
+    "remove": "Remover vídeo: {{name}}",
+    "playFailed": "Não foi possível reproduzir este vídeo",
+    "loadFailed": "Não foi possível carregar este vídeo",
+    "formatHint": "Use um arquivo MP4 (H.264/AAC) ou WebM compatível com o navegador",
+    "play": "Reproduzir (k)",
+    "pause": "Pausar (k)",
+    "replay": "Repetir",
+    "seek": "Avançar",
+    "seekValue": "{{time}} de {{duration}}",
+    "resetTracker": "Voltar o rastreamento à posição inicial",
+    "trackerWasReset": "Rastreamento reiniciado",
+    "pgnWasReset": "PGN reiniciado na posição inicial",
+    "speed": "Velocidade de reprodução",
+    "speedLabel": "Velocidade de reprodução {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Gravar",
+    "startDetecting": "Começar a detectar",
+    "startKey": "{{action}} (k)",
+    "pause": "Pausar (k)",
+    "rec": "REC",
+    "reset": "Voltar à posição inicial",
+    "wasReset": "Voltou à posição inicial",
+    "detecting": "Detectando lances",
+    "fps": "{{fps}} FPS",
+    "unavailable": "Câmera indisponível",
+    "needsHttps": "A câmera precisa de uma conexão segura (https)",
+    "blocked": "O acesso à câmera foi bloqueado",
+    "allowAccess": "Permita o acesso à câmera nas configurações do navegador",
+    "notFound": "Nenhuma câmera encontrada",
+    "connectAnother": "Conecte uma câmera ou selecione outro dispositivo",
+    "inUse": "A câmera está em uso",
+    "closeOthers": "Feche outros apps que usam a câmera",
+    "startFailed": "Não foi possível iniciar a câmera",
+    "selectGameFirst": "Selecione uma partida primeiro",
+    "selectStudyBoardFirst": "Selecione um estudo e um tabuleiro primeiro"
+  },
+  "reset": {
+    "confirmTitle": "Pressione de novo para reiniciar a partida",
+    "confirm": "Reiniciar?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Enviar a partida ao Lichess",
+    "open": "Abrir no Lichess",
+    "opened": "Partida aberta no Lichess",
+    "openFailed": "Não foi possível abrir a partida no Lichess",
+    "addToStudy": "Adicionar a um estudo",
+    "exported": "Partida exportada para",
+    "exportFailed": "Não foi possível exportar a partida para o estudo do Lichess",
+    "signInWarning": "Entrar sai desta página, então esta partida será perdida. Copie o PGN antes para guardá-la.",
+    "signInAnyway": "Entrar mesmo assim"
+  },
+  "study": {
+    "select": "Selecione um estudo",
+    "selected": "Estudo: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Selecione um tabuleiro",
+    "selected": "Tabuleiro: {{number}}",
+    "item": "Tabuleiro {{number}}"
+  },
+  "play": {
+    "selectGame": "Selecione uma partida",
+    "selectedGame": "Partida: {{opponent}}",
+    "starting": "Iniciando partida",
+    "whiteVs": "Brancas contra {{opponent}}",
+    "blackVs": "Pretas contra {{opponent}}",
+    "loadGamesFailed": "Não foi possível carregar as partidas do Lichess",
+    "refused": "O Lichess recusou {{move}}. Verifique se o tabuleiro corresponde à partida no Lichess.",
+    "refusedReason": "O Lichess recusou {{move}} ({{reason}}). Verifique se o tabuleiro corresponde à partida no Lichess.",
+    "sendFailed": "Não foi possível enviar seu lance ao Lichess. {{reason}}",
+    "retrying": "{{message}} Tentando de novo...",
+    "lostConnection": "A conexão com a partida do Lichess caiu. {{reason}}",
+    "reconnecting": "{{message}} Reconectando...",
+    "followFailed": "Não foi possível acompanhar a partida do Lichess."
+  },
+  "broadcast": {
+    "updateFailed": "Não foi possível atualizar a transmissão do Lichess. {{reason}}",
+    "willRetry": "{{message}} Uma nova tentativa será feita no próximo lance."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Não foi possível entrar no Lichess. {{reason}}",
+    "needsAccount": "Isto precisa da sua conta do Lichess.",
+    "playReason": "O ChessCam joga nas suas partidas do Lichess os lances que você faz no tabuleiro, então precisa da sua conta do Lichess.",
+    "broadcastReason": "O ChessCam transmite a partida do seu tabuleiro para uma das suas transmissões do Lichess, então precisa da sua conta do Lichess.",
+    "expired": "Sua sessão do Lichess expirou. Entre novamente.",
+    "forbidden": "O Lichess não permitiu isso. Entrar novamente pode ajudar.",
+    "notFound": "O Lichess não encontrou isso.",
+    "rateLimited": "O Lichess está limitando as solicitações. Tente de novo em um minuto.",
+    "serverError": "O Lichess está com problemas. Tente de novo em breve.",
+    "refusedReason": "O Lichess recusou a solicitação: {{reason}}",
+    "refusedStatus": "O Lichess recusou a solicitação ({{status}}).",
+    "unreachable": "Não foi possível acessar o Lichess. Verifique sua conexão."
+  },
+  "detection": {
+    "failed": "A detecção de peças falhou",
+    "stopped": "A detecção de peças parou. Recarregue a página."
+  },
+  "engine": {
+    "failed": "Não foi possível executar o Stockfish neste navegador."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "sections": {
+      "gettingStarted": "Primeiros passos",
+      "modes": "Modos",
+      "detection": "Detecção",
+      "saving": "Salvar sua partida",
+      "about": "Sobre o ChessCam"
+    },
+    "stand": {
+      "question": "Onde posso comprar um suporte?",
+      "answer": "Você pode comprar um suporte por £12,99 em <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Há guias em vídeo?",
+      "answer": "Sim. A playlist \"How to use ChessCam\" no YouTube tem um vídeo curto para cada modo. Abra-a em <b>Guias em vídeo</b> no menu no canto superior direito."
+    },
+    "camera": {
+      "question": "Como posiciono a câmera?",
+      "step1": "Coloque o celular ou a câmera em um suporte ao lado do tabuleiro, na horizontal.",
+      "step2": "Verifique se o suporte está firme e se a câmera vê o tabuleiro inteiro.",
+      "step3": "Verifique se a peça mais alta (o rei ou a dama) continua no enquadramento quando colocada na casa mais distante da câmera.",
+      "step4": "O ChessCam encontra o tabuleiro sozinho. Depois disso, o resto do vídeo fica escurecido.",
+      "step5": "O ChessCam afasta o zoom da câmera o máximo possível. Para usar outra câmera, escolha-a no menu <b>Dispositivo</b>.",
+      "halfZoom": "Montagem com zoom 0,5x",
+      "halfZoomCaption": "Minha montagem com zoom 0,5x",
+      "fullZoom": "Montagem com zoom 1x",
+      "fullZoomCaption": "Minha montagem com zoom 1x"
+    },
+    "moving": {
+      "question": "O app funciona se o tabuleiro ou a câmera se mexerem no meio da partida?",
+      "answer": "Sim. Se o tabuleiro ou a câmera se moverem, o ChessCam encontra o tabuleiro de novo. Nenhum lance é lido enquanto ele procura, então mantenha o tabuleiro inteiro no enquadramento."
+    },
+    "power": {
+      "question": "Quão potente meu aparelho precisa ser?",
+      "answer": "O app precisa rodar a pelo menos 1 FPS. A velocidade aparece no canto superior direito do vídeo."
+    },
+    "record": {
+      "question": "Como gravo uma partida?",
+      "step1": "Toque em <b>Gravar</b> na página inicial ou vá direto para <record>https://www.chesscam.net/record</record>.",
+      "step2": "Posicione a câmera (veja \"Como posiciono a câmera?\").",
+      "step3": "Pressione o botão vermelho de gravar sobre o vídeo, ou a tecla <b>K</b>, para começar a gravar. Pressione de novo para pausar.",
+      "reset": "Para recomeçar do início, pressione o botão de borracha sobre o vídeo. Se a partida já tiver lances, pressione uma segunda vez para confirmar."
+    },
+    "upload": {
+      "question": "Como envio uma partida?",
+      "step1": "Toque em <b>Enviar</b> na página inicial ou vá direto para <upload>https://www.chesscam.net/upload</upload>.",
+      "step2": "Toque em <b>Escolher vídeo</b> e selecione um vídeo da partida. Arquivos MP4 (H.264/AAC) e WebM funcionam na maioria dos navegadores.",
+      "step3": "Pressione o botão de reproduzir sobre o vídeo, ou a tecla <b>K</b>, para começar a detectar lances.",
+      "speed": "O botão de velocidade sobre o vídeo alterna entre 1x, 2x e 4x.",
+      "seek": "Use a barra de progresso ou as setas do teclado para avançar no vídeo. Avançar pausa o vídeo, para você conferir o tabuleiro antes de continuar. O botão de borracha volta a partida à posição inicial.",
+      "eval": "A barra ao lado do vídeo mostra a avaliação da posição pelo Stockfish. Ela fica ligada ao abrir Enviar e desligada ao abrir Gravar ou Transmitir, já que os jogadores no tabuleiro poderiam vê-la. Altere-a em <b>Avaliação do motor</b> no menu no canto superior direito. Ela nunca aparece ao jogar no Lichess."
+    },
+    "play": {
+      "question": "Como jogo uma partida do Lichess em um tabuleiro real?",
+      "step1": "Comece uma partida no Lichess.",
+      "step2": "Toque em <b>Jogar</b> na página inicial ou vá direto para <play>https://www.chesscam.net/play</play>. Entre com o Lichess se for solicitado.",
+      "step3": "Posicione a câmera (veja \"Como posiciono a câmera?\").",
+      "step4": "Escolha sua partida em <b>Selecione uma partida</b>.",
+      "step5": "Pressione o botão de reproduzir sobre o vídeo, ou a tecla <b>K</b>, para começar a detectar lances.",
+      "moves": "Os lances que você faz no tabuleiro são enviados ao Lichess. Os lances do adversário aparecem no tabuleiro da barra lateral, para você reproduzi-los no seu tabuleiro.",
+      "limits": "O Lichess só permite isso em partidas Rápidas, Clássicas e por Correspondência."
+    },
+    "broadcast": {
+      "question": "Como transmito uma partida para o Lichess?",
+      "step1": "Crie uma transmissão no site do Lichess, se ainda não tiver uma.",
+      "step2": "Toque em <b>Transmitir</b> na página inicial ou vá direto para <broadcast>https://www.chesscam.net/broadcast</broadcast>. Entre com o Lichess se for solicitado.",
+      "step3": "Posicione a câmera (veja \"Como posiciono a câmera?\").",
+      "step4": "Escolha a rodada da transmissão em <b>Selecione um estudo</b>. Só aparecem as rodadas que você pode editar.",
+      "step5": "Escolha o número do tabuleiro, de 1 a 64, em <b>Selecione um tabuleiro</b>.",
+      "step6": "Pressione o botão vermelho de gravar sobre o vídeo, ou a tecla <b>K</b>, para começar a transmitir.",
+      "moves": "Cada lance é enviado à transmissão assim que é detectado, com toda a partida até ali. Se o envio falhar por um problema de conexão, um erro aparece no topo da tela, e o próximo lance completa o que faltou. Nada é reenviado até lá, então, se o último lance da partida não for enviado, confira a transmissão no Lichess."
+    },
+    "position": {
+      "question": "Posso começar de uma posição personalizada?",
+      "intro": "Sim, ao gravar ou enviar. Antes de começar, monte a posição no tabuleiro e escolha uma opção no menu <b>Posição</b>:",
+      "standard": "<b>Padrão</b>: a posição inicial normal.",
+      "white": "<b>Detectar (brancas jogam)</b>: lê a posição pela câmera, com as brancas a jogar.",
+      "black": "<b>Detectar (pretas jogam)</b>: lê a posição pela câmera, com as pretas a jogar.",
+      "check": "Confira o tabuleiro da barra lateral depois de detectar, pois uma peça lida errado impede que os lances seguintes sejam reconhecidos."
+    },
+    "save": {
+      "question": "Como salvo minha partida?",
+      "answer": "Toque em <b>Copiar PGN</b> na barra lateral para copiar a partida para a área de transferência. Partidas gravadas incluem o tempo gasto em cada lance, a partir de quando foi visto, com precisão de cerca de um segundo. O tempo pausado não conta."
+    },
+    "export": {
+      "question": "Como envio minha partida ao Lichess?",
+      "intro": "Depois de gravar ou enviar uma partida, toque em <b>Lichess</b> na barra lateral, ao lado de <b>Copiar PGN</b>:",
+      "open": "<b>Abrir no Lichess</b> importa a partida para o Lichess e a abre em uma nova aba. Não é preciso entrar.",
+      "study": "<b>Adicionar a um estudo</b> salva a partida em um dos seus estudos do Lichess, com o nome da data e hora atuais. Entre com o Lichess pelo menu antes. Se nenhum estudo aparecer, crie um no site do Lichess.",
+      "signIn": "Entrar sai da página, então uma partida em andamento é perdida. Copie o PGN antes para guardá-la."
+    },
+    "offline": {
+      "question": "O app funciona offline?",
+      "answer": "Depois de usar Gravar ou Enviar com internet, eles também funcionam offline. Jogar, transmitir e enviar partidas ao Lichess precisam de conexão, mas você ainda pode copiar o PGN."
+    },
+    "illegal": {
+      "question": "Como os lances ilegais são tratados?",
+      "answer": "O app ignora lances ilegais."
+    },
+    "variants": {
+      "question": "Variantes são suportadas?",
+      "answer": "Por enquanto, não."
+    },
+    "privacy": {
+      "question": "Meus vídeos ficam privados?",
+      "answer": "Sim. Os vídeos enviados e a imagem da câmera são processados no seu aparelho. O ChessCam nunca os recebe."
+    },
+    "licences": {
+      "question": "Quais licenças cobrem o modelo de reconhecimento do tabuleiro?",
+      "answer": "O modelo é um codificador MobileNetV4 com um decodificador transformer próprio, publicado no <hf>Hugging Face</hf>. Seus pesos estão disponíveis sob a <license>licença MIT</license>. Veja o <notice>NOTICE</notice> para mais detalhes."
+    },
+    "openSource": {
+      "question": "O ChessCam é de código aberto?",
+      "answer": "Sim. O código está no <github>GitHub</github>, sob a licença AGPL-3.0, e o modelo de reconhecimento do tabuleiro está no <hf>Hugging Face</hf>. Você também pode relatar bugs e sugerir ideias no GitHub."
+    },
+    "contact": {
+      "question": "Como entro em contato?",
+      "answer": "Mande uma mensagem no Lichess: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Fico sempre feliz em conversar sobre qualquer ideia ou problema que você tenha!"
+    }
+  }
+}

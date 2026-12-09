@@ -1,4 +1,4 @@
-import type { Color, CornerName, Game, Model, Roi } from "@chesscam/recorder";
+import type { Color, Game, Model, Roi } from "@chesscam/recorder";
 import type { Analysis } from "./engine/stockfish";
 interface Study {
   id: string,
@@ -65,7 +65,6 @@ type SetNumber = React.Dispatch<React.SetStateAction<number>>
 type SetFps = React.Dispatch<React.SetStateAction<number | null>>
 type SetStudy = React.Dispatch<React.SetStateAction<Study | null>>
 type SetRoi = React.Dispatch<React.SetStateAction<Roi | null>>
-type SetOrientation = React.Dispatch<React.SetStateAction<CornerName[] | null>>
 
 interface Camera {
   devices: MediaDeviceInfo[],
@@ -76,5 +75,5 @@ interface Camera {
 export type { 
   RootState, Study, Clock, User, EngineChoice, ModelRefs, Game, ErrorSource, AppError,
   SetBoolean, SetStringArray, SetNumber, SetFps, Mode,
-  SetStudy, VideoRef, Roi, SetRoi, CornerName, SetOrientation, Camera
+  SetStudy, VideoRef, Roi, SetRoi, Camera
 }

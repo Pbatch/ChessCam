@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Új tartalom érhető el. Újratöltöd?"
+  },
+  "home": {
+    "upload": "Feltöltés",
+    "uploadDescription": "Sakkvideóból PGN-t készít",
+    "record": "Rögzítés",
+    "recordDescription": "Játszma élő rögzítése kamerával",
+    "play": "Játék",
+    "playDescription": "Lichess-játszma valódi táblán",
+    "broadcast": "Közvetítés",
+    "broadcastDescription": "Játszma élő közvetítése a Lichessre"
+  },
+  "common": {
+    "language": "Nyelv",
+    "goHome": "Kezdőlapra",
+    "backHome": "Vissza a kezdőlapra",
+    "setup": "Beállítás",
+    "status": "Állapot",
+    "game": "Játszma",
+    "gameActions": "Játszmaműveletek",
+    "copyPgn": "PGN másolása",
+    "copiedPgn": "PGN másolva",
+    "copyPgnFailed": "A PGN nem másolható",
+    "signInLichess": "Belépés Lichess-szel",
+    "dismissError": "Hiba bezárása",
+    "noStudies": "Nincs tanulmány",
+    "rotate": "Fordítsd fekvőre az eszközt",
+    "loadingModel": "Táblafelismerő betöltése...",
+    "modelFailed": "A ChessCam nem tudta betölteni a táblafelismerő modellt. Töltsd újra az oldalt, és próbáld újra.",
+    "modelFailedReason": "A ChessCam nem tudta betölteni a táblafelismerő modellt ({{reason}}). Töltsd újra az oldalt, és próbáld újra.",
+    "close": "Bezárás"
+  },
+  "account": {
+    "menu": "Fiók és beállítások",
+    "signIn": "Belépés",
+    "signOut": "Kilépés",
+    "engine": "Motorértékelés",
+    "engineNotInPlay": "Lichessen játszva nem érhető el",
+    "help": "Súgó",
+    "videoGuides": "Videós útmutatók",
+    "pauseToSignOut": "Kilépéshez állítsd meg"
+  },
+  "errorPage": {
+    "title": "Valami hiba történt",
+    "unexpected": "A ChessCam váratlan hibába ütközött.",
+    "help": "Ha az újratöltés nem segít, a mentett adatok törlése megoldja. Ezzel a Lichessből is kilépsz.",
+    "reload": "Újratöltés",
+    "clearData": "Mentett adatok törlése"
+  },
+  "device": {
+    "select": "Eszköz kiválasztása",
+    "selected": "Eszköz: {{name}}"
+  },
+  "position": {
+    "label": "Állás: {{option}}",
+    "standard": "Alapállás",
+    "detectWhite": "Felismerés (világos lép)",
+    "detectBlack": "Felismerés (sötét lép)",
+    "detectFailed": "A kezdőállás nem állapítható meg",
+    "invalid": "Érvénytelen FEN:",
+    "set": "Kezdő FEN megadása",
+    "errors": {
+      "empty": "A tábla üres",
+      "kings": "Mindkét félnek pontosan egy királya kell legyen",
+      "oppositeCheck": "A lépésen lévő fél sakkot ad az ellenfélnek",
+      "pawnsOnBackrank": "Gyalog az első vagy az utolsó soron"
+    }
+  },
+  "board": {
+    "label": "Jelenlegi állás: {{pieces}}",
+    "empty": "üres tábla",
+    "pieceOn": "{{piece}}: {{square}}",
+    "pieces": {
+      "whiteKing": "világos király",
+      "whiteQueen": "világos vezér",
+      "whiteRook": "világos bástya",
+      "whiteBishop": "világos futó",
+      "whiteKnight": "világos huszár",
+      "whitePawn": "világos gyalog",
+      "blackKing": "sötét király",
+      "blackQueen": "sötét vezér",
+      "blackRook": "sötét bástya",
+      "blackBishop": "sötét futó",
+      "blackKnight": "sötét huszár",
+      "blackPawn": "sötét gyalog"
+    }
+  },
+  "video": {
+    "choose": "Videó kiválasztása",
+    "chooseTitle": "Videó kiválasztása",
+    "selected": "Videó: {{name}}",
+    "remove": "Videó eltávolítása: {{name}}",
+    "playFailed": "Ez a videó nem játszható le",
+    "loadFailed": "Ez a videó nem tölthető be",
+    "formatHint": "A böngésző által támogatott H.264/AAC MP4 vagy WebM fájlt használj",
+    "play": "Lejátszás (k)",
+    "pause": "Szünet (k)",
+    "replay": "Újrajátszás",
+    "seek": "Tekerés",
+    "seekValue": "{{time}} / {{duration}}",
+    "resetTracker": "Követés visszaállítása a kezdőállásra",
+    "trackerWasReset": "Követés visszaállítva",
+    "pgnWasReset": "PGN visszaállítva a kezdőállásra",
+    "speed": "Lejátszási sebesség",
+    "speedLabel": "Lejátszási sebesség {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Rögzítés",
+    "startDetecting": "Felismerés indítása",
+    "startKey": "{{action}} (k)",
+    "pause": "Szünet (k)",
+    "rec": "REC",
+    "reset": "Visszaállítás a kezdőállásra",
+    "wasReset": "Visszaállítva a kezdőállásra",
+    "detecting": "Lépések felismerése",
+    "fps": "{{fps}} FPS",
+    "unavailable": "A kamera nem érhető el",
+    "needsHttps": "A kamerához biztonságos (https) kapcsolat kell",
+    "blocked": "A kamerahozzáférés le van tiltva",
+    "allowAccess": "Engedélyezd a kamerát a böngésző beállításaiban",
+    "notFound": "Nem található kamera",
+    "connectAnother": "Csatlakoztass kamerát, vagy válassz másik eszközt",
+    "inUse": "A kamera használatban van",
+    "closeOthers": "Zárd be a kamerát használó többi alkalmazást",
+    "startFailed": "A kamera nem indítható",
+    "selectGameFirst": "Előbb válassz játszmát",
+    "selectStudyBoardFirst": "Előbb válassz tanulmányt és táblát"
+  },
+  "reset": {
+    "confirmTitle": "Nyomd meg újra a játszma visszaállításához",
+    "confirm": "Visszaállítod?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Játszma küldése a Lichessre",
+    "open": "Megnyitás a Lichessen",
+    "opened": "Játszma megnyitva a Lichessen",
+    "openFailed": "A játszma nem nyitható meg a Lichessen",
+    "addToStudy": "Hozzáadás tanulmányhoz",
+    "exported": "Játszma exportálva ide:",
+    "exportFailed": "A játszma nem exportálható Lichess-tanulmányba",
+    "signInWarning": "A belépés elhagyja ezt az oldalt, így a játszma elvész. Előbb másold ki a PGN-t, ha meg akarod tartani.",
+    "signInAnyway": "Belépés mégis"
+  },
+  "study": {
+    "select": "Tanulmány kiválasztása",
+    "selected": "Tanulmány: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Tábla kiválasztása",
+    "selected": "Tábla: {{number}}",
+    "item": "{{number}}. tábla"
+  },
+  "play": {
+    "selectGame": "Játszma kiválasztása",
+    "selectedGame": "Játszma: {{opponent}}",
+    "starting": "Játszma indul",
+    "whiteVs": "Világos – {{opponent}}",
+    "blackVs": "Sötét – {{opponent}}",
+    "loadGamesFailed": "A Lichess-játszmák nem tölthetők be",
+    "refused": "A Lichess elutasította ezt: {{move}}. Ellenőrizd, hogy a tábla egyezik-e a Lichessen lévő játszmával.",
+    "refusedReason": "A Lichess elutasította ezt: {{move}} ({{reason}}). Ellenőrizd, hogy a tábla egyezik-e a Lichessen lévő játszmával.",
+    "sendFailed": "A lépésed nem küldhető el a Lichessre. {{reason}}",
+    "retrying": "{{message}} Újrapróbálás...",
+    "lostConnection": "Megszakadt a kapcsolat a Lichess-játszmával. {{reason}}",
+    "reconnecting": "{{message}} Újracsatlakozás...",
+    "followFailed": "A Lichess-játszma nem követhető."
+  },
+  "broadcast": {
+    "updateFailed": "A Lichess-közvetítés nem frissíthető. {{reason}}",
+    "willRetry": "{{message}} A következő lépésnél újra próbálkozik."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Nem sikerült belépni a Lichessre. {{reason}}",
+    "needsAccount": "Ehhez a Lichess-fiókodra van szükség.",
+    "playReason": "A ChessCam a tábládon megtett lépéseket a Lichess-játszmáidban lépi meg, ezért szüksége van a Lichess-fiókodra.",
+    "broadcastReason": "A ChessCam a tábládon zajló játszmát az egyik Lichess-közvetítésedbe küldi, ezért szüksége van a Lichess-fiókodra.",
+    "expired": "A Lichess-belépésed lejárt. Lépj be újra.",
+    "forbidden": "A Lichess ezt nem engedélyezte. Az újbóli belépés segíthet.",
+    "notFound": "A Lichess nem találta.",
+    "rateLimited": "A Lichess korlátozza a kéréseket. Próbáld újra egy perc múlva.",
+    "serverError": "A Lichessnek problémái vannak. Próbáld újra kicsit később.",
+    "refusedReason": "A Lichess elutasította a kérést: {{reason}}",
+    "refusedStatus": "A Lichess elutasította a kérést ({{status}}).",
+    "unreachable": "A Lichess nem érhető el. Ellenőrizd a kapcsolatot."
+  },
+  "detection": {
+    "failed": "A bábufelismerés sikertelen",
+    "stopped": "A bábufelismerés leállt. Töltsd újra az oldalt."
+  },
+  "engine": {
+    "failed": "A Stockfish nem futtatható ebben a böngészőben."
+  },
+  "faq": {
+    "title": "Gyakori kérdések",
+    "sections": {
+      "gettingStarted": "Első lépések",
+      "modes": "Módok",
+      "detection": "Felismerés",
+      "saving": "A játszma mentése",
+      "about": "A ChessCamről"
+    },
+    "stand": {
+      "question": "Hol vehetek állványt?",
+      "answer": "Állványt 12,99 £-ért vehetsz itt: <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Vannak videós útmutatók?",
+      "answer": "Igen. A YouTube-on a „How to use ChessCam” lejátszási listában minden módhoz van egy rövid videó. Nyisd meg a jobb felső menüben a <b>Videós útmutatók</b> ponttal."
+    },
+    "camera": {
+      "question": "Hogyan állítsam be a kamerát?",
+      "step1": "Tedd a telefont vagy a kamerát egy állványra a tábla mellé, fekvő helyzetben.",
+      "step2": "Győződj meg róla, hogy az állvány stabil, és a kamera az egész táblát látja.",
+      "step3": "Győződj meg róla, hogy a legmagasabb bábu (a király vagy a vezér) a kamerától legtávolabbi mezőn is a képen marad.",
+      "step4": "A ChessCam magától megtalálja a táblát. Ha megvan, a videó többi része elsötétül.",
+      "step5": "A ChessCam a lehető legjobban kizoomol. Másik kamera használatához válaszd ki az <b>Eszköz</b> menüben.",
+      "halfZoom": "Beállítás 0,5x zoommal",
+      "halfZoomCaption": "Az én beállításom 0,5x zoommal",
+      "fullZoom": "Beállítás 1x zoommal",
+      "fullZoomCaption": "Az én beállításom 1x zoommal"
+    },
+    "moving": {
+      "question": "Működik az alkalmazás, ha a tábla vagy a kamera játszma közben elmozdul?",
+      "answer": "Igen. Ha a tábla vagy a kamera elmozdul, a ChessCam újra megtalálja a táblát. Keresés közben nem olvassa a lépéseket, ezért tartsd az egész táblát a képen."
+    },
+    "power": {
+      "question": "Mennyire erős eszköz kell?",
+      "answer": "Az alkalmazásnak legalább 1 FPS-sel kell futnia. A sebesség a videó jobb felső sarkában látható."
+    },
+    "record": {
+      "question": "Hogyan rögzítsek?",
+      "step1": "Koppints a <b>Rögzítés</b> gombra a kezdőlapon, vagy menj egyenesen ide: <record>https://www.chesscam.net/record</record>.",
+      "step2": "Állítsd be a kamerát (lásd: „Hogyan állítsam be a kamerát?”).",
+      "step3": "A rögzítés indításához nyomd meg a videó fölötti piros felvétel gombot, vagy a <b>K</b> billentyűt. Újbóli megnyomással szüneteltetheted.",
+      "reset": "Az újrakezdéshez nyomd meg a videó fölötti radír gombot. Ha a játszmában már vannak lépések, a megerősítéshez nyomd meg még egyszer."
+    },
+    "upload": {
+      "question": "Hogyan tölthetek fel egy játszmát?",
+      "step1": "Koppints a <b>Feltöltés</b> gombra a kezdőlapon, vagy menj egyenesen ide: <upload>https://www.chesscam.net/upload</upload>.",
+      "step2": "Koppints a <b>Videó kiválasztása</b> gombra, és válaszd ki a játszma videóját. Az MP4 (H.264/AAC) és WebM fájlok a legtöbb böngészőben működnek.",
+      "step3": "A lépések felismerésének indításához nyomd meg a videó fölötti lejátszás gombot, vagy a <b>K</b> billentyűt.",
+      "speed": "A videó fölötti sebesség gomb 1x, 2x és 4x között vált.",
+      "seek": "A videóban a csúszkával vagy a nyílbillentyűkkel ugorhatsz. Az ugrás szünetelteti a videót, így folytatás előtt ellenőrizheted a táblát. A radír gomb visszaállítja a játszmát a kezdőállásra.",
+      "eval": "A videó melletti sáv a Stockfish értékelését mutatja az állásról. A Feltöltés megnyitásakor be van kapcsolva, a Rögzítés vagy a Közvetítés megnyitásakor ki, mert a táblánál ülő játékosok láthatnák. A jobb felső menü <b>Motorértékelés</b> pontjával kapcsolhatod. Lichessen játszva sosem jelenik meg."
+    },
+    "play": {
+      "question": "Hogyan játszhatok Lichess-játszmát valódi táblán?",
+      "step1": "Indíts egy játszmát a Lichessen.",
+      "step2": "Koppints a <b>Játék</b> gombra a kezdőlapon, vagy menj egyenesen ide: <play>https://www.chesscam.net/play</play>. Ha kéri, lépj be Lichess-szel.",
+      "step3": "Állítsd be a kamerát (lásd: „Hogyan állítsam be a kamerát?”).",
+      "step4": "Válaszd ki a játszmádat a <b>Játszma kiválasztása</b> menüben.",
+      "step5": "A lépések felismerésének indításához nyomd meg a videó fölötti lejátszás gombot, vagy a <b>K</b> billentyűt.",
+      "moves": "A tábládon megtett lépéseid a Lichessre kerülnek. Az ellenfeled lépései az oldalsáv tábláján jelennek meg, így meglépheted őket a saját tábládon.",
+      "limits": "A Lichess ezt csak rapid, klasszikus és levelezési játszmákban engedi."
+    },
+    "broadcast": {
+      "question": "Hogyan közvetíthetek játszmát a Lichessre?",
+      "step1": "Hozz létre egy közvetítést a Lichess weboldalán, ha még nincs.",
+      "step2": "Koppints a <b>Közvetítés</b> gombra a kezdőlapon, vagy menj egyenesen ide: <broadcast>https://www.chesscam.net/broadcast</broadcast>. Ha kéri, lépj be Lichess-szel.",
+      "step3": "Állítsd be a kamerát (lásd: „Hogyan állítsam be a kamerát?”).",
+      "step4": "Válaszd ki a közvetítés fordulóját a <b>Tanulmány kiválasztása</b> menüben. Csak a szerkeszthető fordulók jelennek meg.",
+      "step5": "Válaszd ki a tábla számát, 1 és 64 között, a <b>Tábla kiválasztása</b> menüben.",
+      "step6": "A közvetítés indításához nyomd meg a videó fölötti piros felvétel gombot, vagy a <b>K</b> billentyűt.",
+      "moves": "Minden lépés a felismerés után azonnal a közvetítésbe kerül, az addigi teljes játszmával együtt. Ha a küldés kapcsolati hiba miatt sikertelen, a képernyő tetején hiba jelenik meg, és a következő lépés pótolja a kimaradtakat. Addig semmi nem kerül újraküldésre, így ha a játszma utolsó lépése nem ment el, ellenőrizd a közvetítést a Lichessen."
+    },
+    "position": {
+      "question": "Kezdhetek egyedi állásból?",
+      "intro": "Igen, rögzítéskor vagy feltöltéskor. Kezdés előtt állítsd fel az állást a tábládon, majd válassz az <b>Állás</b> menüből:",
+      "standard": "<b>Alapállás</b>: a szokásos kezdőállás.",
+      "white": "<b>Felismerés (világos lép)</b>: beolvassa az állást a kamerából, világos lép.",
+      "black": "<b>Felismerés (sötét lép)</b>: beolvassa az állást a kamerából, sötét lép.",
+      "check": "Felismerés után ellenőrizd a táblát az oldalsávban, mert egy rosszul beolvasott bábu megakadályozza a későbbi lépések felismerését."
+    },
+    "save": {
+      "question": "Hogyan menthetem a játszmát?",
+      "answer": "Koppints az oldalsávban a <b>PGN másolása</b> gombra, hogy a játszmát a vágólapra másold. A rögzített játszmák tartalmazzák az egyes lépésekre fordított időt attól kezdve, hogy a lépést észlelte, nagyjából másodperces pontossággal. A szünetben töltött idő nem számít."
+    },
+    "export": {
+      "question": "Hogyan küldhetem el a játszmát a Lichessre?",
+      "intro": "Rögzítés vagy feltöltés után koppints az oldalsávban a <b>PGN másolása</b> melletti <b>Lichess</b> gombra:",
+      "open": "A <b>Megnyitás a Lichessen</b> importálja a játszmát a Lichessre, és új lapon megnyitja. Nem kell belépned.",
+      "study": "A <b>Hozzáadás tanulmányhoz</b> az egyik Lichess-tanulmányodba menti a játszmát, az aktuális dátummal és idővel elnevezve. Előbb lépj be Lichess-szel a menüből. Ha nem jelenik meg tanulmány, hozz létre egyet a Lichess weboldalán.",
+      "signIn": "A belépés elhagyja az oldalt, így a folyamatban lévő játszma elvész. Előbb másold ki a PGN-t, ha meg akarod tartani."
+    },
+    "offline": {
+      "question": "Működik az alkalmazás offline?",
+      "answer": "Ha egyszer már használtad a Rögzítést vagy a Feltöltést internetkapcsolattal, offline is működnek. A játékhoz, a közvetítéshez és a Lichessre küldéshez kapcsolat kell, de a PGN-t akkor is kimásolhatod."
+    },
+    "illegal": {
+      "question": "Mi történik a szabálytalan lépésekkel?",
+      "answer": "Az alkalmazás figyelmen kívül hagyja a szabálytalan lépéseket."
+    },
+    "variants": {
+      "question": "Támogatottak a változatok?",
+      "answer": "Egyelőre nem."
+    },
+    "privacy": {
+      "question": "Privátak maradnak a videóim?",
+      "answer": "Igen. A feltöltött videókat és a kamera képét az eszközöd dolgozza fel. A ChessCam soha nem kapja meg őket."
+    },
+    "licences": {
+      "question": "Milyen licencek vonatkoznak a táblafelismerő modellre?",
+      "answer": "A modell egy MobileNetV4 kódoló saját transformer dekódolóval, a <hf>Hugging Face</hf> oldalon közzétéve. A súlyai az <license>MIT licenc</license> alatt érhetők el. A részletekért lásd a <notice>NOTICE</notice> fájlt."
+    },
+    "openSource": {
+      "question": "Nyílt forráskódú a ChessCam?",
+      "answer": "Igen. A kód a <github>GitHub</github> oldalon van, AGPL-3.0 licenc alatt, a táblafelismerő modell pedig a <hf>Hugging Face</hf> oldalon. A GitHubon hibát is jelenthetsz és ötleteket is javasolhatsz."
+    },
+    "contact": {
+      "question": "Hogyan léphetek kapcsolatba veled?",
+      "answer": "Írj nekem a Lichessen: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Mindig szívesen beszélgetek bármilyen ötletről vagy problémáról!"
+    }
+  }
+}

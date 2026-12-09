@@ -217,7 +217,7 @@
       "step1": "Placez votre téléphone ou votre caméra sur un support à côté de l'échiquier, en mode paysage.",
       "step2": "Vérifiez que le support est stable et que la caméra voit tout l'échiquier.",
       "step3": "Vérifiez que la pièce la plus haute (le roi ou la dame) reste dans le champ quand elle est posée sur la case la plus éloignée de la caméra.",
-      "step4": "Si l'échiquier est petit dans l'image, appuyez sur <b>Tracer une zone</b> et faites glisser un cadre autour.",
+      "step4": "ChessCam trouve l'échiquier tout seul. Une fois trouvé, le reste de la vidéo est assombri.",
       "step5": "ChessCam dézoome la caméra au maximum. Pour utiliser une autre caméra, choisissez-la dans le menu <b>Appareil</b>.",
       "halfZoom": "Installation avec un zoom 0,5x",
       "halfZoomCaption": "Mon installation avec un zoom 0,5x",
@@ -226,7 +226,7 @@
     },
     "moving": {
       "question": "L'application fonctionne-t-elle si l'échiquier ou la caméra bougent en cours de partie ?",
-      "answer": "Oui, tant que tout l'échiquier reste dans la zone. Si vous n'avez pas tracé de zone, tout l'échiquier doit rester dans le champ."
+      "answer": "Oui. Si l'échiquier ou la caméra bouge, ChessCam retrouve l'échiquier. Aucun coup n'est lu pendant la recherche, alors gardez tout l'échiquier dans le champ."
     },
     "power": {
       "question": "Quelle puissance doit avoir mon appareil ?",
@@ -243,9 +243,8 @@
       "question": "Comment importer une partie ?",
       "step1": "Appuyez sur <b>Importer</b> sur la page d'accueil, ou allez directement sur <upload>https://www.chesscam.net/upload</upload>.",
       "step2": "Appuyez sur <b>Choisir une vidéo</b> et sélectionnez une vidéo de la partie. Les fichiers MP4 (H.264/AAC) et WebM fonctionnent dans la plupart des navigateurs.",
-      "step3": "Si l'échiquier est petit dans la vidéo, appuyez sur <b>Tracer une zone</b> et faites glisser un cadre autour.",
-      "step4": "Appuyez sur le bouton de lecture au-dessus de la vidéo, ou sur la touche <b>K</b>, pour lancer la détection des coups.",
-      "speed": "Le bouton de vitesse au-dessus de la vidéo passe de 1x à 2x et à 4x. 1x est la plus précise.",
+      "step3": "Appuyez sur le bouton de lecture au-dessus de la vidéo, ou sur la touche <b>K</b>, pour lancer la détection des coups.",
+      "speed": "Le bouton de vitesse au-dessus de la vidéo passe de 1x à 2x et à 4x.",
       "seek": "Utilisez la barre de progression ou les flèches du clavier pour vous déplacer dans la vidéo. Cela met la vidéo en pause, pour que vous puissiez vérifier l'échiquier avant de continuer. Le bouton gomme ramène la partie à la position de départ.",
       "eval": "La barre à côté de la vidéo affiche l'évaluation de la position par Stockfish. Elle est activée quand vous ouvrez Importer, et désactivée quand vous ouvrez Enregistrer ou Diffuser, car les joueurs devant l'échiquier pourraient la voir. Changez-la avec <b>Évaluation du moteur</b> dans le menu en haut à droite. Elle ne s'affiche jamais quand vous jouez sur Lichess."
     },
@@ -276,10 +275,6 @@
       "white": "<b>Détecter (trait aux Blancs)</b> : lit la position avec la caméra, avec le trait aux Blancs.",
       "black": "<b>Détecter (trait aux Noirs)</b> : lit la position avec la caméra, avec le trait aux Noirs.",
       "check": "Vérifiez l'échiquier de la barre latérale après la détection, car une pièce mal lue empêchera de reconnaître les coups suivants."
-    },
-    "corners": {
-      "question": "Que sont les étiquettes dans les coins de la vidéo ?",
-      "answer": "Pendant la détection des coups, l'application étiquette chaque coin de la zone (ou de toute la vidéo, si vous n'avez pas tracé de zone) avec la case qu'elle pense y voir : a1, a8, h1 ou h8. Si les étiquettes sont fausses, les coups seront mal lus. Cela arrive surtout quand l'échiquier est à environ 45 degrés de la caméra : tournez alors l'échiquier ou la caméra jusqu'à ce que ses bords soient plus proches de ceux de la vidéo."
     },
     "save": {
       "question": "Comment enregistrer ma partie ?",

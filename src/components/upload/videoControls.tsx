@@ -14,12 +14,11 @@ const SEEK_STEP = 5;
 
 // YouTube-style controls over the bottom of an uploaded video: a seek bar, play/pause, a tracker reset, the time and
 // the speed. The arrows seek too.
-const VideoControls = ({ videoRef, playing, setPlaying, setText, onVisible }: {
+const VideoControls = ({ videoRef, playing, setPlaying, setText }: {
   videoRef: VideoRef,
   playing: boolean,
   setPlaying: SetBoolean,
-  setText: SetStringArray,
-  onVisible: (visible: boolean) => void
+  setText: SetStringArray
 }) => {
   const { t } = useTranslation();
   const [time, setTime] = useState(0);
@@ -76,7 +75,7 @@ const VideoControls = ({ videoRef, playing, setPlaying, setText, onVisible }: {
   }, [seekTo, videoRef]);
 
   const { barRef, visible, poke, toggle } = useOverlayControls({
-    videoRef, playing, togglePlay, onVisible, held: hover !== null, onKey
+    videoRef, playing, togglePlay, held: hover !== null, onKey
   });
 
   // Moves the seek bar every frame while it shows, as timeupdate alone would make it jump. It's set on the element

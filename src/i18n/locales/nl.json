@@ -217,7 +217,7 @@
       "step1": "Zet je telefoon of camera liggend op een standaard naast het bord.",
       "step2": "Zorg dat de standaard stevig staat en dat de camera het hele bord ziet.",
       "step3": "Zorg dat het hoogste stuk (de koning of dame) nog in beeld is als het op het veld staat dat het verst van de camera af ligt.",
-      "step4": "Als het bord klein in beeld is, tik je op <b>Gebied tekenen</b> en sleep je er een kader omheen.",
+      "step4": "ChessCam vindt het bord zelf. Zodra het gevonden is, wordt de rest van de video donkerder.",
       "step5": "ChessCam zoomt de camera zo ver mogelijk uit. Kies een andere camera in het menu <b>Apparaat</b> als je die wilt gebruiken.",
       "halfZoom": "Opstelling met 0,5x zoom",
       "halfZoomCaption": "Mijn opstelling met 0,5x zoom",
@@ -226,7 +226,7 @@
     },
     "moving": {
       "question": "Werkt de app als het bord of de camera halverwege verschuift?",
-      "answer": "Ja, zolang het hele bord binnen het gebied blijft. Als je geen gebied hebt getekend, moet het hele bord in beeld blijven."
+      "answer": "Ja. Als het bord of de camera beweegt, vindt ChessCam het bord opnieuw. Tijdens het zoeken worden geen zetten gelezen, dus houd het hele bord in beeld."
     },
     "power": {
       "question": "Hoe krachtig moet mijn apparaat zijn?",
@@ -243,9 +243,8 @@
       "question": "Hoe upload ik een partij?",
       "step1": "Tik op <b>Uploaden</b> op de startpagina, of ga direct naar <upload>https://www.chesscam.net/upload</upload>.",
       "step2": "Tik op <b>Video kiezen</b> en kies een video van de partij. MP4- (H.264/AAC) en WebM-bestanden werken in de meeste browsers.",
-      "step3": "Als het bord klein in de video is, tik je op <b>Gebied tekenen</b> en sleep je er een kader omheen.",
-      "step4": "Druk op de afspeelknop boven de video, of op <b>K</b>, om zetten te gaan herkennen.",
-      "speed": "De snelheidsknop boven de video wisselt tussen 1x, 2x en 4x. 1x is het nauwkeurigst.",
+      "step3": "Druk op de afspeelknop boven de video, of op <b>K</b>, om zetten te gaan herkennen.",
+      "speed": "De snelheidsknop boven de video wisselt tussen 1x, 2x en 4x.",
       "seek": "Gebruik de tijdbalk of de pijltjestoetsen om door de video te springen. Springen pauzeert de video, zodat je het bord kunt controleren voordat je verdergaat. De gumknop zet de partij terug naar de beginstelling.",
       "eval": "De balk naast de video toont de evaluatie van de stelling door Stockfish. Hij staat aan als je Uploaden opent, en uit als je Opnemen of Uitzenden opent, omdat de spelers aan het bord hem zouden kunnen zien. Zet hem aan of uit met <b>Engine-evaluatie</b> in het menu rechtsboven. Tijdens spelen op Lichess wordt hij nooit getoond."
     },
@@ -276,10 +275,6 @@
       "white": "<b>Herkennen (wit aan zet)</b>: leest de stelling af met de camera, met wit aan zet.",
       "black": "<b>Herkennen (zwart aan zet)</b>: leest de stelling af met de camera, met zwart aan zet.",
       "check": "Controleer na het herkennen het bord in de zijbalk, want een verkeerd gelezen stuk zorgt ervoor dat latere zetten niet herkend worden."
-    },
-    "corners": {
-      "question": "Wat zijn de labels in de hoeken van de video?",
-      "answer": "Terwijl de app zetten herkent, zet hij in elke hoek van het gebied (of van de hele video, als je geen gebied hebt getekend) het veld dat hij daar denkt te zien: a1, a8, h1 of h8. Als de labels niet kloppen, worden zetten verkeerd gelezen. Dat gebeurt vooral als het bord ongeveer 45 graden ten opzichte van de camera staat, dus draai het bord of de camera tot de randen van het bord dichter bij de randen van de video liggen."
     },
     "save": {
       "question": "Hoe sla ik mijn partij op?",

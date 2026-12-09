@@ -26,13 +26,12 @@ const MODES = {
 // YouTube-style controls over the camera: start and pause in one button, a reset (record and broadcast), and how
 // long detection has been running for (record and broadcast). Like the moves' times in record mode, the time starts
 // again when detection starts on a game without moves.
-const CameraControls = ({ mode, videoRef, playing, setPlaying, setText, onVisible, blocked = null }: {
+const CameraControls = ({ mode, videoRef, playing, setPlaying, setText, blocked = null }: {
   mode: CameraMode,
   videoRef: VideoRef,
   playing: boolean,
   setPlaying: SetBoolean,
   setText: SetStringArray,
-  onVisible: (visible: boolean) => void,
   // Holds back starting (the button, K and a click on the video), and says why. Pausing is never held back.
   blocked?: StartBlock | null
 }) => {
@@ -60,7 +59,7 @@ const CameraControls = ({ mode, videoRef, playing, setPlaying, setText, onVisibl
     if (!playing && blocked !== null) return;
     setPlaying(!playing);
   }, [blocked, playing, setPlaying]);
-  const { barRef, visible, poke, toggle } = useOverlayControls({ videoRef, playing, togglePlay, onVisible });
+  const { barRef, visible, poke, toggle } = useOverlayControls({ videoRef, playing, togglePlay });
 
   const reset = () => {
     setPlaying(false);

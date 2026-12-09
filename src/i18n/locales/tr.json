@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Yeni içerik var. Yeniden yüklensin mi?"
+  },
+  "home": {
+    "upload": "Yükle",
+    "uploadDescription": "Bir satranç videosunu PGN'ye dönüştür",
+    "record": "Kaydet",
+    "recordDescription": "Bir oyunu kamerayla canlı kaydet",
+    "play": "Oyna",
+    "playDescription": "Bir Lichess oyununu gerçek tahtada oyna",
+    "broadcast": "Yayın",
+    "broadcastDescription": "Bir oyunu Lichess'te canlı yayınla"
+  },
+  "common": {
+    "language": "Dil",
+    "goHome": "Ana sayfaya git",
+    "backHome": "Ana sayfaya dön",
+    "setup": "Kurulum",
+    "status": "Durum",
+    "game": "Oyun",
+    "gameActions": "Oyun işlemleri",
+    "copyPgn": "PGN'yi kopyala",
+    "copiedPgn": "PGN kopyalandı",
+    "copyPgnFailed": "PGN kopyalanamadı",
+    "signInLichess": "Lichess ile giriş yap",
+    "dismissError": "Hatayı kapat",
+    "noStudies": "Çalışma bulunamadı",
+    "rotate": "Cihazını yatay çevir",
+    "loadingModel": "Tahta tanıyıcı yükleniyor...",
+    "modelFailed": "ChessCam tahta tanıma modelini yükleyemedi. Lütfen sayfayı yenileyip tekrar dene.",
+    "modelFailedReason": "ChessCam tahta tanıma modelini yükleyemedi ({{reason}}). Lütfen sayfayı yenileyip tekrar dene.",
+    "close": "Kapat"
+  },
+  "account": {
+    "menu": "Hesap ve ayarlar",
+    "signIn": "Giriş yap",
+    "signOut": "Çıkış yap",
+    "engine": "Motor değerlendirmesi",
+    "engineNotInPlay": "Lichess'te oynarken kullanılamaz",
+    "help": "Yardım",
+    "videoGuides": "Video rehberleri",
+    "pauseToSignOut": "Çıkış için duraklat"
+  },
+  "errorPage": {
+    "title": "Bir şeyler ters gitti",
+    "unexpected": "ChessCam beklenmedik bir hatayla karşılaştı.",
+    "help": "Yenilemek işe yaramazsa kayıtlı verileri temizlemek sorunu çözer. Bu, Lichess oturumunu da kapatır.",
+    "reload": "Yenile",
+    "clearData": "Kayıtlı verileri temizle"
+  },
+  "device": {
+    "select": "Cihaz seç",
+    "selected": "Cihaz: {{name}}"
+  },
+  "position": {
+    "label": "Konum: {{option}}",
+    "standard": "Standart",
+    "detectWhite": "Algıla (sıra Beyazda)",
+    "detectBlack": "Algıla (sıra Siyahta)",
+    "detectFailed": "Başlangıç konumu belirlenemedi",
+    "invalid": "Geçersiz FEN:",
+    "set": "Başlangıç FEN'i ayarla",
+    "errors": {
+      "empty": "Tahta boş",
+      "kings": "Her tarafın tam olarak bir şahı olmalı",
+      "oppositeCheck": "Sırası gelen taraf rakibine şah çekiyor",
+      "pawnsOnBackrank": "Piyonlar ilk ya da son yatayda"
+    }
+  },
+  "board": {
+    "label": "Güncel konum: {{pieces}}",
+    "empty": "boş tahta",
+    "pieceOn": "{{square}} karesinde {{piece}}",
+    "pieces": {
+      "whiteKing": "beyaz şah",
+      "whiteQueen": "beyaz vezir",
+      "whiteRook": "beyaz kale",
+      "whiteBishop": "beyaz fil",
+      "whiteKnight": "beyaz at",
+      "whitePawn": "beyaz piyon",
+      "blackKing": "siyah şah",
+      "blackQueen": "siyah vezir",
+      "blackRook": "siyah kale",
+      "blackBishop": "siyah fil",
+      "blackKnight": "siyah at",
+      "blackPawn": "siyah piyon"
+    }
+  },
+  "video": {
+    "choose": "Video seç",
+    "chooseTitle": "Video seç",
+    "selected": "Video: {{name}}",
+    "remove": "Videoyu kaldır: {{name}}",
+    "playFailed": "Bu video oynatılamıyor",
+    "loadFailed": "Bu video yüklenemiyor",
+    "formatHint": "Tarayıcının desteklediği bir H.264/AAC MP4 ya da WebM dosyası kullan",
+    "play": "Oynat (k)",
+    "pause": "Duraklat (k)",
+    "replay": "Yeniden oynat",
+    "seek": "Sar",
+    "seekValue": "{{time}} / {{duration}}",
+    "resetTracker": "Takibi başlangıç konumuna sıfırla",
+    "trackerWasReset": "Takip sıfırlandı",
+    "pgnWasReset": "PGN başlangıç konumuna sıfırlandı",
+    "speed": "Oynatma hızı",
+    "speedLabel": "Oynatma hızı {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Kaydet",
+    "startDetecting": "Algılamayı başlat",
+    "startKey": "{{action}} (k)",
+    "pause": "Duraklat (k)",
+    "rec": "REC",
+    "reset": "Başlangıç konumuna sıfırla",
+    "wasReset": "Başlangıç konumuna sıfırlandı",
+    "detecting": "Hamleler algılanıyor",
+    "fps": "{{fps}} FPS",
+    "unavailable": "Kamera kullanılamıyor",
+    "needsHttps": "Kamera güvenli (https) bir bağlantı gerektirir",
+    "blocked": "Kamera erişimi engellendi",
+    "allowAccess": "Tarayıcı ayarlarından kamera erişimine izin ver",
+    "notFound": "Kamera bulunamadı",
+    "connectAnother": "Bir kamera bağla ya da başka bir cihaz seç",
+    "inUse": "Kamera kullanımda",
+    "closeOthers": "Kamerayı kullanan diğer uygulamaları kapat",
+    "startFailed": "Kamera başlatılamadı",
+    "selectGameFirst": "Önce bir oyun seç",
+    "selectStudyBoardFirst": "Önce bir çalışma ve tahta seç"
+  },
+  "reset": {
+    "confirmTitle": "Oyunu sıfırlamak için tekrar bas",
+    "confirm": "Sıfırla?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Oyunu Lichess'e gönder",
+    "open": "Lichess'te aç",
+    "opened": "Oyun Lichess'te açıldı",
+    "openFailed": "Oyun Lichess'te açılamadı",
+    "addToStudy": "Çalışmaya ekle",
+    "exported": "Oyun şuraya aktarıldı:",
+    "exportFailed": "Oyun Lichess çalışmasına aktarılamadı",
+    "signInWarning": "Giriş yapmak bu sayfadan çıkar, bu yüzden bu oyun kaybolur. Saklamak için önce PGN'yi kopyala.",
+    "signInAnyway": "Yine de giriş yap"
+  },
+  "study": {
+    "select": "Çalışma seç",
+    "selected": "Çalışma: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Tahta seç",
+    "selected": "Tahta: {{number}}",
+    "item": "Tahta {{number}}"
+  },
+  "play": {
+    "selectGame": "Oyun seç",
+    "selectedGame": "Oyun: {{opponent}}",
+    "starting": "Oyun başlıyor",
+    "whiteVs": "Beyaz - {{opponent}}",
+    "blackVs": "Siyah - {{opponent}}",
+    "loadGamesFailed": "Lichess oyunları yüklenemedi",
+    "refused": "Lichess {{move}} hamlesini reddetti. Tahtanın Lichess'teki oyunla aynı olduğunu kontrol et.",
+    "refusedReason": "Lichess {{move}} hamlesini reddetti ({{reason}}). Tahtanın Lichess'teki oyunla aynı olduğunu kontrol et.",
+    "sendFailed": "Hamlen Lichess'e gönderilemedi. {{reason}}",
+    "retrying": "{{message}} Yeniden deneniyor...",
+    "lostConnection": "Lichess oyunuyla bağlantı koptu. {{reason}}",
+    "reconnecting": "{{message}} Yeniden bağlanılıyor...",
+    "followFailed": "Lichess oyunu takip edilemedi."
+  },
+  "broadcast": {
+    "updateFailed": "Lichess yayını güncellenemedi. {{reason}}",
+    "willRetry": "{{message}} Bir sonraki hamlede tekrar denenecek."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Lichess'e giriş yapılamadı. {{reason}}",
+    "needsAccount": "Bunun için Lichess hesabın gerekiyor.",
+    "playReason": "ChessCam tahtanda yaptığın hamleleri Lichess oyunlarında oynar, bu yüzden Lichess hesabına ihtiyaç duyar.",
+    "broadcastReason": "ChessCam tahtandaki oyunu Lichess yayınlarından birine aktarır, bu yüzden Lichess hesabına ihtiyaç duyar.",
+    "expired": "Lichess oturumunun süresi doldu. Lütfen tekrar giriş yap.",
+    "forbidden": "Lichess buna izin vermedi. Tekrar giriş yapmak işe yarayabilir.",
+    "notFound": "Lichess bunu bulamadı.",
+    "rateLimited": "Lichess istekleri sınırlıyor. Bir dakika sonra tekrar dene.",
+    "serverError": "Lichess'te sorun var. Birazdan tekrar dene.",
+    "refusedReason": "Lichess isteği reddetti: {{reason}}",
+    "refusedStatus": "Lichess isteği reddetti ({{status}}).",
+    "unreachable": "Lichess'e ulaşılamadı. Bağlantını kontrol et."
+  },
+  "detection": {
+    "failed": "Taş algılama başarısız oldu",
+    "stopped": "Taş algılama durdu. Lütfen sayfayı yenile."
+  },
+  "engine": {
+    "failed": "Stockfish bu tarayıcıda çalıştırılamıyor."
+  },
+  "faq": {
+    "title": "Sık Sorulan Sorular",
+    "sections": {
+      "gettingStarted": "Başlarken",
+      "modes": "Modlar",
+      "detection": "Algılama",
+      "saving": "Oyununu kaydetmek",
+      "about": "ChessCam hakkında"
+    },
+    "stand": {
+      "question": "Telefon standını nereden alabilirim?",
+      "answer": "12,99 £ karşılığında şuradan bir stand alabilirsin: <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Video rehberleri var mı?",
+      "answer": "Evet. YouTube'daki \"How to use ChessCam\" oynatma listesinde her mod için kısa bir video var. Sağ üstteki menüden <b>Video rehberleri</b> ile aç."
+    },
+    "camera": {
+      "question": "Kamerayı nasıl yerleştiririm?",
+      "step1": "Telefonunu ya da kameranı tahtanın yanındaki bir standa, yatay olarak yerleştir.",
+      "step2": "Standın sağlam olduğundan ve kameranın tahtanın tamamını gördüğünden emin ol.",
+      "step3": "En uzun taş (şah ya da vezir) kameraya en uzak kareye konduğunda hâlâ görüntüde olduğundan emin ol.",
+      "step4": "ChessCam tahtayı kendisi bulur. Bulduğunda videonun geri kalanı karartılır.",
+      "step5": "ChessCam kamerayı olabildiğince uzaklaştırır. Başka bir kamera kullanmak için <b>Cihaz</b> menüsünden seç.",
+      "halfZoom": "0.5x yakınlaştırma düzeni",
+      "halfZoomCaption": "0.5x yakınlaştırmayla düzenim",
+      "fullZoom": "1x yakınlaştırma düzeni",
+      "fullZoomCaption": "1x yakınlaştırmayla düzenim"
+    },
+    "moving": {
+      "question": "Tahta ya da kamera oyunun ortasında kayarsa uygulama çalışır mı?",
+      "answer": "Evet. Tahta ya da kamera hareket ederse ChessCam tahtayı yeniden bulur. Ararken hamle okunmaz, bu yüzden tahtanın tamamını görüntüde tut."
+    },
+    "power": {
+      "question": "Cihazım ne kadar güçlü olmalı?",
+      "answer": "Uygulamanın en az 1 FPS ile çalışması gerekir. Hız, videonun sağ üst köşesinde gösterilir."
+    },
+    "record": {
+      "question": "Nasıl kayıt yaparım?",
+      "step1": "Ana sayfada <b>Kaydet</b>'e dokun ya da doğrudan <record>https://www.chesscam.net/record</record> adresine git.",
+      "step2": "Kameranı yerleştir (bkz. \"Kamerayı nasıl yerleştiririm?\").",
+      "step3": "Kaydı başlatmak için videonun üstündeki kırmızı kayıt düğmesine ya da <b>K</b> tuşuna bas. Duraklatmak için tekrar bas.",
+      "reset": "Baştan başlamak için videonun üstündeki silgi düğmesine bas. Oyunda hamle varsa onaylamak için ikinci kez bas."
+    },
+    "upload": {
+      "question": "Bir oyunu nasıl yüklerim?",
+      "step1": "Ana sayfada <b>Yükle</b>'ye dokun ya da doğrudan <upload>https://www.chesscam.net/upload</upload> adresine git.",
+      "step2": "<b>Video seç</b>'e dokun ve oyunun videosunu seç. MP4 (H.264/AAC) ve WebM dosyaları çoğu tarayıcıda çalışır.",
+      "step3": "Hamleleri algılamaya başlamak için videonun üstündeki oynat düğmesine ya da <b>K</b> tuşuna bas.",
+      "speed": "Videonun üstündeki hız düğmesi 1x, 2x ve 4x arasında geçiş yapar.",
+      "seek": "Videoda ilerlemek için ilerleme çubuğunu ya da ok tuşlarını kullan. Atlamak videoyu duraklatır, böylece devam etmeden önce tahtayı kontrol edebilirsin. Silgi düğmesi oyunu başlangıç konumuna sıfırlar.",
+      "eval": "Videonun yanındaki çubuk Stockfish'in konum değerlendirmesini gösterir. Yükle'yi açtığında açık, Kaydet ya da Yayın'ı açtığında kapalıdır, çünkü tahtadaki oyuncular onu görebilir. Sağ üstteki menüden <b>Motor değerlendirmesi</b> ile değiştir. Lichess'te oynarken asla gösterilmez."
+    },
+    "play": {
+      "question": "Bir Lichess oyununu gerçek tahtada nasıl oynarım?",
+      "step1": "Lichess'te bir oyun başlat.",
+      "step2": "Ana sayfada <b>Oyna</b>'ya dokun ya da doğrudan <play>https://www.chesscam.net/play</play> adresine git. İstenirse Lichess ile giriş yap.",
+      "step3": "Kameranı yerleştir (bkz. \"Kamerayı nasıl yerleştiririm?\").",
+      "step4": "Oyununu <b>Oyun seç</b> menüsünden seç.",
+      "step5": "Hamleleri algılamaya başlamak için videonun üstündeki oynat düğmesine ya da <b>K</b> tuşuna bas.",
+      "moves": "Tahtanda yaptığın hamleler Lichess'e gönderilir. Rakibinin hamleleri yan paneldeki tahtada gösterilir, böylece onları kendi tahtanda oynayabilirsin.",
+      "limits": "Lichess buna yalnızca Hızlı, Klasik ve Yazışmalı oyunlarda izin verir."
+    },
+    "broadcast": {
+      "question": "Bir oyunu Lichess'te nasıl yayınlarım?",
+      "step1": "Henüz yoksa Lichess sitesinde bir yayın oluştur.",
+      "step2": "Ana sayfada <b>Yayın</b>'a dokun ya da doğrudan <broadcast>https://www.chesscam.net/broadcast</broadcast> adresine git. İstenirse Lichess ile giriş yap.",
+      "step3": "Kameranı yerleştir (bkz. \"Kamerayı nasıl yerleştiririm?\").",
+      "step4": "Yayın turunu <b>Çalışma seç</b> menüsünden seç. Yalnızca düzenleyebildiğin turlar listelenir.",
+      "step5": "1 ile 64 arasındaki tahta numarasını <b>Tahta seç</b> menüsünden seç.",
+      "step6": "Yayını başlatmak için videonun üstündeki kırmızı kayıt düğmesine ya da <b>K</b> tuşuna bas.",
+      "moves": "Her hamle algılandığı anda o ana kadarki tüm oyunla birlikte yayına gönderilir. Bir bağlantı sorunu yüzünden gönderim başarısız olursa ekranın üstünde bir hata görünür ve sonraki hamle eksik kalanı tamamlar. O zamana kadar hiçbir şey yeniden gönderilmez, bu yüzden oyunun son hamlesi gönderilemezse yayını Lichess'te kontrol et."
+    },
+    "position": {
+      "question": "Özel bir konumdan başlayabilir miyim?",
+      "intro": "Evet, kayıt yaparken ya da yüklerken. Başlamadan önce konumu tahtanda kur, ardından <b>Konum</b> menüsünden bir seçenek seç:",
+      "standard": "<b>Standart</b>: normal başlangıç konumu.",
+      "white": "<b>Algıla (sıra Beyazda)</b>: konumu kameradan okur, sıra Beyazdadır.",
+      "black": "<b>Algıla (sıra Siyahta)</b>: konumu kameradan okur, sıra Siyahtadır.",
+      "check": "Algıladıktan sonra yan paneldeki tahtayı kontrol et, çünkü yanlış okunan bir taş sonraki hamlelerin tanınmasını engeller."
+    },
+    "save": {
+      "question": "Oyunumu nasıl kaydederim?",
+      "answer": "Oyunu panoya kopyalamak için yan paneldeki <b>PGN'yi kopyala</b>'ya dokun. Kaydedilen oyunlar, görüldüğü andan itibaren her hamlenin süresini yaklaşık bir saniye hassasiyetle içerir. Duraklatılan süre sayılmaz."
+    },
+    "export": {
+      "question": "Oyunumu Lichess'e nasıl gönderirim?",
+      "intro": "Bir oyunu kaydettikten ya da yükledikten sonra yan panelde <b>PGN'yi kopyala</b>'nın yanındaki <b>Lichess</b>'e dokun:",
+      "open": "<b>Lichess'te aç</b> oyunu Lichess'e aktarır ve yeni bir sekmede açar. Giriş yapman gerekmez.",
+      "study": "<b>Çalışmaya ekle</b> oyunu Lichess çalışmalarından birine, o anki tarih ve saatle adlandırarak kaydeder. Önce menüden Lichess ile giriş yap. Hiç çalışma listelenmiyorsa Lichess sitesinde bir tane oluştur.",
+      "signIn": "Giriş yapmak sayfadan çıkar, bu yüzden devam eden bir oyun kaybolur. Saklamak için önce PGN'yi kopyala."
+    },
+    "offline": {
+      "question": "Uygulama çevrimdışı çalışır mı?",
+      "answer": "Kaydet ya da Yükle'yi bir kez internet bağlantısıyla kullandıktan sonra çevrimdışı da çalışırlar. Oynamak, yayınlamak ve oyunları Lichess'e göndermek bağlantı gerektirir, ama PGN'yi yine de kopyalayabilirsin."
+    },
+    "illegal": {
+      "question": "Kural dışı hamleler nasıl ele alınır?",
+      "answer": "Uygulama kural dışı hamleleri yok sayar."
+    },
+    "variants": {
+      "question": "Varyantlar destekleniyor mu?",
+      "answer": "Şu an için hayır."
+    },
+    "privacy": {
+      "question": "Videolarım gizli kalıyor mu?",
+      "answer": "Evet. Yüklenen videolar ve kamera görüntüsü senin cihazında işlenir. ChessCam onları hiçbir zaman almaz."
+    },
+    "licences": {
+      "question": "Tahta tanıma modeli hangi lisanslarla sunuluyor?",
+      "answer": "Model, özel bir transformer kod çözücüye sahip bir MobileNetV4 kodlayıcıdır ve <hf>Hugging Face</hf>'te yayınlanmıştır. Ağırlıkları <license>MIT lisansı</license> altında sunulur. Ayrıntılar için <notice>NOTICE</notice> dosyasına bak."
+    },
+    "openSource": {
+      "question": "ChessCam açık kaynak mı?",
+      "answer": "Evet. Kod AGPL-3.0 lisansıyla <github>GitHub</github>'da, tahta tanıma modeli ise <hf>Hugging Face</hf>'te. Hataları bildirmek ve fikir önermek için de GitHub'ı kullanabilirsin."
+    },
+    "contact": {
+      "question": "Nasıl iletişime geçebilirim?",
+      "answer": "Bana Lichess'te mesaj gönder: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Aklındaki her türlü fikir ya da sorun hakkında konuşmaktan her zaman memnuniyet duyarım!"
+    }
+  }
+}

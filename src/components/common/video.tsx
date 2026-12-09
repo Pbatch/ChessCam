@@ -4,20 +4,16 @@ import { useEffect, useRef, useState } from "react";
 import { getMoveText, type Recorder } from "@chesscam/recorder";
 import { MEDIA_ASPECT_RATIO } from "../../utils/constants";
 import type {
-  CornerName, Game, Mode, ModelRefs, Roi, SetRoi,
+  Game, Mode, ModelRefs, Roi, SetRoi,
   SetBoolean, SetStringArray, VideoRef
 } from "../../types";
 import { makeBoard, useGame } from "../../slices/gameSlice";
 import RoiOverlay from "./roiOverlay";
-import OrientationMarkers from "./orientationMarkers";
 import FpsDisplay from "./fpsDisplay";
 import EvalGauge from "./evalGauge";
 import VideoControls from "../upload/videoControls";
 import CameraControls from "./cameraControls";
 import type { StartBlock } from "./cameraControls";
-
-// The controls' height over the video, in px, as in .video-controls: uploads have a seek bar above the buttons
-const CONTROLS_HEIGHT = { upload: 52, camera: 40 };
 
 const Video = ({ modelRef, videoRef, playing,
   setPlaying, setText, mode, roi, setRoi,
@@ -39,13 +35,10 @@ const Video = ({ modelRef, videoRef, playing,
 
   const [recorder, setRecorder] = useState<Recorder | null>(null);
   const moveTextRef = useRef<string>("");
-  const [orientation, setOrientation] = useState<CornerName[] | null>(null);
   // Cameras return whichever native mode is closest to the request, so the real shape is only known once frames arrive
   const [aspectRatio, setAspectRatio] = useState<number>(MEDIA_ASPECT_RATIO);
   // Kept here rather than in VideoAndSidebar, so its updates re-render only the video and not the sidebar
   const [fps, setFps] = useState<number | null>(null);
-  // Whether the upload controls show over the bottom of the video, which the corner markers then move clear of
-  const [controlsVisible, setControlsVisible] = useState<boolean>(false);
   const showControls: boolean = canPlay;
 
   useEffect(() => {
@@ -59,7 +52,7 @@ const Video = ({ modelRef, videoRef, playing,
     if (model === null || video === null) {
       return;
     }
-    const found = findPieces({ model, video, setText, setFps, setOrientation, setRoi, moveTextRef, mode });
+    const found = findPieces({ model, video, setText, setFps, setRoi, moveTextRef, mode });
     setRecorder(found.recorder);
     return () => {
       setRecorder(null);
@@ -109,7 +102,6 @@ const Video = ({ modelRef, videoRef, playing,
     setAspectRatio(video.videoWidth / video.videoHeight);
     // The board is looked for afresh, as a region found at the old size no longer lines up
     recorder?.setRoi(null);
-    setOrientation(null);
   }
 
   const onCanPlay = () => {
@@ -120,7 +112,6 @@ const Video = ({ modelRef, videoRef, playing,
     setCanPlay(false);
     // A new source may show the board elsewhere, or have a different resolution
     recorder?.setRoi(null);
-    setOrientation(null);
   }
 
   const onError = () => {
@@ -150,16 +141,13 @@ const Video = ({ modelRef, videoRef, playing,
             <video ref={videoRef} autoPlay={mode !== "upload"} playsInline={true} muted={true} disablePictureInPicture={true}
               className="video-live__video" onResize={onResize}
               onCanPlay={onCanPlay} onLoadStart={onLoadStart} onError={onError} onEnded={onEnded} />
-            {/* Only over a picture, and once the board is found: while a new video loads, or the board is looked for,
-                no region or corners apply */}
+            {/* Only over a picture: while a new video loads, no region applies */}
             {canPlay && <RoiOverlay videoRef={videoRef} roi={roi} />}
-            {canPlay && (roi !== null) && <OrientationMarkers videoRef={videoRef} roi={roi} orientation={orientation}
-              bottomInset={(showControls && controlsVisible) ? CONTROLS_HEIGHT[mode === "upload" ? "upload" : "camera"] : 0} />}
             <FpsDisplay fps={fps} />
             {showControls && (mode === "upload") && <VideoControls videoRef={videoRef} playing={playing}
-              setPlaying={setPlaying} setText={setText} onVisible={setControlsVisible} />}
+              setPlaying={setPlaying} setText={setText} />}
             {showControls && (mode !== "upload") && <CameraControls mode={mode} videoRef={videoRef} playing={playing}
-              setPlaying={setPlaying} setText={setText} onVisible={setControlsVisible} blocked={startBlock} />}
+              setPlaying={setPlaying} setText={setText} blocked={startBlock} />}
           </div>
         </div>
         {engineEnabled && <EvalGauge />}

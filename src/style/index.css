@@ -550,18 +550,6 @@ a, button, input, label, select, summary, textarea {
   box-shadow: 0 0 0 9999px rgb(0 0 0 / 25%);
 }
 
-.orientation-marker {
-  position: absolute;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: white;
-  /* Set explicitly, as the dark theme's inherited text colour is light */
-  color: #212529;
-  pointer-events: none;
-  user-select: none;
-}
-
 /* Landscape phones (e.g. a Pixel 7a in Chrome has ~330px): tighter spacing */
 @media (max-height: 450px) {
   :root {
@@ -871,8 +859,4 @@ a, button, input, label, select, summary, textarea {
   font-size: 0.8125rem;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
-}
-
-.orientation-marker {
-  transition: top 0.25s ease;
 }

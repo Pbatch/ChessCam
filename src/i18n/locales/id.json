@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Konten baru tersedia. Muat ulang?"
+  },
+  "home": {
+    "upload": "Unggah",
+    "uploadDescription": "Ubah video catur menjadi PGN",
+    "record": "Rekam",
+    "recordDescription": "Rekam permainan secara langsung dengan kamera",
+    "play": "Main",
+    "playDescription": "Mainkan permainan Lichess di papan sungguhan",
+    "broadcast": "Siaran",
+    "broadcastDescription": "Siarkan permainan ke Lichess secara langsung"
+  },
+  "common": {
+    "language": "Bahasa",
+    "goHome": "Ke beranda",
+    "backHome": "Kembali ke beranda",
+    "setup": "Pengaturan",
+    "status": "Status",
+    "game": "Permainan",
+    "gameActions": "Tindakan permainan",
+    "copyPgn": "Salin PGN",
+    "copiedPgn": "PGN disalin",
+    "copyPgnFailed": "Tidak dapat menyalin PGN",
+    "signInLichess": "Masuk dengan Lichess",
+    "dismissError": "Tutup galat",
+    "noStudies": "Tidak ada studi",
+    "rotate": "Putar perangkat ke mode lanskap",
+    "loadingModel": "Memuat pengenal papan...",
+    "modelFailed": "ChessCam tidak dapat memuat model pengenalan papan. Muat ulang dan coba lagi.",
+    "modelFailedReason": "ChessCam tidak dapat memuat model pengenalan papan ({{reason}}). Muat ulang dan coba lagi.",
+    "close": "Tutup"
+  },
+  "account": {
+    "menu": "Akun dan pengaturan",
+    "signIn": "Masuk",
+    "signOut": "Keluar",
+    "engine": "Evaluasi mesin",
+    "engineNotInPlay": "Tidak tersedia saat bermain di Lichess",
+    "help": "Bantuan",
+    "videoGuides": "Panduan video",
+    "pauseToSignOut": "Jeda untuk keluar"
+  },
+  "errorPage": {
+    "title": "Terjadi kesalahan",
+    "unexpected": "ChessCam mengalami galat tak terduga.",
+    "help": "Jika memuat ulang tidak membantu, hapus data tersimpan. Ini juga akan mengeluarkan Anda dari Lichess.",
+    "reload": "Muat ulang",
+    "clearData": "Hapus data tersimpan"
+  },
+  "device": {
+    "select": "Pilih perangkat",
+    "selected": "Perangkat: {{name}}"
+  },
+  "position": {
+    "label": "Posisi: {{option}}",
+    "standard": "Standar",
+    "detectWhite": "Deteksi (Putih jalan)",
+    "detectBlack": "Deteksi (Hitam jalan)",
+    "detectFailed": "Tidak dapat menentukan posisi awal",
+    "invalid": "FEN tidak valid:",
+    "set": "Atur FEN awal",
+    "errors": {
+      "empty": "Papan kosong",
+      "kings": "Setiap pihak harus punya tepat satu raja",
+      "oppositeCheck": "Pihak yang jalan sedang menyekak lawan",
+      "pawnsOnBackrank": "Pion di baris pertama atau terakhir"
+    }
+  },
+  "board": {
+    "label": "Posisi saat ini: {{pieces}}",
+    "empty": "papan kosong",
+    "pieceOn": "{{piece}} di {{square}}",
+    "pieces": {
+      "whiteKing": "raja putih",
+      "whiteQueen": "menteri putih",
+      "whiteRook": "benteng putih",
+      "whiteBishop": "gajah putih",
+      "whiteKnight": "kuda putih",
+      "whitePawn": "pion putih",
+      "blackKing": "raja hitam",
+      "blackQueen": "menteri hitam",
+      "blackRook": "benteng hitam",
+      "blackBishop": "gajah hitam",
+      "blackKnight": "kuda hitam",
+      "blackPawn": "pion hitam"
+    }
+  },
+  "video": {
+    "choose": "Pilih video",
+    "chooseTitle": "Pilih video",
+    "selected": "Video: {{name}}",
+    "remove": "Hapus video: {{name}}",
+    "playFailed": "Tidak dapat memutar video ini",
+    "loadFailed": "Tidak dapat memuat video ini",
+    "formatHint": "Gunakan file MP4 H.264/AAC atau WebM yang didukung browser",
+    "play": "Putar (k)",
+    "pause": "Jeda (k)",
+    "replay": "Putar ulang",
+    "seek": "Geser",
+    "seekValue": "{{time}} dari {{duration}}",
+    "resetTracker": "Atur ulang pelacak ke posisi awal",
+    "trackerWasReset": "Pelacak diatur ulang",
+    "pgnWasReset": "PGN diatur ulang ke posisi awal",
+    "speed": "Kecepatan putar",
+    "speedLabel": "Kecepatan putar {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Rekam",
+    "startDetecting": "Mulai deteksi",
+    "startKey": "{{action}} (k)",
+    "pause": "Jeda (k)",
+    "rec": "REC",
+    "reset": "Atur ulang ke posisi awal",
+    "wasReset": "Diatur ulang ke posisi awal",
+    "detecting": "Mendeteksi langkah",
+    "fps": "{{fps}} FPS",
+    "unavailable": "Kamera tidak tersedia",
+    "needsHttps": "Kamera memerlukan koneksi aman (https)",
+    "blocked": "Akses kamera diblokir",
+    "allowAccess": "Izinkan akses kamera di pengaturan browser",
+    "notFound": "Kamera tidak ditemukan",
+    "connectAnother": "Hubungkan kamera atau pilih perangkat lain",
+    "inUse": "Kamera sedang digunakan",
+    "closeOthers": "Tutup aplikasi lain yang memakai kamera",
+    "startFailed": "Tidak dapat memulai kamera",
+    "selectGameFirst": "Pilih permainan dulu",
+    "selectStudyBoardFirst": "Pilih studi dan papan dulu"
+  },
+  "reset": {
+    "confirmTitle": "Tekan lagi untuk mengatur ulang permainan",
+    "confirm": "Atur ulang?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Kirim permainan ke Lichess",
+    "open": "Buka di Lichess",
+    "opened": "Permainan dibuka di Lichess",
+    "openFailed": "Tidak dapat membuka permainan di Lichess",
+    "addToStudy": "Tambahkan ke studi",
+    "exported": "Permainan diekspor ke",
+    "exportFailed": "Tidak dapat mengekspor permainan ke studi Lichess",
+    "signInWarning": "Masuk akan meninggalkan halaman ini, jadi permainan ini akan hilang. Salin PGN dulu untuk menyimpannya.",
+    "signInAnyway": "Tetap masuk"
+  },
+  "study": {
+    "select": "Pilih studi",
+    "selected": "Studi: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Pilih papan",
+    "selected": "Papan: {{number}}",
+    "item": "Papan {{number}}"
+  },
+  "play": {
+    "selectGame": "Pilih permainan",
+    "selectedGame": "Permainan: {{opponent}}",
+    "starting": "Memulai permainan",
+    "whiteVs": "Putih vs {{opponent}}",
+    "blackVs": "Hitam vs {{opponent}}",
+    "loadGamesFailed": "Tidak dapat memuat permainan Lichess",
+    "refused": "Lichess menolak {{move}}. Pastikan papan sesuai dengan permainan di Lichess.",
+    "refusedReason": "Lichess menolak {{move}} ({{reason}}). Pastikan papan sesuai dengan permainan di Lichess.",
+    "sendFailed": "Tidak dapat mengirim langkah Anda ke Lichess. {{reason}}",
+    "retrying": "{{message}} Mencoba lagi...",
+    "lostConnection": "Koneksi ke permainan Lichess terputus. {{reason}}",
+    "reconnecting": "{{message}} Menghubungkan ulang...",
+    "followFailed": "Tidak dapat mengikuti permainan Lichess."
+  },
+  "broadcast": {
+    "updateFailed": "Tidak dapat memperbarui siaran Lichess. {{reason}}",
+    "willRetry": "{{message}} Akan dicoba lagi pada langkah berikutnya."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Tidak dapat masuk ke Lichess. {{reason}}",
+    "needsAccount": "Ini memerlukan akun Lichess Anda.",
+    "playReason": "ChessCam memainkan langkah yang Anda lakukan di papan dalam permainan Lichess Anda, jadi perlu akun Lichess Anda.",
+    "broadcastReason": "ChessCam menyiarkan permainan di papan Anda ke salah satu siaran Lichess Anda, jadi perlu akun Lichess Anda.",
+    "expired": "Sesi masuk Lichess Anda telah berakhir. Silakan masuk lagi.",
+    "forbidden": "Lichess tidak mengizinkan ini. Masuk lagi mungkin membantu.",
+    "notFound": "Lichess tidak dapat menemukannya.",
+    "rateLimited": "Lichess membatasi permintaan. Coba lagi dalam satu menit.",
+    "serverError": "Lichess sedang bermasalah. Coba lagi sebentar lagi.",
+    "refusedReason": "Lichess menolak permintaan: {{reason}}",
+    "refusedStatus": "Lichess menolak permintaan ({{status}}).",
+    "unreachable": "Lichess tidak dapat dihubungi. Periksa koneksi Anda."
+  },
+  "detection": {
+    "failed": "Deteksi bidak gagal",
+    "stopped": "Deteksi bidak berhenti. Silakan muat ulang halaman."
+  },
+  "engine": {
+    "failed": "Stockfish tidak dapat dijalankan di browser ini."
+  },
+  "faq": {
+    "title": "Pertanyaan Umum",
+    "sections": {
+      "gettingStarted": "Memulai",
+      "modes": "Mode",
+      "detection": "Deteksi",
+      "saving": "Menyimpan permainan",
+      "about": "Tentang ChessCam"
+    },
+    "stand": {
+      "question": "Di mana saya bisa membeli penyangga?",
+      "answer": "Anda bisa membeli penyangga seharga £12,99 di <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Apakah ada panduan video?",
+      "answer": "Ada. Playlist \"How to use ChessCam\" di YouTube punya video singkat untuk setiap mode. Buka lewat <b>Panduan video</b> di menu kanan atas."
+    },
+    "camera": {
+      "question": "Bagaimana cara memasang kamera?",
+      "step1": "Letakkan ponsel atau kamera pada penyangga di samping papan, dalam posisi lanskap.",
+      "step2": "Pastikan penyangga stabil dan kamera dapat melihat seluruh papan.",
+      "step3": "Pastikan bidak tertinggi (raja atau menteri) masih terlihat saat diletakkan di petak terjauh dari kamera.",
+      "step4": "ChessCam menemukan papan dengan sendirinya. Setelah ditemukan, bagian video lainnya digelapkan.",
+      "step5": "ChessCam memperkecil zoom kamera sejauh mungkin. Untuk memakai kamera lain, pilih dari menu <b>Perangkat</b>.",
+      "halfZoom": "Pemasangan dengan zoom 0,5x",
+      "halfZoomCaption": "Pemasangan saya dengan zoom 0,5x",
+      "fullZoom": "Pemasangan dengan zoom 1x",
+      "fullZoomCaption": "Pemasangan saya dengan zoom 1x"
+    },
+    "moving": {
+      "question": "Apakah aplikasi tetap bekerja jika papan atau kamera bergeser di tengah permainan?",
+      "answer": "Ya. Jika papan atau kamera bergerak, ChessCam menemukan papan lagi. Langkah tidak dibaca selama pencarian, jadi pastikan seluruh papan tetap terlihat."
+    },
+    "power": {
+      "question": "Seberapa kuat perangkat saya harus?",
+      "answer": "Aplikasi perlu berjalan minimal 1 FPS. Kecepatannya ditampilkan di pojok kanan atas video."
+    },
+    "record": {
+      "question": "Bagaimana cara merekam?",
+      "step1": "Ketuk <b>Rekam</b> di beranda, atau langsung buka <record>https://www.chesscam.net/record</record>.",
+      "step2": "Pasang kamera Anda (lihat \"Bagaimana cara memasang kamera?\").",
+      "step3": "Tekan tombol rekam merah di atas video, atau tekan <b>K</b>, untuk mulai merekam. Tekan lagi untuk menjeda.",
+      "reset": "Untuk mulai lagi dari awal, tekan tombol penghapus di atas video. Jika permainan sudah ada langkahnya, tekan sekali lagi untuk konfirmasi."
+    },
+    "upload": {
+      "question": "Bagaimana cara mengunggah permainan?",
+      "step1": "Ketuk <b>Unggah</b> di beranda, atau langsung buka <upload>https://www.chesscam.net/upload</upload>.",
+      "step2": "Ketuk <b>Pilih video</b> dan pilih video permainan. File MP4 (H.264/AAC) dan WebM bisa dipakai di sebagian besar browser.",
+      "step3": "Tekan tombol putar di atas video, atau tekan <b>K</b>, untuk mulai mendeteksi langkah.",
+      "speed": "Tombol kecepatan di atas video beralih antara 1x, 2x, dan 4x.",
+      "seek": "Gunakan bilah geser atau tombol panah untuk melompati video. Melompat akan menjeda video, sehingga Anda bisa memeriksa papan sebelum lanjut. Tombol penghapus mengatur ulang permainan ke posisi awal.",
+      "eval": "Bilah di samping video menunjukkan evaluasi posisi dari Stockfish. Bilah ini aktif saat Anda membuka Unggah, dan nonaktif saat membuka Rekam atau Siaran, karena pemain di papan bisa melihatnya. Ubah lewat <b>Evaluasi mesin</b> di menu kanan atas. Bilah ini tidak pernah muncul saat bermain di Lichess."
+    },
+    "play": {
+      "question": "Bagaimana cara memainkan permainan Lichess di papan sungguhan?",
+      "step1": "Mulai permainan di Lichess.",
+      "step2": "Ketuk <b>Main</b> di beranda, atau langsung buka <play>https://www.chesscam.net/play</play>. Masuk dengan Lichess jika diminta.",
+      "step3": "Pasang kamera Anda (lihat \"Bagaimana cara memasang kamera?\").",
+      "step4": "Pilih permainan Anda dari <b>Pilih permainan</b>.",
+      "step5": "Tekan tombol putar di atas video, atau tekan <b>K</b>, untuk mulai mendeteksi langkah.",
+      "moves": "Langkah yang Anda lakukan di papan dikirim ke Lichess. Langkah lawan ditampilkan di papan pada bilah samping, sehingga Anda bisa memainkannya di papan Anda.",
+      "limits": "Lichess hanya mengizinkan ini untuk permainan Rapid, Klasik, dan Korespondensi."
+    },
+    "broadcast": {
+      "question": "Bagaimana cara menyiarkan permainan ke Lichess?",
+      "step1": "Buat siaran di situs Lichess, jika Anda belum punya.",
+      "step2": "Ketuk <b>Siaran</b> di beranda, atau langsung buka <broadcast>https://www.chesscam.net/broadcast</broadcast>. Masuk dengan Lichess jika diminta.",
+      "step3": "Pasang kamera Anda (lihat \"Bagaimana cara memasang kamera?\").",
+      "step4": "Pilih babak siaran dari <b>Pilih studi</b>. Hanya babak yang bisa Anda sunting yang ditampilkan.",
+      "step5": "Pilih nomor papan, dari 1 sampai 64, dari <b>Pilih papan</b>.",
+      "step6": "Tekan tombol rekam merah di atas video, atau tekan <b>K</b>, untuk mulai menyiarkan.",
+      "moves": "Setiap langkah dikirim ke siaran begitu terdeteksi, bersama seluruh permainan sejauh ini. Jika pengiriman gagal karena masalah koneksi, galat muncul di bagian atas layar, dan langkah berikutnya akan melengkapi yang terlewat. Tidak ada yang dikirim ulang sampai saat itu, jadi jika langkah terakhir permainan gagal dikirim, periksa siaran di Lichess."
+    },
+    "position": {
+      "question": "Bisakah saya mulai dari posisi khusus?",
+      "intro": "Bisa, saat merekam atau mengunggah. Sebelum mulai, susun posisi di papan Anda, lalu pilih opsi dari menu <b>Posisi</b>:",
+      "standard": "<b>Standar</b>: posisi awal biasa.",
+      "white": "<b>Deteksi (Putih jalan)</b>: membaca posisi dari kamera, dengan Putih yang jalan.",
+      "black": "<b>Deteksi (Hitam jalan)</b>: membaca posisi dari kamera, dengan Hitam yang jalan.",
+      "check": "Periksa papan di bilah samping setelah deteksi, karena satu bidak yang salah terbaca akan membuat langkah berikutnya tidak dikenali."
+    },
+    "save": {
+      "question": "Bagaimana cara menyimpan permainan?",
+      "answer": "Ketuk <b>Salin PGN</b> di bilah samping untuk menyalin permainan ke papan klip. Permainan yang direkam mencakup waktu yang dipakai setiap langkah, sejak langkah itu terlihat, dengan ketelitian sekitar satu detik. Waktu saat dijeda tidak dihitung."
+    },
+    "export": {
+      "question": "Bagaimana cara mengirim permainan ke Lichess?",
+      "intro": "Setelah merekam atau mengunggah permainan, ketuk <b>Lichess</b> di bilah samping, di sebelah <b>Salin PGN</b>:",
+      "open": "<b>Buka di Lichess</b> mengimpor permainan ke Lichess dan membukanya di tab baru. Anda tidak perlu masuk.",
+      "study": "<b>Tambahkan ke studi</b> menyimpan permainan ke salah satu studi Lichess Anda, dinamai dengan tanggal dan waktu saat ini. Masuk dengan Lichess dari menu terlebih dulu. Jika tidak ada studi, buat satu di situs Lichess.",
+      "signIn": "Masuk akan meninggalkan halaman, jadi permainan yang sedang berlangsung akan hilang. Salin PGN dulu untuk menyimpannya."
+    },
+    "offline": {
+      "question": "Apakah aplikasi bisa dipakai offline?",
+      "answer": "Setelah Anda memakai Rekam atau Unggah dengan koneksi internet, keduanya juga bisa dipakai offline. Bermain, menyiarkan, dan mengirim permainan ke Lichess memerlukan koneksi, tetapi Anda tetap bisa menyalin PGN."
+    },
+    "illegal": {
+      "question": "Bagaimana langkah ilegal ditangani?",
+      "answer": "Aplikasi mengabaikan langkah ilegal."
+    },
+    "variants": {
+      "question": "Apakah varian didukung?",
+      "answer": "Belum untuk saat ini."
+    },
+    "privacy": {
+      "question": "Apakah video saya tetap pribadi?",
+      "answer": "Ya. Video yang diunggah dan tayangan kamera diproses di perangkat Anda. ChessCam tidak pernah menerimanya."
+    },
+    "licences": {
+      "question": "Lisensi apa yang berlaku untuk model pengenalan papan?",
+      "answer": "Model ini adalah encoder MobileNetV4 dengan decoder transformer khusus, diterbitkan di <hf>Hugging Face</hf>. Bobotnya tersedia di bawah <license>lisensi MIT</license>. Lihat <notice>NOTICE</notice> untuk detailnya."
+    },
+    "openSource": {
+      "question": "Apakah ChessCam sumber terbuka?",
+      "answer": "Ya. Kodenya ada di <github>GitHub</github>, di bawah lisensi AGPL-3.0, dan model pengenalan papannya ada di <hf>Hugging Face</hf>. Anda juga bisa melaporkan bug dan mengusulkan ide di GitHub."
+    },
+    "contact": {
+      "question": "Bagaimana cara menghubungi saya?",
+      "answer": "Kirim pesan kepada saya di Lichess: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Saya selalu senang mengobrol tentang ide atau masalah apa pun yang Anda miliki!"
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "新しいコンテンツがあります。再読み込みしますか？"
+  },
+  "home": {
+    "upload": "アップロード",
+    "uploadDescription": "チェスの動画を PGN に変換",
+    "record": "記録",
+    "recordDescription": "カメラで対局をライブ記録",
+    "play": "対局",
+    "playDescription": "本物の盤で Lichess の対局をプレイ",
+    "broadcast": "配信",
+    "broadcastDescription": "対局を Lichess にライブ配信"
+  },
+  "common": {
+    "language": "言語",
+    "goHome": "ホームへ",
+    "backHome": "ホームに戻る",
+    "setup": "設定",
+    "status": "状態",
+    "game": "対局",
+    "gameActions": "対局の操作",
+    "copyPgn": "PGN をコピー",
+    "copiedPgn": "PGN をコピーしました",
+    "copyPgnFailed": "PGN をコピーできません",
+    "signInLichess": "Lichess でログイン",
+    "dismissError": "エラーを閉じる",
+    "noStudies": "スタディが見つかりません",
+    "rotate": "端末を横向きにしてください",
+    "loadingModel": "盤面認識を読み込み中...",
+    "modelFailed": "ChessCam は盤面認識モデルを読み込めませんでした。再読み込みしてもう一度お試しください。",
+    "modelFailedReason": "ChessCam は盤面認識モデルを読み込めませんでした（{{reason}}）。再読み込みしてもう一度お試しください。",
+    "close": "閉じる"
+  },
+  "account": {
+    "menu": "アカウントと設定",
+    "signIn": "ログイン",
+    "signOut": "ログアウト",
+    "engine": "エンジン評価",
+    "engineNotInPlay": "Lichess で対局中は使えません",
+    "help": "ヘルプ",
+    "videoGuides": "動画ガイド",
+    "pauseToSignOut": "一時停止するとログアウトできます"
+  },
+  "errorPage": {
+    "title": "問題が発生しました",
+    "unexpected": "ChessCam で予期しないエラーが発生しました。",
+    "help": "再読み込みで直らない場合は、保存データを消去すると直るはずです。Lichess からもログアウトされます。",
+    "reload": "再読み込み",
+    "clearData": "保存データを消去"
+  },
+  "device": {
+    "select": "デバイスを選択",
+    "selected": "デバイス: {{name}}"
+  },
+  "position": {
+    "label": "局面: {{option}}",
+    "standard": "標準",
+    "detectWhite": "検出（白番）",
+    "detectBlack": "検出（黒番）",
+    "detectFailed": "開始局面を判定できません",
+    "invalid": "無効な FEN:",
+    "set": "開始 FEN を設定",
+    "errors": {
+      "empty": "盤が空です",
+      "kings": "両者ともキングはちょうど 1 つ必要です",
+      "oppositeCheck": "手番側が相手にチェックをかけています",
+      "pawnsOnBackrank": "ポーンが 1 段目か最終段にあります"
+    }
+  },
+  "board": {
+    "label": "現在の局面: {{pieces}}",
+    "empty": "空の盤",
+    "pieceOn": "{{square}} に{{piece}}",
+    "pieces": {
+      "whiteKing": "白のキング",
+      "whiteQueen": "白のクイーン",
+      "whiteRook": "白のルーク",
+      "whiteBishop": "白のビショップ",
+      "whiteKnight": "白のナイト",
+      "whitePawn": "白のポーン",
+      "blackKing": "黒のキング",
+      "blackQueen": "黒のクイーン",
+      "blackRook": "黒のルーク",
+      "blackBishop": "黒のビショップ",
+      "blackKnight": "黒のナイト",
+      "blackPawn": "黒のポーン"
+    }
+  },
+  "video": {
+    "choose": "動画を選択",
+    "chooseTitle": "動画を選択",
+    "selected": "動画: {{name}}",
+    "remove": "動画を削除: {{name}}",
+    "playFailed": "この動画を再生できません",
+    "loadFailed": "この動画を読み込めません",
+    "formatHint": "ブラウザが対応する H.264/AAC の MP4 か WebM ファイルを使ってください",
+    "play": "再生 (k)",
+    "pause": "一時停止 (k)",
+    "replay": "もう一度再生",
+    "seek": "シーク",
+    "seekValue": "{{time}} / {{duration}}",
+    "resetTracker": "追跡を開始局面にリセット",
+    "trackerWasReset": "追跡をリセットしました",
+    "pgnWasReset": "PGN を開始局面にリセットしました",
+    "speed": "再生速度",
+    "speedLabel": "再生速度 {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "記録",
+    "startDetecting": "検出を開始",
+    "startKey": "{{action}} (k)",
+    "pause": "一時停止 (k)",
+    "rec": "REC",
+    "reset": "開始局面にリセット",
+    "wasReset": "開始局面にリセットしました",
+    "detecting": "指し手を検出中",
+    "fps": "{{fps}} FPS",
+    "unavailable": "カメラを使用できません",
+    "needsHttps": "カメラには安全な (https) 接続が必要です",
+    "blocked": "カメラへのアクセスがブロックされました",
+    "allowAccess": "ブラウザの設定でカメラへのアクセスを許可してください",
+    "notFound": "カメラが見つかりません",
+    "connectAnother": "カメラを接続するか、別のデバイスを選択してください",
+    "inUse": "カメラは使用中です",
+    "closeOthers": "カメラを使っている他のアプリを閉じてください",
+    "startFailed": "カメラを起動できません",
+    "selectGameFirst": "先に対局を選択してください",
+    "selectStudyBoardFirst": "先にスタディと盤を選択してください"
+  },
+  "reset": {
+    "confirmTitle": "もう一度押すと対局をリセットします",
+    "confirm": "リセット？"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "対局を Lichess に送る",
+    "open": "Lichess で開く",
+    "opened": "Lichess で対局を開きました",
+    "openFailed": "Lichess で対局を開けません",
+    "addToStudy": "スタディに追加",
+    "exported": "対局をエクスポートしました:",
+    "exportFailed": "対局を Lichess のスタディにエクスポートできません",
+    "signInWarning": "ログインするとこのページを離れるため、この対局は失われます。残すには先に PGN をコピーしてください。",
+    "signInAnyway": "それでもログイン"
+  },
+  "study": {
+    "select": "スタディを選択",
+    "selected": "スタディ: {{name}}"
+  },
+  "boardNumber": {
+    "select": "盤を選択",
+    "selected": "盤: {{number}}",
+    "item": "盤 {{number}}"
+  },
+  "play": {
+    "selectGame": "対局を選択",
+    "selectedGame": "対局: {{opponent}}",
+    "starting": "対局を開始中",
+    "whiteVs": "白 vs {{opponent}}",
+    "blackVs": "黒 vs {{opponent}}",
+    "loadGamesFailed": "Lichess の対局を読み込めません",
+    "refused": "Lichess が {{move}} を拒否しました。盤が Lichess の対局と一致しているか確認してください。",
+    "refusedReason": "Lichess が {{move}} を拒否しました（{{reason}}）。盤が Lichess の対局と一致しているか確認してください。",
+    "sendFailed": "指し手を Lichess に送れません。{{reason}}",
+    "retrying": "{{message}} 再試行中...",
+    "lostConnection": "Lichess の対局との接続が切れました。{{reason}}",
+    "reconnecting": "{{message}} 再接続中...",
+    "followFailed": "Lichess の対局を追跡できません。"
+  },
+  "broadcast": {
+    "updateFailed": "Lichess の配信を更新できません。{{reason}}",
+    "willRetry": "{{message}} 次の指し手で再試行します。"
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Lichess にログインできません。{{reason}}",
+    "needsAccount": "これには Lichess アカウントが必要です。",
+    "playReason": "ChessCam はあなたが盤で指した手を Lichess の対局で指すため、Lichess アカウントが必要です。",
+    "broadcastReason": "ChessCam はあなたの盤の対局を Lichess の配信の 1 つに流すため、Lichess アカウントが必要です。",
+    "expired": "Lichess のログインの有効期限が切れました。もう一度ログインしてください。",
+    "forbidden": "Lichess に許可されませんでした。もう一度ログインすると直るかもしれません。",
+    "notFound": "Lichess で見つかりませんでした。",
+    "rateLimited": "Lichess がリクエストを制限しています。1 分後にもう一度お試しください。",
+    "serverError": "Lichess に問題が起きています。しばらくしてからお試しください。",
+    "refusedReason": "Lichess がリクエストを拒否しました: {{reason}}",
+    "refusedStatus": "Lichess がリクエストを拒否しました（{{status}}）。",
+    "unreachable": "Lichess に接続できません。接続を確認してください。"
+  },
+  "detection": {
+    "failed": "駒の検出に失敗しました",
+    "stopped": "駒の検出が止まりました。ページを再読み込みしてください。"
+  },
+  "engine": {
+    "failed": "このブラウザでは Stockfish を実行できません。"
+  },
+  "faq": {
+    "title": "よくある質問",
+    "sections": {
+      "gettingStarted": "はじめに",
+      "modes": "モード",
+      "detection": "検出",
+      "saving": "対局の保存",
+      "about": "ChessCam について"
+    },
+    "stand": {
+      "question": "スタンドはどこで買えますか？",
+      "answer": "<stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand> で £12.99 で購入できます。"
+    },
+    "videos": {
+      "question": "動画ガイドはありますか？",
+      "answer": "はい。YouTube の「How to use ChessCam」再生リストに、各モードの短い動画があります。右上のメニューの<b>動画ガイド</b>から開けます。"
+    },
+    "camera": {
+      "question": "カメラはどう設置すればいいですか？",
+      "step1": "スマホかカメラを盤の横のスタンドに横向きで置きます。",
+      "step2": "スタンドが安定していて、カメラに盤全体が映っていることを確認します。",
+      "step3": "一番背の高い駒（キングかクイーン）をカメラから最も遠いマスに置いても、画面に収まっていることを確認します。",
+      "step4": "ChessCam は盤を自動で見つけます。見つかると、動画のそれ以外の部分が暗くなります。",
+      "step5": "ChessCam はカメラをできるだけ広角にします。別のカメラを使うには、<b>デバイス</b>メニューから選びます。",
+      "halfZoom": "0.5x ズームの設置",
+      "halfZoomCaption": "0.5x ズームでの私の設置",
+      "fullZoom": "1x ズームの設置",
+      "fullZoomCaption": "1x ズームでの私の設置"
+    },
+    "moving": {
+      "question": "対局の途中で盤やカメラが動いても使えますか？",
+      "answer": "はい。盤やカメラが動いても、ChessCam は盤を見つけ直します。探している間は指し手を読まないので、盤全体を画面内に収めておいてください。"
+    },
+    "power": {
+      "question": "端末にはどのくらいの性能が必要ですか？",
+      "answer": "アプリは少なくとも 1 FPS で動く必要があります。速度は動画の右上に表示されます。"
+    },
+    "record": {
+      "question": "どうやって記録しますか？",
+      "step1": "ホームで<b>記録</b>をタップするか、<record>https://www.chesscam.net/record</record> に直接アクセスします。",
+      "step2": "カメラを設置します（「カメラはどう設置すればいいですか？」を参照）。",
+      "step3": "動画の上の赤い記録ボタンか <b>K</b> を押して記録を開始します。もう一度押すと一時停止します。",
+      "reset": "最初からやり直すには、動画の上の消しゴムボタンを押します。対局に指し手がある場合は、もう一度押して確定します。"
+    },
+    "upload": {
+      "question": "対局はどうアップロードしますか？",
+      "step1": "ホームで<b>アップロード</b>をタップするか、<upload>https://www.chesscam.net/upload</upload> に直接アクセスします。",
+      "step2": "<b>動画を選択</b>をタップして対局の動画を選びます。MP4 (H.264/AAC) と WebM のファイルはほとんどのブラウザで使えます。",
+      "step3": "動画の上の再生ボタンか <b>K</b> を押して指し手の検出を開始します。",
+      "speed": "動画の上の速度ボタンで 1x、2x、4x を切り替えます。",
+      "seek": "シークバーか矢印キーで動画を飛ばせます。飛ばすと動画が一時停止するので、続ける前に盤を確認できます。消しゴムボタンで対局を開始局面に戻せます。",
+      "eval": "動画の横のバーは Stockfish による局面の評価を示します。アップロードを開いたときはオン、記録や配信を開いたときは盤の前のプレイヤーに見えてしまうためオフです。右上のメニューの<b>エンジン評価</b>で切り替えられます。Lichess で対局中は表示されません。"
+    },
+    "play": {
+      "question": "本物の盤で Lichess の対局をするには？",
+      "step1": "Lichess で対局を始めます。",
+      "step2": "ホームで<b>対局</b>をタップするか、<play>https://www.chesscam.net/play</play> に直接アクセスします。求められたら Lichess でログインします。",
+      "step3": "カメラを設置します（「カメラはどう設置すればいいですか？」を参照）。",
+      "step4": "<b>対局を選択</b>から対局を選びます。",
+      "step5": "動画の上の再生ボタンか <b>K</b> を押して指し手の検出を開始します。",
+      "moves": "盤で指した手は Lichess に送られます。相手の指し手はサイドバーの盤に表示されるので、自分の盤で再現できます。",
+      "limits": "Lichess ではラピッド、クラシカル、通信対局でのみ利用できます。"
+    },
+    "broadcast": {
+      "question": "対局を Lichess に配信するには？",
+      "step1": "まだない場合は、Lichess のサイトで配信を作成します。",
+      "step2": "ホームで<b>配信</b>をタップするか、<broadcast>https://www.chesscam.net/broadcast</broadcast> に直接アクセスします。求められたら Lichess でログインします。",
+      "step3": "カメラを設置します（「カメラはどう設置すればいいですか？」を参照）。",
+      "step4": "<b>スタディを選択</b>から配信のラウンドを選びます。編集できるラウンドだけが表示されます。",
+      "step5": "<b>盤を選択</b>から 1〜64 の盤番号を選びます。",
+      "step6": "動画の上の赤い記録ボタンか <b>K</b> を押して配信を開始します。",
+      "moves": "各指し手は検出されるとすぐに、それまでの対局全体とともに配信に送られます。接続の問題で送信に失敗すると、画面上部にエラーが表示され、次の指し手で抜けた分が補われます。それまでは再送されないため、対局の最後の指し手が送れなかった場合は Lichess で配信を確認してください。"
+    },
+    "position": {
+      "question": "任意の局面から始められますか？",
+      "intro": "はい、記録かアップロードのときに可能です。始める前に盤に局面を並べ、<b>局面</b>メニューから選択肢を選びます:",
+      "standard": "<b>標準</b>: 通常の開始局面。",
+      "white": "<b>検出（白番）</b>: カメラから局面を読み取り、白番にします。",
+      "black": "<b>検出（黒番）</b>: カメラから局面を読み取り、黒番にします。",
+      "check": "検出後はサイドバーの盤を確認してください。駒を 1 つでも読み違えると、その後の指し手が認識されなくなります。"
+    },
+    "save": {
+      "question": "対局はどう保存しますか？",
+      "answer": "サイドバーの <b>PGN をコピー</b>をタップすると、対局がクリップボードにコピーされます。記録した対局には、各指し手が認識された時点からの所要時間が約 1 秒単位で含まれます。一時停止中の時間は数えません。"
+    },
+    "export": {
+      "question": "対局を Lichess に送るには？",
+      "intro": "対局を記録またはアップロードしたら、サイドバーの <b>PGN をコピー</b>の隣にある <b>Lichess</b> をタップします:",
+      "open": "<b>Lichess で開く</b>は対局を Lichess にインポートし、新しいタブで開きます。ログインは不要です。",
+      "study": "<b>スタディに追加</b>は対局を Lichess のスタディの 1 つに、現在の日時を名前にして保存します。先にメニューから Lichess でログインしてください。スタディが表示されない場合は、Lichess のサイトで作成してください。",
+      "signIn": "ログインするとページを離れるため、進行中の対局は失われます。残すには先に PGN をコピーしてください。"
+    },
+    "offline": {
+      "question": "オフラインでも使えますか？",
+      "answer": "インターネット接続がある状態で一度記録かアップロードを使えば、オフラインでも使えます。対局、配信、Lichess への送信には接続が必要ですが、PGN のコピーはいつでもできます。"
+    },
+    "illegal": {
+      "question": "反則手はどう扱われますか？",
+      "answer": "反則手はアプリが無視します。"
+    },
+    "variants": {
+      "question": "バリアントには対応していますか？",
+      "answer": "現時点では対応していません。"
+    },
+    "privacy": {
+      "question": "動画は非公開のままですか？",
+      "answer": "はい。アップロードした動画とカメラの映像は端末上で処理されます。ChessCam がそれらを受け取ることはありません。"
+    },
+    "licences": {
+      "question": "盤面認識モデルのライセンスは？",
+      "answer": "このモデルは MobileNetV4 エンコーダーと独自の Transformer デコーダーを組み合わせたもので、<hf>Hugging Face</hf> で公開しています。重みは <license>MIT ライセンス</license>で利用できます。詳しくは <notice>NOTICE</notice> をご覧ください。"
+    },
+    "openSource": {
+      "question": "ChessCam はオープンソースですか？",
+      "answer": "はい。コードは AGPL-3.0 ライセンスで <github>GitHub</github> に、盤面認識モデルは <hf>Hugging Face</hf> にあります。バグ報告やアイデアの提案も GitHub でできます。"
+    },
+    "contact": {
+      "question": "連絡するには？",
+      "answer": "Lichess でメッセージをください: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "アイデアや困りごとがあれば、いつでも気軽に話しかけてください！"
+    }
+  }
+}

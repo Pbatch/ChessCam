@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Nytt innehåll finns. Ladda om?"
+  },
+  "home": {
+    "upload": "Ladda upp",
+    "uploadDescription": "Gör om en schackvideo till PGN",
+    "record": "Spela in",
+    "recordDescription": "Spela in ett parti live med en kamera",
+    "play": "Spela",
+    "playDescription": "Spela ett Lichess-parti på ett riktigt bräde",
+    "broadcast": "Sänd",
+    "broadcastDescription": "Sänd ett parti live till Lichess"
+  },
+  "common": {
+    "language": "Språk",
+    "goHome": "Gå till start",
+    "backHome": "Tillbaka till start",
+    "setup": "Inställning",
+    "status": "Status",
+    "game": "Parti",
+    "gameActions": "Partiåtgärder",
+    "copyPgn": "Kopiera PGN",
+    "copiedPgn": "PGN kopierad",
+    "copyPgnFailed": "Kunde inte kopiera PGN",
+    "signInLichess": "Logga in med Lichess",
+    "dismissError": "Stäng fel",
+    "noStudies": "Inga studier hittades",
+    "rotate": "Vrid enheten till liggande läge",
+    "loadingModel": "Laddar brädigenkänning...",
+    "modelFailed": "ChessCam kunde inte ladda modellen för brädigenkänning. Ladda om och försök igen.",
+    "modelFailedReason": "ChessCam kunde inte ladda modellen för brädigenkänning ({{reason}}). Ladda om och försök igen.",
+    "close": "Stäng"
+  },
+  "account": {
+    "menu": "Konto och inställningar",
+    "signIn": "Logga in",
+    "signOut": "Logga ut",
+    "engine": "Motorvärdering",
+    "engineNotInPlay": "Inte tillgängligt när du spelar på Lichess",
+    "help": "Hjälp",
+    "videoGuides": "Videoguider",
+    "pauseToSignOut": "Pausa för att logga ut"
+  },
+  "errorPage": {
+    "title": "Något gick fel",
+    "unexpected": "ChessCam stötte på ett oväntat fel.",
+    "help": "Om det inte hjälper att ladda om bör det hjälpa att rensa sparad data. Det loggar också ut dig från Lichess.",
+    "reload": "Ladda om",
+    "clearData": "Rensa sparad data"
+  },
+  "device": {
+    "select": "Välj en enhet",
+    "selected": "Enhet: {{name}}"
+  },
+  "position": {
+    "label": "Ställning: {{option}}",
+    "standard": "Standard",
+    "detectWhite": "Läs av (vit drar)",
+    "detectBlack": "Läs av (svart drar)",
+    "detectFailed": "Kunde inte avgöra utgångsställningen",
+    "invalid": "Ogiltig FEN:",
+    "set": "Ange start-FEN",
+    "errors": {
+      "empty": "Brädet är tomt",
+      "kings": "Varje sida behöver exakt en kung",
+      "oppositeCheck": "Sidan vid draget schackar motståndaren",
+      "pawnsOnBackrank": "Bönder på första eller sista raden"
+    }
+  },
+  "board": {
+    "label": "Aktuell ställning: {{pieces}}",
+    "empty": "tomt bräde",
+    "pieceOn": "{{piece}} på {{square}}",
+    "pieces": {
+      "whiteKing": "vit kung",
+      "whiteQueen": "vit dam",
+      "whiteRook": "vitt torn",
+      "whiteBishop": "vit löpare",
+      "whiteKnight": "vit springare",
+      "whitePawn": "vit bonde",
+      "blackKing": "svart kung",
+      "blackQueen": "svart dam",
+      "blackRook": "svart torn",
+      "blackBishop": "svart löpare",
+      "blackKnight": "svart springare",
+      "blackPawn": "svart bonde"
+    }
+  },
+  "video": {
+    "choose": "Välj video",
+    "chooseTitle": "Välj video",
+    "selected": "Video: {{name}}",
+    "remove": "Ta bort video: {{name}}",
+    "playFailed": "Kunde inte spela upp videon",
+    "loadFailed": "Kunde inte ladda videon",
+    "formatHint": "Använd en MP4-fil (H.264/AAC) eller WebM-fil som webbläsaren stöder",
+    "play": "Spela upp (k)",
+    "pause": "Pausa (k)",
+    "replay": "Spela igen",
+    "seek": "Spola",
+    "seekValue": "{{time}} av {{duration}}",
+    "resetTracker": "Återställ spårningen till utgångsställningen",
+    "trackerWasReset": "Spårningen återställd",
+    "pgnWasReset": "PGN återställd till utgångsställningen",
+    "speed": "Uppspelningshastighet",
+    "speedLabel": "Uppspelningshastighet {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Spela in",
+    "startDetecting": "Börja läsa av",
+    "startKey": "{{action}} (k)",
+    "pause": "Pausa (k)",
+    "rec": "REC",
+    "reset": "Återställ till utgångsställningen",
+    "wasReset": "Återställd till utgångsställningen",
+    "detecting": "Läser av drag",
+    "fps": "{{fps}} FPS",
+    "unavailable": "Kameran är inte tillgänglig",
+    "needsHttps": "Kameran kräver en säker (https) anslutning",
+    "blocked": "Åtkomst till kameran blockerades",
+    "allowAccess": "Tillåt kameraåtkomst i webbläsarens inställningar",
+    "notFound": "Ingen kamera hittades",
+    "connectAnother": "Anslut en kamera eller välj en annan enhet",
+    "inUse": "Kameran används",
+    "closeOthers": "Stäng andra appar som använder kameran",
+    "startFailed": "Kunde inte starta kameran",
+    "selectGameFirst": "Välj ett parti först",
+    "selectStudyBoardFirst": "Välj en studie och ett bräde först"
+  },
+  "reset": {
+    "confirmTitle": "Tryck igen för att återställa partiet",
+    "confirm": "Återställ?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Skicka partiet till Lichess",
+    "open": "Öppna på Lichess",
+    "opened": "Partiet öppnat på Lichess",
+    "openFailed": "Kunde inte öppna partiet på Lichess",
+    "addToStudy": "Lägg till i studie",
+    "exported": "Partiet exporterat till",
+    "exportFailed": "Kunde inte exportera partiet till Lichess-studien",
+    "signInWarning": "Att logga in lämnar den här sidan, så partiet försvinner. Kopiera PGN först för att behålla det.",
+    "signInAnyway": "Logga in ändå"
+  },
+  "study": {
+    "select": "Välj en studie",
+    "selected": "Studie: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Välj ett bräde",
+    "selected": "Bräde: {{number}}",
+    "item": "Bräde {{number}}"
+  },
+  "play": {
+    "selectGame": "Välj ett parti",
+    "selectedGame": "Parti: {{opponent}}",
+    "starting": "Partiet startar",
+    "whiteVs": "Vit mot {{opponent}}",
+    "blackVs": "Svart mot {{opponent}}",
+    "loadGamesFailed": "Kunde inte ladda Lichess-partier",
+    "refused": "Lichess avvisade {{move}}. Kontrollera att brädet stämmer med partiet på Lichess.",
+    "refusedReason": "Lichess avvisade {{move}} ({{reason}}). Kontrollera att brädet stämmer med partiet på Lichess.",
+    "sendFailed": "Kunde inte skicka ditt drag till Lichess. {{reason}}",
+    "retrying": "{{message}} Försöker igen...",
+    "lostConnection": "Anslutningen till Lichess-partiet bröts. {{reason}}",
+    "reconnecting": "{{message}} Ansluter igen...",
+    "followFailed": "Kunde inte följa Lichess-partiet."
+  },
+  "broadcast": {
+    "updateFailed": "Kunde inte uppdatera Lichess-sändningen. {{reason}}",
+    "willRetry": "{{message}} Ett nytt försök görs vid nästa drag."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Kunde inte logga in på Lichess. {{reason}}",
+    "needsAccount": "Det här kräver ditt Lichess-konto.",
+    "playReason": "ChessCam spelar dragen du gör på ditt bräde i dina Lichess-partier, så det behöver ditt Lichess-konto.",
+    "broadcastReason": "ChessCam sänder partiet på ditt bräde till en av dina Lichess-sändningar, så det behöver ditt Lichess-konto.",
+    "expired": "Din Lichess-inloggning har gått ut. Logga in igen.",
+    "forbidden": "Lichess tillät inte detta. Det kan hjälpa att logga in igen.",
+    "notFound": "Lichess kunde inte hitta det.",
+    "rateLimited": "Lichess begränsar förfrågningar. Försök igen om en minut.",
+    "serverError": "Lichess har problem. Försök igen snart.",
+    "refusedReason": "Lichess avvisade förfrågan: {{reason}}",
+    "refusedStatus": "Lichess avvisade förfrågan ({{status}}).",
+    "unreachable": "Kunde inte nå Lichess. Kontrollera din anslutning."
+  },
+  "detection": {
+    "failed": "Pjäsigenkänningen misslyckades",
+    "stopped": "Pjäsigenkänningen stoppades. Ladda om sidan."
+  },
+  "engine": {
+    "failed": "Kunde inte köra Stockfish i den här webbläsaren."
+  },
+  "faq": {
+    "title": "Vanliga frågor",
+    "sections": {
+      "gettingStarted": "Kom igång",
+      "modes": "Lägen",
+      "detection": "Igenkänning",
+      "saving": "Spara ditt parti",
+      "about": "Om ChessCam"
+    },
+    "stand": {
+      "question": "Var kan jag köpa ett stativ?",
+      "answer": "Du kan köpa ett stativ för 12,99 £ på <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Finns det videoguider?",
+      "answer": "Ja. Spellistan ”How to use ChessCam” på YouTube har en kort video för varje läge. Öppna den med <b>Videoguider</b> i menyn uppe till höger."
+    },
+    "camera": {
+      "question": "Hur ställer jag upp kameran?",
+      "step1": "Sätt telefonen eller kameran i ett stativ vid sidan av brädet, i liggande läge.",
+      "step2": "Se till att stativet står stadigt och att kameran ser hela brädet.",
+      "step3": "Se till att den högsta pjäsen (kungen eller damen) fortfarande syns i bild när den står på rutan längst bort från kameran.",
+      "step4": "ChessCam hittar brädet själv. När det har gjort det tonas resten av videon ned.",
+      "step5": "ChessCam zoomar ut kameran så långt det går. Välj en annan kamera i menyn <b>Enhet</b> om du vill använda den.",
+      "halfZoom": "Uppställning med 0,5x zoom",
+      "halfZoomCaption": "Min uppställning med 0,5x zoom",
+      "fullZoom": "Uppställning med 1x zoom",
+      "fullZoomCaption": "Min uppställning med 1x zoom"
+    },
+    "moving": {
+      "question": "Fungerar appen om brädet eller kameran flyttas mitt i partiet?",
+      "answer": "Ja. Om brädet eller kameran flyttas hittar ChessCam brädet igen. Drag läses inte av medan det letar, så håll hela brädet i bild."
+    },
+    "power": {
+      "question": "Hur kraftfull måste min enhet vara?",
+      "answer": "Appen behöver köras i minst 1 FPS. Hastigheten visas i videons övre högra hörn."
+    },
+    "record": {
+      "question": "Hur spelar jag in?",
+      "step1": "Tryck på <b>Spela in</b> på startsidan, eller gå direkt till <record>https://www.chesscam.net/record</record>.",
+      "step2": "Ställ upp kameran (se ”Hur ställer jag upp kameran?”).",
+      "step3": "Tryck på den röda inspelningsknappen över videon, eller på <b>K</b>, för att börja spela in. Tryck igen för att pausa.",
+      "reset": "Tryck på suddgummiknappen över videon för att börja om från början. Om partiet har drag, tryck en gång till för att bekräfta."
+    },
+    "upload": {
+      "question": "Hur laddar jag upp ett parti?",
+      "step1": "Tryck på <b>Ladda upp</b> på startsidan, eller gå direkt till <upload>https://www.chesscam.net/upload</upload>.",
+      "step2": "Tryck på <b>Välj video</b> och välj en video av partiet. MP4-filer (H.264/AAC) och WebM-filer fungerar i de flesta webbläsare.",
+      "step3": "Tryck på uppspelningsknappen över videon, eller på <b>K</b>, för att börja läsa av drag.",
+      "speed": "Hastighetsknappen över videon växlar mellan 1x, 2x och 4x.",
+      "seek": "Använd spolningsfältet eller piltangenterna för att hoppa i videon. Att hoppa pausar videon, så att du kan kontrollera brädet innan du fortsätter. Suddgummiknappen återställer partiet till utgångsställningen.",
+      "eval": "Stapeln bredvid videon visar Stockfish värdering av ställningen. Den är på när du öppnar Ladda upp, och av när du öppnar Spela in eller Sänd, eftersom spelarna vid brädet skulle kunna se den. Slå av eller på den med <b>Motorvärdering</b> i menyn uppe till höger. Den visas aldrig när du spelar på Lichess."
+    },
+    "play": {
+      "question": "Hur spelar jag ett Lichess-parti på ett riktigt bräde?",
+      "step1": "Starta ett parti på Lichess.",
+      "step2": "Tryck på <b>Spela</b> på startsidan, eller gå direkt till <play>https://www.chesscam.net/play</play>. Logga in med Lichess om du blir ombedd.",
+      "step3": "Ställ upp kameran (se ”Hur ställer jag upp kameran?”).",
+      "step4": "Välj ditt parti i <b>Välj ett parti</b>.",
+      "step5": "Tryck på uppspelningsknappen över videon, eller på <b>K</b>, för att börja läsa av drag.",
+      "moves": "Dragen du gör på ditt bräde skickas till Lichess. Motståndarens drag visas på brädet i sidopanelen, så att du kan göra dem på ditt bräde.",
+      "limits": "Lichess tillåter bara detta i snabbschack, långparti och korrespondensschack."
+    },
+    "broadcast": {
+      "question": "Hur sänder jag ett parti till Lichess?",
+      "step1": "Skapa en sändning på Lichess webbplats, om du inte redan har en.",
+      "step2": "Tryck på <b>Sänd</b> på startsidan, eller gå direkt till <broadcast>https://www.chesscam.net/broadcast</broadcast>. Logga in med Lichess om du blir ombedd.",
+      "step3": "Ställ upp kameran (se ”Hur ställer jag upp kameran?”).",
+      "step4": "Välj sändningens rond i <b>Välj en studie</b>. Bara ronder du kan redigera visas.",
+      "step5": "Välj brädnummer, från 1 till 64, i <b>Välj ett bräde</b>.",
+      "step6": "Tryck på den röda inspelningsknappen över videon, eller på <b>K</b>, för att börja sända.",
+      "moves": "Varje drag skickas till sändningen så snart det läses av, tillsammans med hela partiet hittills. Om det inte går att skicka på grund av anslutningsproblem visas ett fel högst upp på skärmen, och nästa drag fyller i det som missades. Inget skickas igen förrän dess, så om partiets sista drag inte går iväg, kontrollera sändningen på Lichess."
+    },
+    "position": {
+      "question": "Kan jag börja från en egen ställning?",
+      "intro": "Ja, när du spelar in eller laddar upp. Ställ upp ställningen på brädet innan du börjar, och välj sedan ett alternativ i menyn <b>Ställning</b>:",
+      "standard": "<b>Standard</b>: den vanliga utgångsställningen.",
+      "white": "<b>Läs av (vit drar)</b>: läser av ställningen från kameran, med vit vid draget.",
+      "black": "<b>Läs av (svart drar)</b>: läser av ställningen från kameran, med svart vid draget.",
+      "check": "Kontrollera brädet i sidopanelen efter avläsningen, eftersom en felläst pjäs gör att senare drag inte känns igen."
+    },
+    "save": {
+      "question": "Hur sparar jag mitt parti?",
+      "answer": "Tryck på <b>Kopiera PGN</b> i sidopanelen för att kopiera partiet till urklipp. Inspelade partier innehåller tiden varje drag tog, från när det sågs, på ungefär en sekund när. Tid i paus räknas inte."
+    },
+    "export": {
+      "question": "Hur skickar jag mitt parti till Lichess?",
+      "intro": "När du har spelat in eller laddat upp ett parti, tryck på <b>Lichess</b> i sidopanelen, bredvid <b>Kopiera PGN</b>:",
+      "open": "<b>Öppna på Lichess</b> importerar partiet till Lichess och öppnar det i en ny flik. Du behöver inte logga in.",
+      "study": "<b>Lägg till i studie</b> sparar partiet i en av dina Lichess-studier, döpt efter aktuellt datum och tid. Logga in med Lichess från menyn först. Om inga studier visas, skapa en på Lichess webbplats.",
+      "signIn": "Att logga in lämnar sidan, så ett pågående parti försvinner. Kopiera PGN först för att behålla det."
+    },
+    "offline": {
+      "question": "Fungerar appen offline?",
+      "answer": "När du har använt Spela in eller Ladda upp med internetanslutning fungerar de även offline. Att spela, sända och skicka partier till Lichess kräver anslutning, men du kan fortfarande kopiera PGN."
+    },
+    "illegal": {
+      "question": "Hur hanteras otillåtna drag?",
+      "answer": "Appen ignorerar otillåtna drag."
+    },
+    "variants": {
+      "question": "Stöds varianter?",
+      "answer": "Inte just nu."
+    },
+    "privacy": {
+      "question": "Förblir mina videor privata?",
+      "answer": "Ja. Uppladdade videor och kamerabilden behandlas på din enhet. ChessCam tar aldrig emot dem."
+    },
+    "licences": {
+      "question": "Vilka licenser gäller för brädigenkänningsmodellen?",
+      "answer": "Modellen är en MobileNetV4-kodare med en egen transformer-avkodare, publicerad på <hf>Hugging Face</hf>. Dess vikter finns under <license>MIT-licensen</license>. Se <notice>NOTICE</notice> för detaljer."
+    },
+    "openSource": {
+      "question": "Är ChessCam öppen källkod?",
+      "answer": "Ja. Koden finns på <github>GitHub</github>, under AGPL-3.0-licensen, och brädigenkänningsmodellen finns på <hf>Hugging Face</hf>. Du kan också rapportera buggar och föreslå idéer på GitHub."
+    },
+    "contact": {
+      "question": "Hur kommer jag i kontakt?",
+      "answer": "Skicka ett meddelande till mig på Lichess: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Jag pratar alltid gärna om idéer eller problem du har!"
+    }
+  }
+}

@@ -9,6 +9,25 @@ import hi from "./locales/hi.json";
 import it from "./locales/it.json";
 import nl from "./locales/nl.json";
 import pl from "./locales/pl.json";
+import pt from "./locales/pt.json";
+import ru from "./locales/ru.json";
+import uk from "./locales/uk.json";
+import tr from "./locales/tr.json";
+import cs from "./locales/cs.json";
+import hu from "./locales/hu.json";
+import ro from "./locales/ro.json";
+import sv from "./locales/sv.json";
+import el from "./locales/el.json";
+import sr from "./locales/sr.json";
+import hr from "./locales/hr.json";
+import id from "./locales/id.json";
+import vi from "./locales/vi.json";
+import ar from "./locales/ar.json";
+import ur from "./locales/ur.json";
+import bn from "./locales/bn.json";
+import zh from "./locales/zh.json";
+import ja from "./locales/ja.json";
+import ko from "./locales/ko.json";
 
 // English is the source, and every other language is translated from it. Add a language here, in LANGUAGES, and as a
 // file in locales/ with the same keys as en.json (locales.test.ts checks).
@@ -21,6 +40,25 @@ export const resources = {
   nl: { translation: nl },
   pl: { translation: pl },
   hi: { translation: hi },
+  pt: { translation: pt },
+  ru: { translation: ru },
+  uk: { translation: uk },
+  tr: { translation: tr },
+  cs: { translation: cs },
+  hu: { translation: hu },
+  ro: { translation: ro },
+  sv: { translation: sv },
+  el: { translation: el },
+  sr: { translation: sr },
+  hr: { translation: hr },
+  id: { translation: id },
+  vi: { translation: vi },
+  ar: { translation: ar },
+  ur: { translation: ur },
+  bn: { translation: bn },
+  zh: { translation: zh },
+  ja: { translation: ja },
+  ko: { translation: ko },
 } as const;
 
 export type Language = keyof typeof resources;
@@ -35,6 +73,25 @@ export const LANGUAGES: Record<Language, string> = {
   nl: "Nederlands",
   pl: "Polski",
   hi: "हिन्दी",
+  pt: "Português",
+  ru: "Русский",
+  uk: "Українська",
+  tr: "Türkçe",
+  cs: "Čeština",
+  hu: "Magyar",
+  ro: "Română",
+  sv: "Svenska",
+  el: "Ελληνικά",
+  sr: "Српски",
+  hr: "Hrvatski",
+  id: "Bahasa Indonesia",
+  vi: "Tiếng Việt",
+  ar: "العربية",
+  ur: "اردو",
+  bn: "বাংলা",
+  zh: "中文（简体）",
+  ja: "日本語",
+  ko: "한국어",
 };
 
 // Where a language picked in the app is kept, which the detector reads first
