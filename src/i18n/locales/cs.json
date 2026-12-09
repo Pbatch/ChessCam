@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Je k dispozici nový obsah. Načíst znovu?"
+  },
+  "home": {
+    "upload": "Nahrát",
+    "uploadDescription": "Převeď šachové video na PGN",
+    "record": "Nahrávat",
+    "recordDescription": "Nahraj partii živě kamerou",
+    "play": "Hrát",
+    "playDescription": "Hraj partii z Lichess na skutečné šachovnici",
+    "broadcast": "Přenos",
+    "broadcastDescription": "Vysílej partii živě na Lichess"
+  },
+  "common": {
+    "language": "Jazyk",
+    "goHome": "Na úvodní stránku",
+    "backHome": "Zpět na úvodní stránku",
+    "setup": "Nastavení",
+    "status": "Stav",
+    "game": "Partie",
+    "gameActions": "Akce partie",
+    "copyPgn": "Kopírovat PGN",
+    "copiedPgn": "PGN zkopírováno",
+    "copyPgnFailed": "PGN nelze zkopírovat",
+    "signInLichess": "Přihlásit přes Lichess",
+    "dismissError": "Zavřít chybu",
+    "noStudies": "Žádné studie nenalezeny",
+    "rotate": "Otoč zařízení na šířku",
+    "loadingModel": "Načítání rozpoznávání šachovnice...",
+    "modelFailed": "ChessCam nemohl načíst model pro rozpoznávání šachovnice. Načti stránku znovu a zkus to ještě jednou.",
+    "modelFailedReason": "ChessCam nemohl načíst model pro rozpoznávání šachovnice ({{reason}}). Načti stránku znovu a zkus to ještě jednou.",
+    "close": "Zavřít"
+  },
+  "account": {
+    "menu": "Účet a nastavení",
+    "signIn": "Přihlásit se",
+    "signOut": "Odhlásit se",
+    "engine": "Hodnocení motoru",
+    "engineNotInPlay": "Nedostupné při hře na Lichess",
+    "help": "Nápověda",
+    "videoGuides": "Videonávody",
+    "pauseToSignOut": "Pro odhlášení pozastav"
+  },
+  "errorPage": {
+    "title": "Něco se pokazilo",
+    "unexpected": "V ChessCam došlo k neočekávané chybě.",
+    "help": "Pokud nepomůže opětovné načtení, mělo by pomoct smazání uložených dat. Tím se také odhlásíš z Lichess.",
+    "reload": "Načíst znovu",
+    "clearData": "Smazat uložená data"
+  },
+  "device": {
+    "select": "Vyber zařízení",
+    "selected": "Zařízení: {{name}}"
+  },
+  "position": {
+    "label": "Pozice: {{option}}",
+    "standard": "Standardní",
+    "detectWhite": "Rozpoznat (na tahu bílý)",
+    "detectBlack": "Rozpoznat (na tahu černý)",
+    "detectFailed": "Výchozí pozici nelze určit",
+    "invalid": "Neplatný FEN:",
+    "set": "Nastavit výchozí FEN",
+    "errors": {
+      "empty": "Šachovnice je prázdná",
+      "kings": "Každá strana musí mít právě jednoho krále",
+      "oppositeCheck": "Strana na tahu dává šach soupeři",
+      "pawnsOnBackrank": "Pěšci na první nebo poslední řadě"
+    }
+  },
+  "board": {
+    "label": "Aktuální pozice: {{pieces}}",
+    "empty": "prázdná šachovnice",
+    "pieceOn": "{{piece}} na {{square}}",
+    "pieces": {
+      "whiteKing": "bílý král",
+      "whiteQueen": "bílá dáma",
+      "whiteRook": "bílá věž",
+      "whiteBishop": "bílý střelec",
+      "whiteKnight": "bílý jezdec",
+      "whitePawn": "bílý pěšec",
+      "blackKing": "černý král",
+      "blackQueen": "černá dáma",
+      "blackRook": "černá věž",
+      "blackBishop": "černý střelec",
+      "blackKnight": "černý jezdec",
+      "blackPawn": "černý pěšec"
+    }
+  },
+  "video": {
+    "choose": "Vybrat video",
+    "chooseTitle": "Vybrat video",
+    "selected": "Video: {{name}}",
+    "remove": "Odebrat video: {{name}}",
+    "playFailed": "Toto video nelze přehrát",
+    "loadFailed": "Toto video nelze načíst",
+    "formatHint": "Použij soubor MP4 (H.264/AAC) nebo WebM podporovaný prohlížečem",
+    "play": "Přehrát (k)",
+    "pause": "Pozastavit (k)",
+    "replay": "Přehrát znovu",
+    "seek": "Posun",
+    "seekValue": "{{time}} z {{duration}}",
+    "resetTracker": "Vrátit sledování na výchozí pozici",
+    "trackerWasReset": "Sledování vráceno",
+    "pgnWasReset": "PGN vráceno na výchozí pozici",
+    "speed": "Rychlost přehrávání",
+    "speedLabel": "Rychlost přehrávání {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Nahrávat",
+    "startDetecting": "Začít rozpoznávat",
+    "startKey": "{{action}} (k)",
+    "pause": "Pozastavit (k)",
+    "rec": "REC",
+    "reset": "Vrátit na výchozí pozici",
+    "wasReset": "Vráceno na výchozí pozici",
+    "detecting": "Rozpoznávání tahů",
+    "fps": "{{fps}} FPS",
+    "unavailable": "Kamera není dostupná",
+    "needsHttps": "Kamera potřebuje zabezpečené (https) připojení",
+    "blocked": "Přístup ke kameře byl zablokován",
+    "allowAccess": "Povol přístup ke kameře v nastavení prohlížeče",
+    "notFound": "Nenalezena žádná kamera",
+    "connectAnother": "Připoj kameru nebo vyber jiné zařízení",
+    "inUse": "Kamera se používá",
+    "closeOthers": "Zavři ostatní aplikace, které kameru používají",
+    "startFailed": "Kameru nelze spustit",
+    "selectGameFirst": "Nejdřív vyber partii",
+    "selectStudyBoardFirst": "Nejdřív vyber studii a šachovnici"
+  },
+  "reset": {
+    "confirmTitle": "Stiskni znovu pro vynulování partie",
+    "confirm": "Vynulovat?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Poslat partii na Lichess",
+    "open": "Otevřít na Lichess",
+    "opened": "Partie otevřena na Lichess",
+    "openFailed": "Partii nelze otevřít na Lichess",
+    "addToStudy": "Přidat do studie",
+    "exported": "Partie exportována do",
+    "exportFailed": "Partii nelze exportovat do studie na Lichess",
+    "signInWarning": "Přihlášením opustíš tuto stránku, takže se partie ztratí. Pokud si ji chceš nechat, nejdřív zkopíruj PGN.",
+    "signInAnyway": "Přesto se přihlásit"
+  },
+  "study": {
+    "select": "Vyber studii",
+    "selected": "Studie: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Vyber šachovnici",
+    "selected": "Šachovnice: {{number}}",
+    "item": "Šachovnice {{number}}"
+  },
+  "play": {
+    "selectGame": "Vyber partii",
+    "selectedGame": "Partie: {{opponent}}",
+    "starting": "Partie začíná",
+    "whiteVs": "Bílý proti {{opponent}}",
+    "blackVs": "Černý proti {{opponent}}",
+    "loadGamesFailed": "Partie z Lichess nelze načíst",
+    "refused": "Lichess odmítl tah {{move}}. Zkontroluj, že šachovnice odpovídá partii na Lichess.",
+    "refusedReason": "Lichess odmítl tah {{move}} ({{reason}}). Zkontroluj, že šachovnice odpovídá partii na Lichess.",
+    "sendFailed": "Tvůj tah nelze poslat na Lichess. {{reason}}",
+    "retrying": "{{message}} Zkouším znovu...",
+    "lostConnection": "Spojení s partií na Lichess se přerušilo. {{reason}}",
+    "reconnecting": "{{message}} Připojuji znovu...",
+    "followFailed": "Partii na Lichess nelze sledovat."
+  },
+  "broadcast": {
+    "updateFailed": "Přenos na Lichess nelze aktualizovat. {{reason}}",
+    "willRetry": "{{message}} Další pokus proběhne při příštím tahu."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Přihlášení do Lichess se nezdařilo. {{reason}}",
+    "needsAccount": "K tomu je potřeba tvůj účet na Lichess.",
+    "playReason": "ChessCam hraje tahy z tvé šachovnice v tvých partiích na Lichess, takže potřebuje tvůj účet na Lichess.",
+    "broadcastReason": "ChessCam vysílá partii z tvé šachovnice do jednoho z tvých přenosů na Lichess, takže potřebuje tvůj účet na Lichess.",
+    "expired": "Tvé přihlášení do Lichess vypršelo. Přihlas se prosím znovu.",
+    "forbidden": "Lichess to nepovolil. Může pomoct nové přihlášení.",
+    "notFound": "Lichess to nenašel.",
+    "rateLimited": "Lichess omezuje požadavky. Zkus to znovu za minutu.",
+    "serverError": "Lichess má potíže. Zkus to za chvíli.",
+    "refusedReason": "Lichess odmítl požadavek: {{reason}}",
+    "refusedStatus": "Lichess odmítl požadavek ({{status}}).",
+    "unreachable": "Lichess je nedostupný. Zkontroluj připojení."
+  },
+  "detection": {
+    "failed": "Rozpoznávání figur selhalo",
+    "stopped": "Rozpoznávání figur se zastavilo. Načti prosím stránku znovu."
+  },
+  "engine": {
+    "failed": "Stockfish v tomto prohlížeči nelze spustit."
+  },
+  "faq": {
+    "title": "Časté dotazy",
+    "sections": {
+      "gettingStarted": "Začínáme",
+      "modes": "Režimy",
+      "detection": "Rozpoznávání",
+      "saving": "Uložení partie",
+      "about": "O ChessCam"
+    },
+    "stand": {
+      "question": "Kde koupím stojan?",
+      "answer": "Stojan koupíš za 12,99 £ na <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Jsou k dispozici videonávody?",
+      "answer": "Ano. Playlist „How to use ChessCam“ na YouTube má krátké video ke každému režimu. Otevři ho přes <b>Videonávody</b> v nabídce vpravo nahoře."
+    },
+    "camera": {
+      "question": "Jak nastavím kameru?",
+      "step1": "Dej telefon nebo kameru na stojan vedle šachovnice, na šířku.",
+      "step2": "Ujisti se, že je stojan stabilní a kamera vidí celou šachovnici.",
+      "step3": "Ujisti se, že nejvyšší figura (král nebo dáma) je stále v záběru, i když stojí na poli nejdál od kamery.",
+      "step4": "ChessCam najde šachovnici sám. Jakmile ji najde, zbytek videa ztmavne.",
+      "step5": "ChessCam oddálí kameru, jak nejvíc to jde. Pro jinou kameru ji vyber v nabídce <b>Zařízení</b>.",
+      "halfZoom": "Sestava se zoomem 0,5x",
+      "halfZoomCaption": "Moje sestava se zoomem 0,5x",
+      "fullZoom": "Sestava se zoomem 1x",
+      "fullZoomCaption": "Moje sestava se zoomem 1x"
+    },
+    "moving": {
+      "question": "Bude aplikace fungovat, když se šachovnice nebo kamera během partie pohne?",
+      "answer": "Ano. Když se šachovnice nebo kamera pohne, ChessCam šachovnici najde znovu. Během hledání se tahy nečtou, takže měj celou šachovnici v záběru."
+    },
+    "power": {
+      "question": "Jak výkonné musí být moje zařízení?",
+      "answer": "Aplikace musí běžet aspoň na 1 FPS. Rychlost se zobrazuje v pravém horním rohu videa."
+    },
+    "record": {
+      "question": "Jak nahrávám?",
+      "step1": "Klepni na <b>Nahrávat</b> na úvodní stránce, nebo jdi rovnou na <record>https://www.chesscam.net/record</record>.",
+      "step2": "Nastav kameru (viz „Jak nastavím kameru?“).",
+      "step3": "Nahrávání spustíš červeným tlačítkem nad videem nebo klávesou <b>K</b>. Dalším stiskem ho pozastavíš.",
+      "reset": "Pro nový začátek stiskni tlačítko s gumou nad videem. Pokud už partie má tahy, stiskni ho ještě jednou pro potvrzení."
+    },
+    "upload": {
+      "question": "Jak nahraju partii?",
+      "step1": "Klepni na <b>Nahrát</b> na úvodní stránce, nebo jdi rovnou na <upload>https://www.chesscam.net/upload</upload>.",
+      "step2": "Klepni na <b>Vybrat video</b> a vyber video partie. Soubory MP4 (H.264/AAC) a WebM fungují ve většině prohlížečů.",
+      "step3": "Rozpoznávání tahů spustíš tlačítkem přehrát nad videem nebo klávesou <b>K</b>.",
+      "speed": "Tlačítko rychlosti nad videem přepíná mezi 1x, 2x a 4x.",
+      "seek": "Videem se posouvej posuvníkem nebo šipkami. Posun video pozastaví, takže můžeš zkontrolovat šachovnici, než budeš pokračovat. Tlačítko s gumou vrátí partii na výchozí pozici.",
+      "eval": "Pruh vedle videa ukazuje hodnocení pozice od Stockfishe. Je zapnutý, když otevřeš Nahrát, a vypnutý, když otevřeš Nahrávat nebo Přenos, protože by ho hráči u šachovnice mohli vidět. Přepni ho přes <b>Hodnocení motoru</b> v nabídce vpravo nahoře. Při hře na Lichess se nikdy nezobrazuje."
+    },
+    "play": {
+      "question": "Jak hraju partii z Lichess na skutečné šachovnici?",
+      "step1": "Začni partii na Lichess.",
+      "step2": "Klepni na <b>Hrát</b> na úvodní stránce, nebo jdi rovnou na <play>https://www.chesscam.net/play</play>. Pokud budeš vyzván, přihlas se přes Lichess.",
+      "step3": "Nastav kameru (viz „Jak nastavím kameru?“).",
+      "step4": "Vyber svou partii v <b>Vyber partii</b>.",
+      "step5": "Rozpoznávání tahů spustíš tlačítkem přehrát nad videem nebo klávesou <b>K</b>.",
+      "moves": "Tahy, které zahraješ na šachovnici, se posílají na Lichess. Tahy soupeře se zobrazují na šachovnici v postranním panelu, abys je mohl zahrát na své šachovnici.",
+      "limits": "Lichess to povoluje jen v rapid, klasických a korespondenčních partiích."
+    },
+    "broadcast": {
+      "question": "Jak vysílám partii na Lichess?",
+      "step1": "Vytvoř přenos na webu Lichess, pokud ještě žádný nemáš.",
+      "step2": "Klepni na <b>Přenos</b> na úvodní stránce, nebo jdi rovnou na <broadcast>https://www.chesscam.net/broadcast</broadcast>. Pokud budeš vyzván, přihlas se přes Lichess.",
+      "step3": "Nastav kameru (viz „Jak nastavím kameru?“).",
+      "step4": "Vyber kolo přenosu v <b>Vyber studii</b>. Zobrazí se jen kola, která můžeš upravovat.",
+      "step5": "Vyber číslo šachovnice, od 1 do 64, v <b>Vyber šachovnici</b>.",
+      "step6": "Vysílání spustíš červeným tlačítkem nad videem nebo klávesou <b>K</b>.",
+      "moves": "Každý tah se pošle do přenosu hned po rozpoznání, spolu s celou dosavadní partií. Pokud odeslání selže kvůli problému s připojením, nahoře na obrazovce se zobrazí chyba a další tah doplní, co chybělo. Do té doby se nic znovu neposílá, takže pokud se nepodaří odeslat poslední tah partie, zkontroluj přenos na Lichess."
+    },
+    "position": {
+      "question": "Můžu začít z vlastní pozice?",
+      "intro": "Ano, při nahrávání nebo nahrání videa. Před začátkem postav pozici na šachovnici a pak vyber možnost v nabídce <b>Pozice</b>:",
+      "standard": "<b>Standardní</b>: běžná výchozí pozice.",
+      "white": "<b>Rozpoznat (na tahu bílý)</b>: přečte pozici z kamery, na tahu je bílý.",
+      "black": "<b>Rozpoznat (na tahu černý)</b>: přečte pozici z kamery, na tahu je černý.",
+      "check": "Po rozpoznání zkontroluj šachovnici v postranním panelu, protože špatně přečtená figura zabrání rozpoznání dalších tahů."
+    },
+    "save": {
+      "question": "Jak uložím partii?",
+      "answer": "Klepni na <b>Kopírovat PGN</b> v postranním panelu a partie se zkopíruje do schránky. Nahrané partie obsahují čas každého tahu, od chvíle, kdy byl zaznamenán, s přesností asi na sekundu. Čas pozastavení se nepočítá."
+    },
+    "export": {
+      "question": "Jak pošlu partii na Lichess?",
+      "intro": "Po nahrání partie klepni na <b>Lichess</b> v postranním panelu, vedle <b>Kopírovat PGN</b>:",
+      "open": "<b>Otevřít na Lichess</b> importuje partii na Lichess a otevře ji v nové kartě. Přihlašovat se nemusíš.",
+      "study": "<b>Přidat do studie</b> uloží partii do jedné z tvých studií na Lichess, pojmenovanou podle aktuálního data a času. Nejdřív se přihlas přes Lichess v nabídce. Pokud se žádné studie nezobrazí, vytvoř nějakou na webu Lichess.",
+      "signIn": "Přihlášením opustíš stránku, takže se rozehraná partie ztratí. Pokud si ji chceš nechat, nejdřív zkopíruj PGN."
+    },
+    "offline": {
+      "question": "Funguje aplikace offline?",
+      "answer": "Jakmile jednou použiješ Nahrávat nebo Nahrát s připojením k internetu, fungují i offline. Hraní, přenos a posílání partií na Lichess vyžadují připojení, ale PGN můžeš zkopírovat vždycky."
+    },
+    "illegal": {
+      "question": "Jak se zachází s nepovolenými tahy?",
+      "answer": "Aplikace nepovolené tahy ignoruje."
+    },
+    "variants": {
+      "question": "Jsou podporované varianty?",
+      "answer": "Zatím ne."
+    },
+    "privacy": {
+      "question": "Zůstanou moje videa soukromá?",
+      "answer": "Ano. Nahraná videa i obraz z kamery se zpracovávají ve tvém zařízení. ChessCam je nikdy nedostane."
+    },
+    "licences": {
+      "question": "Jaké licence se vztahují na model rozpoznávání šachovnice?",
+      "answer": "Model je enkodér MobileNetV4 s vlastním transformerovým dekodérem, zveřejněný na <hf>Hugging Face</hf>. Jeho váhy jsou dostupné pod <license>licencí MIT</license>. Podrobnosti najdeš v <notice>NOTICE</notice>."
+    },
+    "openSource": {
+      "question": "Je ChessCam open source?",
+      "answer": "Ano. Kód je na <github>GitHub</github> pod licencí AGPL-3.0 a model rozpoznávání šachovnice je na <hf>Hugging Face</hf>. Na GitHubu můžeš také hlásit chyby a navrhovat nápady."
+    },
+    "contact": {
+      "question": "Jak se se mnou spojit?",
+      "answer": "Napiš mi na Lichess: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Vždycky rád proberu jakékoli nápady nebo problémy, které máš!"
+    }
+  }
+}

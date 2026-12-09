@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Dostupan je novi sadržaj. Ponovno učitati?"
+  },
+  "home": {
+    "upload": "Prenesi",
+    "uploadDescription": "Pretvori šahovski video u PGN",
+    "record": "Snimi",
+    "recordDescription": "Snimaj partiju uživo kamerom",
+    "play": "Igraj",
+    "playDescription": "Igraj Lichess partiju na pravoj ploči",
+    "broadcast": "Prijenos",
+    "broadcastDescription": "Prenosi partiju uživo na Lichess"
+  },
+  "common": {
+    "language": "Jezik",
+    "goHome": "Idi na početnu",
+    "backHome": "Natrag na početnu",
+    "setup": "Postavke",
+    "status": "Stanje",
+    "game": "Partija",
+    "gameActions": "Radnje s partijom",
+    "copyPgn": "Kopiraj PGN",
+    "copiedPgn": "PGN je kopiran",
+    "copyPgnFailed": "Nije moguće kopirati PGN",
+    "signInLichess": "Prijavi se putem Lichessa",
+    "dismissError": "Zatvori pogrešku",
+    "noStudies": "Nema studija",
+    "rotate": "Okreni uređaj vodoravno",
+    "loadingModel": "Učitavanje prepoznavanja ploče...",
+    "modelFailed": "ChessCam nije mogao učitati model za prepoznavanje ploče. Ponovno učitaj i pokušaj opet.",
+    "modelFailedReason": "ChessCam nije mogao učitati model za prepoznavanje ploče ({{reason}}). Ponovno učitaj i pokušaj opet.",
+    "close": "Zatvori"
+  },
+  "account": {
+    "menu": "Račun i postavke",
+    "signIn": "Prijavi se",
+    "signOut": "Odjavi se",
+    "engine": "Procjena motora",
+    "engineNotInPlay": "Nije dostupno tijekom igre na Lichessu",
+    "help": "Pomoć",
+    "videoGuides": "Video vodiči",
+    "pauseToSignOut": "Pauziraj za odjavu"
+  },
+  "errorPage": {
+    "title": "Nešto je pošlo po zlu",
+    "unexpected": "ChessCam je naišao na neočekivanu pogrešku.",
+    "help": "Ako ponovno učitavanje ne pomogne, brisanje spremljenih podataka trebalo bi pomoći. Time se odjavljuješ i s Lichessa.",
+    "reload": "Ponovno učitaj",
+    "clearData": "Obriši spremljene podatke"
+  },
+  "device": {
+    "select": "Odaberi uređaj",
+    "selected": "Uređaj: {{name}}"
+  },
+  "position": {
+    "label": "Pozicija: {{option}}",
+    "standard": "Standardna",
+    "detectWhite": "Prepoznaj (bijeli na potezu)",
+    "detectBlack": "Prepoznaj (crni na potezu)",
+    "detectFailed": "Nije moguće odrediti početnu poziciju",
+    "invalid": "Neispravan FEN:",
+    "set": "Postavi početni FEN",
+    "errors": {
+      "empty": "Ploča je prazna",
+      "kings": "Svaka strana mora imati točno jednog kralja",
+      "oppositeCheck": "Strana na potezu daje šah protivniku",
+      "pawnsOnBackrank": "Pješaci na prvom ili posljednjem redu"
+    }
+  },
+  "board": {
+    "label": "Trenutna pozicija: {{pieces}}",
+    "empty": "prazna ploča",
+    "pieceOn": "{{piece}} na {{square}}",
+    "pieces": {
+      "whiteKing": "bijeli kralj",
+      "whiteQueen": "bijela dama",
+      "whiteRook": "bijeli top",
+      "whiteBishop": "bijeli lovac",
+      "whiteKnight": "bijeli skakač",
+      "whitePawn": "bijeli pješak",
+      "blackKing": "crni kralj",
+      "blackQueen": "crna dama",
+      "blackRook": "crni top",
+      "blackBishop": "crni lovac",
+      "blackKnight": "crni skakač",
+      "blackPawn": "crni pješak"
+    }
+  },
+  "video": {
+    "choose": "Odaberi video",
+    "chooseTitle": "Odaberi video",
+    "selected": "Video: {{name}}",
+    "remove": "Ukloni video: {{name}}",
+    "playFailed": "Nije moguće pokrenuti ovaj video",
+    "loadFailed": "Nije moguće učitati ovaj video",
+    "formatHint": "Koristi MP4 (H.264/AAC) ili WebM datoteku koju preglednik podržava",
+    "play": "Pokreni (k)",
+    "pause": "Pauza (k)",
+    "replay": "Ponovi",
+    "seek": "Premotavanje",
+    "seekValue": "{{time}} od {{duration}}",
+    "resetTracker": "Vrati praćenje na početnu poziciju",
+    "trackerWasReset": "Praćenje je vraćeno",
+    "pgnWasReset": "PGN je vraćen na početnu poziciju",
+    "speed": "Brzina reprodukcije",
+    "speedLabel": "Brzina reprodukcije {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Snimi",
+    "startDetecting": "Počni prepoznavanje",
+    "startKey": "{{action}} (k)",
+    "pause": "Pauza (k)",
+    "rec": "REC",
+    "reset": "Vrati na početnu poziciju",
+    "wasReset": "Vraćeno na početnu poziciju",
+    "detecting": "Prepoznavanje poteza",
+    "fps": "{{fps}} FPS",
+    "unavailable": "Kamera nije dostupna",
+    "needsHttps": "Kameri je potrebna sigurna (https) veza",
+    "blocked": "Pristup kameri je blokiran",
+    "allowAccess": "Dopusti pristup kameri u postavkama preglednika",
+    "notFound": "Kamera nije pronađena",
+    "connectAnother": "Spoji kameru ili odaberi drugi uređaj",
+    "inUse": "Kamera je u upotrebi",
+    "closeOthers": "Zatvori druge aplikacije koje koriste kameru",
+    "startFailed": "Nije moguće pokrenuti kameru",
+    "selectGameFirst": "Najprije odaberi partiju",
+    "selectStudyBoardFirst": "Najprije odaberi studiju i ploču"
+  },
+  "reset": {
+    "confirmTitle": "Pritisni ponovno za vraćanje partije na početak",
+    "confirm": "Vratiti?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Pošalji partiju na Lichess",
+    "open": "Otvori na Lichessu",
+    "opened": "Partija je otvorena na Lichessu",
+    "openFailed": "Nije moguće otvoriti partiju na Lichessu",
+    "addToStudy": "Dodaj u studiju",
+    "exported": "Partija je izvezena u",
+    "exportFailed": "Nije moguće izvesti partiju u Lichess studiju",
+    "signInWarning": "Prijavom napuštaš ovu stranicu pa će se partija izgubiti. Najprije kopiraj PGN da je sačuvaš.",
+    "signInAnyway": "Ipak se prijavi"
+  },
+  "study": {
+    "select": "Odaberi studiju",
+    "selected": "Studija: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Odaberi ploču",
+    "selected": "Ploča: {{number}}",
+    "item": "Ploča {{number}}"
+  },
+  "play": {
+    "selectGame": "Odaberi partiju",
+    "selectedGame": "Partija: {{opponent}}",
+    "starting": "Partija počinje",
+    "whiteVs": "Bijeli protiv {{opponent}}",
+    "blackVs": "Crni protiv {{opponent}}",
+    "loadGamesFailed": "Nije moguće učitati Lichess partije",
+    "refused": "Lichess je odbio {{move}}. Provjeri odgovara li ploča partiji na Lichessu.",
+    "refusedReason": "Lichess je odbio {{move}} ({{reason}}). Provjeri odgovara li ploča partiji na Lichessu.",
+    "sendFailed": "Nije moguće poslati tvoj potez na Lichess. {{reason}}",
+    "retrying": "{{message}} Ponovni pokušaj...",
+    "lostConnection": "Izgubljena je veza s Lichess partijom. {{reason}}",
+    "reconnecting": "{{message}} Ponovno povezivanje...",
+    "followFailed": "Nije moguće pratiti Lichess partiju."
+  },
+  "broadcast": {
+    "updateFailed": "Nije moguće ažurirati Lichess prijenos. {{reason}}",
+    "willRetry": "{{message}} Pokušat će ponovno na sljedećem potezu."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Prijava na Lichess nije uspjela. {{reason}}",
+    "needsAccount": "Za ovo ti treba Lichess račun.",
+    "playReason": "ChessCam igra poteze koje vučeš na svojoj ploči u tvojim Lichess partijama, pa mu treba tvoj Lichess račun.",
+    "broadcastReason": "ChessCam prenosi partiju s tvoje ploče u jedan od tvojih Lichess prijenosa, pa mu treba tvoj Lichess račun.",
+    "expired": "Tvoja prijava na Lichess je istekla. Prijavi se ponovno.",
+    "forbidden": "Lichess to nije dopustio. Ponovna prijava mogla bi pomoći.",
+    "notFound": "Lichess to nije pronašao.",
+    "rateLimited": "Lichess ograničava zahtjeve. Pokušaj ponovno za minutu.",
+    "serverError": "Lichess ima problema. Pokušaj uskoro ponovno.",
+    "refusedReason": "Lichess je odbio zahtjev: {{reason}}",
+    "refusedStatus": "Lichess je odbio zahtjev ({{status}}).",
+    "unreachable": "Lichess nije dostupan. Provjeri vezu."
+  },
+  "detection": {
+    "failed": "Prepoznavanje figura nije uspjelo",
+    "stopped": "Prepoznavanje figura je zaustavljeno. Ponovno učitaj stranicu."
+  },
+  "engine": {
+    "failed": "Stockfish ne može raditi u ovom pregledniku."
+  },
+  "faq": {
+    "title": "Česta pitanja",
+    "sections": {
+      "gettingStarted": "Prvi koraci",
+      "modes": "Načini rada",
+      "detection": "Prepoznavanje",
+      "saving": "Spremanje partije",
+      "about": "O ChessCamu"
+    },
+    "stand": {
+      "question": "Gdje mogu kupiti stalak?",
+      "answer": "Stalak možeš kupiti za 12,99 £ na <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Postoje li video vodiči?",
+      "answer": "Da. Popis za reprodukciju „How to use ChessCam” na YouTubeu ima kratak video za svaki način rada. Otvori ga putem <b>Video vodiči</b> u izborniku gore desno."
+    },
+    "camera": {
+      "question": "Kako postaviti kameru?",
+      "step1": "Stavi mobitel ili kameru na stalak pokraj ploče, vodoravno.",
+      "step2": "Provjeri je li stalak stabilan i vidi li kamera cijelu ploču.",
+      "step3": "Provjeri je li najviša figura (kralj ili dama) i dalje u kadru kad stoji na polju najudaljenijem od kamere.",
+      "step4": "ChessCam sam pronalazi ploču. Kad je pronađe, ostatak videa se zatamni.",
+      "step5": "ChessCam odzumira kameru koliko god može. Za drugu kameru odaberi je u izborniku <b>Uređaj</b>.",
+      "halfZoom": "Postava sa zumom 0,5x",
+      "halfZoomCaption": "Moja postava sa zumom 0,5x",
+      "fullZoom": "Postava sa zumom 1x",
+      "fullZoomCaption": "Moja postava sa zumom 1x"
+    },
+    "moving": {
+      "question": "Radi li aplikacija ako se ploča ili kamera pomaknu usred partije?",
+      "answer": "Da. Ako se ploča ili kamera pomaknu, ChessCam ponovno pronalazi ploču. Dok traži, potezi se ne čitaju, pa drži cijelu ploču u kadru."
+    },
+    "power": {
+      "question": "Koliko jak mora biti moj uređaj?",
+      "answer": "Aplikacija mora raditi na barem 1 FPS. Brzina je prikazana u gornjem desnom kutu videa."
+    },
+    "record": {
+      "question": "Kako snimati?",
+      "step1": "Dodirni <b>Snimi</b> na početnoj stranici ili idi izravno na <record>https://www.chesscam.net/record</record>.",
+      "step2": "Postavi kameru (vidi „Kako postaviti kameru?”).",
+      "step3": "Pritisni crveni gumb za snimanje iznad videa, ili <b>K</b>, da počneš snimati. Pritisni ponovno za pauzu.",
+      "reset": "Za početak ispočetka pritisni gumb s gumicom iznad videa. Ako partija ima poteze, pritisni ga još jednom za potvrdu."
+    },
+    "upload": {
+      "question": "Kako prenijeti partiju?",
+      "step1": "Dodirni <b>Prenesi</b> na početnoj stranici ili idi izravno na <upload>https://www.chesscam.net/upload</upload>.",
+      "step2": "Dodirni <b>Odaberi video</b> i odaberi video partije. MP4 (H.264/AAC) i WebM datoteke rade u većini preglednika.",
+      "step3": "Pritisni gumb za reprodukciju iznad videa, ili <b>K</b>, da počne prepoznavanje poteza.",
+      "speed": "Gumb za brzinu iznad videa mijenja između 1x, 2x i 4x.",
+      "seek": "Koristi traku za premotavanje ili strelice za skakanje kroz video. Skakanje pauzira video, pa možeš provjeriti ploču prije nego nastaviš. Gumb s gumicom vraća partiju na početnu poziciju.",
+      "eval": "Traka pokraj videa prikazuje Stockfishovu procjenu pozicije. Uključena je kad otvoriš Prenesi, a isključena kad otvoriš Snimi ili Prijenos, jer bi je igrači za pločom mogli vidjeti. Uključi ili isključi je putem <b>Procjena motora</b> u izborniku gore desno. Nikad se ne prikazuje tijekom igre na Lichessu."
+    },
+    "play": {
+      "question": "Kako igrati Lichess partiju na pravoj ploči?",
+      "step1": "Započni partiju na Lichessu.",
+      "step2": "Dodirni <b>Igraj</b> na početnoj stranici ili idi izravno na <play>https://www.chesscam.net/play</play>. Prijavi se putem Lichessa ako se to zatraži.",
+      "step3": "Postavi kameru (vidi „Kako postaviti kameru?”).",
+      "step4": "Odaberi svoju partiju u <b>Odaberi partiju</b>.",
+      "step5": "Pritisni gumb za reprodukciju iznad videa, ili <b>K</b>, da počne prepoznavanje poteza.",
+      "moves": "Potezi koje vučeš na ploči šalju se na Lichess. Protivnikovi potezi prikazuju se na ploči u bočnoj traci, da ih odigraš na svojoj ploči.",
+      "limits": "Lichess to dopušta samo u rapid, klasičnim i dopisnim partijama."
+    },
+    "broadcast": {
+      "question": "Kako prenositi partiju na Lichess?",
+      "step1": "Napravi prijenos na Lichess stranici, ako ga već nemaš.",
+      "step2": "Dodirni <b>Prijenos</b> na početnoj stranici ili idi izravno na <broadcast>https://www.chesscam.net/broadcast</broadcast>. Prijavi se putem Lichessa ako se to zatraži.",
+      "step3": "Postavi kameru (vidi „Kako postaviti kameru?”).",
+      "step4": "Odaberi kolo prijenosa u <b>Odaberi studiju</b>. Prikazuju se samo kola koja možeš uređivati.",
+      "step5": "Odaberi broj ploče, od 1 do 64, u <b>Odaberi ploču</b>.",
+      "step6": "Pritisni crveni gumb za snimanje iznad videa, ili <b>K</b>, da počne prijenos.",
+      "moves": "Svaki potez šalje se u prijenos čim se prepozna, zajedno s cijelom partijom do tog trenutka. Ako slanje ne uspije zbog problema s vezom, na vrhu zaslona pojavi se pogreška, a sljedeći potez nadopuni ono što je propušteno. Do tada se ništa ne šalje ponovno, pa ako posljednji potez partije ne bude poslan, provjeri prijenos na Lichessu."
+    },
+    "position": {
+      "question": "Mogu li početi od vlastite pozicije?",
+      "intro": "Da, pri snimanju ili prijenosu videa. Prije početka postavi poziciju na ploči, a zatim odaberi opciju u izborniku <b>Pozicija</b>:",
+      "standard": "<b>Standardna</b>: uobičajena početna pozicija.",
+      "white": "<b>Prepoznaj (bijeli na potezu)</b>: čita poziciju s kamere, bijeli je na potezu.",
+      "black": "<b>Prepoznaj (crni na potezu)</b>: čita poziciju s kamere, crni je na potezu.",
+      "check": "Nakon prepoznavanja provjeri ploču u bočnoj traci, jer pogrešno pročitana figura sprječava prepoznavanje kasnijih poteza."
+    },
+    "save": {
+      "question": "Kako spremiti partiju?",
+      "answer": "Dodirni <b>Kopiraj PGN</b> u bočnoj traci da kopiraš partiju u međuspremnik. Snimljene partije sadrže vrijeme svakog poteza, od trenutka kad je viđen, s točnošću od otprilike sekunde. Vrijeme pauze se ne računa."
+    },
+    "export": {
+      "question": "Kako poslati partiju na Lichess?",
+      "intro": "Nakon snimanja ili prijenosa partije dodirni <b>Lichess</b> u bočnoj traci, pokraj <b>Kopiraj PGN</b>:",
+      "open": "<b>Otvori na Lichessu</b> uvozi partiju na Lichess i otvara je u novoj kartici. Ne moraš se prijaviti.",
+      "study": "<b>Dodaj u studiju</b> sprema partiju u jednu od tvojih Lichess studija, pod nazivom trenutnog datuma i vremena. Najprije se prijavi putem Lichessa iz izbornika. Ako nema studija, napravi jednu na Lichess stranici.",
+      "signIn": "Prijavom napuštaš stranicu pa se partija u tijeku gubi. Najprije kopiraj PGN da je sačuvaš."
+    },
+    "offline": {
+      "question": "Radi li aplikacija izvan mreže?",
+      "answer": "Kad jednom upotrijebiš Snimi ili Prenesi s internetskom vezom, rade i izvan mreže. Za igru, prijenos i slanje partija na Lichess potrebna je veza, ali PGN uvijek možeš kopirati."
+    },
+    "illegal": {
+      "question": "Što se događa s nedopuštenim potezima?",
+      "answer": "Aplikacija zanemaruje nedopuštene poteze."
+    },
+    "variants": {
+      "question": "Jesu li varijante podržane?",
+      "answer": "Zasad ne."
+    },
+    "privacy": {
+      "question": "Ostaju li moji videozapisi privatni?",
+      "answer": "Da. Preneseni videozapisi i slika s kamere obrađuju se na tvom uređaju. ChessCam ih nikad ne prima."
+    },
+    "licences": {
+      "question": "Koje licence pokrivaju model za prepoznavanje ploče?",
+      "answer": "Model je MobileNetV4 koder s vlastitim transformer dekoderom, objavljen na <hf>Hugging Face</hf>. Njegove težine dostupne su pod <license>MIT licencom</license>. Pojedinosti potraži u <notice>NOTICE</notice>."
+    },
+    "openSource": {
+      "question": "Je li ChessCam otvorenog koda?",
+      "answer": "Da. Kod je na <github>GitHub</github>, pod licencom AGPL-3.0, a model za prepoznavanje ploče na <hf>Hugging Face</hf>. Na GitHubu možeš i prijaviti greške i predložiti ideje."
+    },
+    "contact": {
+      "question": "Kako stupiti u kontakt?",
+      "answer": "Pošalji mi poruku na Lichessu: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Uvijek rado razgovaram o bilo kakvim idejama ili problemima koje imaš!"
+    }
+  }
+}

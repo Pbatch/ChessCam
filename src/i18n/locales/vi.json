@@ -1,0 +1,320 @@
+{
+  "app": {
+    "updateAvailable": "Có nội dung mới. Tải lại?"
+  },
+  "home": {
+    "upload": "Tải lên",
+    "uploadDescription": "Chuyển video cờ vua thành PGN",
+    "record": "Ghi",
+    "recordDescription": "Ghi ván cờ trực tiếp bằng camera",
+    "play": "Chơi",
+    "playDescription": "Chơi ván Lichess trên bàn cờ thật",
+    "broadcast": "Phát sóng",
+    "broadcastDescription": "Phát trực tiếp ván cờ lên Lichess"
+  },
+  "common": {
+    "language": "Ngôn ngữ",
+    "goHome": "Về trang chủ",
+    "backHome": "Quay lại trang chủ",
+    "setup": "Thiết lập",
+    "status": "Trạng thái",
+    "game": "Ván cờ",
+    "gameActions": "Thao tác ván cờ",
+    "copyPgn": "Sao chép PGN",
+    "copiedPgn": "Đã sao chép PGN",
+    "copyPgnFailed": "Không thể sao chép PGN",
+    "signInLichess": "Đăng nhập bằng Lichess",
+    "dismissError": "Đóng lỗi",
+    "noStudies": "Không tìm thấy nghiên cứu",
+    "rotate": "Hãy xoay thiết bị sang ngang",
+    "loadingModel": "Đang tải bộ nhận dạng bàn cờ...",
+    "modelFailed": "ChessCam không thể tải mô hình nhận dạng bàn cờ. Vui lòng tải lại và thử lại.",
+    "modelFailedReason": "ChessCam không thể tải mô hình nhận dạng bàn cờ ({{reason}}). Vui lòng tải lại và thử lại.",
+    "close": "Đóng"
+  },
+  "account": {
+    "menu": "Tài khoản và cài đặt",
+    "signIn": "Đăng nhập",
+    "signOut": "Đăng xuất",
+    "engine": "Đánh giá của engine",
+    "engineNotInPlay": "Không khả dụng khi chơi trên Lichess",
+    "help": "Trợ giúp",
+    "videoGuides": "Video hướng dẫn",
+    "pauseToSignOut": "Tạm dừng để đăng xuất"
+  },
+  "errorPage": {
+    "title": "Đã xảy ra lỗi",
+    "unexpected": "ChessCam gặp lỗi không mong muốn.",
+    "help": "Nếu tải lại không giúp được, hãy xóa dữ liệu đã lưu. Việc này cũng đăng xuất bạn khỏi Lichess.",
+    "reload": "Tải lại",
+    "clearData": "Xóa dữ liệu đã lưu"
+  },
+  "device": {
+    "select": "Chọn thiết bị",
+    "selected": "Thiết bị: {{name}}"
+  },
+  "position": {
+    "label": "Thế cờ: {{option}}",
+    "standard": "Tiêu chuẩn",
+    "detectWhite": "Nhận dạng (Trắng đi)",
+    "detectBlack": "Nhận dạng (Đen đi)",
+    "detectFailed": "Không thể xác định thế cờ ban đầu",
+    "invalid": "FEN không hợp lệ:",
+    "set": "Đặt FEN ban đầu",
+    "errors": {
+      "empty": "Bàn cờ trống",
+      "kings": "Mỗi bên cần đúng một vua",
+      "oppositeCheck": "Bên đến lượt đang chiếu bên kia",
+      "pawnsOnBackrank": "Tốt ở hàng đầu tiên hoặc hàng cuối"
+    }
+  },
+  "board": {
+    "label": "Thế cờ hiện tại: {{pieces}}",
+    "empty": "bàn cờ trống",
+    "pieceOn": "{{piece}} ở {{square}}",
+    "pieces": {
+      "whiteKing": "vua trắng",
+      "whiteQueen": "hậu trắng",
+      "whiteRook": "xe trắng",
+      "whiteBishop": "tượng trắng",
+      "whiteKnight": "mã trắng",
+      "whitePawn": "tốt trắng",
+      "blackKing": "vua đen",
+      "blackQueen": "hậu đen",
+      "blackRook": "xe đen",
+      "blackBishop": "tượng đen",
+      "blackKnight": "mã đen",
+      "blackPawn": "tốt đen"
+    }
+  },
+  "video": {
+    "choose": "Chọn video",
+    "chooseTitle": "Chọn video",
+    "selected": "Video: {{name}}",
+    "remove": "Xóa video: {{name}}",
+    "playFailed": "Không thể phát video này",
+    "loadFailed": "Không thể tải video này",
+    "formatHint": "Dùng tệp MP4 H.264/AAC hoặc WebM mà trình duyệt hỗ trợ",
+    "play": "Phát (k)",
+    "pause": "Tạm dừng (k)",
+    "replay": "Phát lại",
+    "seek": "Tua",
+    "seekValue": "{{time}} / {{duration}}",
+    "resetTracker": "Đặt lại theo dõi về thế cờ ban đầu",
+    "trackerWasReset": "Đã đặt lại theo dõi",
+    "pgnWasReset": "Đã đặt lại PGN về thế cờ ban đầu",
+    "speed": "Tốc độ phát",
+    "speedLabel": "Tốc độ phát {{speed}}x",
+    "speedValue": "{{speed}}x"
+  },
+  "camera": {
+    "record": "Ghi",
+    "startDetecting": "Bắt đầu nhận dạng",
+    "startKey": "{{action}} (k)",
+    "pause": "Tạm dừng (k)",
+    "rec": "REC",
+    "reset": "Đặt lại về thế cờ ban đầu",
+    "wasReset": "Đã đặt lại về thế cờ ban đầu",
+    "detecting": "Đang nhận dạng nước đi",
+    "fps": "{{fps}} FPS",
+    "unavailable": "Camera không khả dụng",
+    "needsHttps": "Camera cần kết nối bảo mật (https)",
+    "blocked": "Quyền truy cập camera đã bị chặn",
+    "allowAccess": "Cho phép truy cập camera trong cài đặt trình duyệt",
+    "notFound": "Không tìm thấy camera",
+    "connectAnother": "Kết nối camera hoặc chọn thiết bị khác",
+    "inUse": "Camera đang được sử dụng",
+    "closeOthers": "Đóng các ứng dụng khác đang dùng camera",
+    "startFailed": "Không thể khởi động camera",
+    "selectGameFirst": "Hãy chọn ván cờ trước",
+    "selectStudyBoardFirst": "Hãy chọn nghiên cứu và bàn trước"
+  },
+  "reset": {
+    "confirmTitle": "Nhấn lần nữa để đặt lại ván cờ",
+    "confirm": "Đặt lại?"
+  },
+  "export": {
+    "button": "Lichess",
+    "title": "Gửi ván cờ lên Lichess",
+    "open": "Mở trên Lichess",
+    "opened": "Đã mở ván cờ trên Lichess",
+    "openFailed": "Không thể mở ván cờ trên Lichess",
+    "addToStudy": "Thêm vào nghiên cứu",
+    "exported": "Đã xuất ván cờ đến",
+    "exportFailed": "Không thể xuất ván cờ vào nghiên cứu Lichess",
+    "signInWarning": "Đăng nhập sẽ rời khỏi trang này, nên ván cờ này sẽ mất. Hãy sao chép PGN trước để giữ lại.",
+    "signInAnyway": "Vẫn đăng nhập"
+  },
+  "study": {
+    "select": "Chọn nghiên cứu",
+    "selected": "Nghiên cứu: {{name}}"
+  },
+  "boardNumber": {
+    "select": "Chọn bàn",
+    "selected": "Bàn: {{number}}",
+    "item": "Bàn {{number}}"
+  },
+  "play": {
+    "selectGame": "Chọn ván cờ",
+    "selectedGame": "Ván cờ: {{opponent}}",
+    "starting": "Đang bắt đầu ván cờ",
+    "whiteVs": "Trắng gặp {{opponent}}",
+    "blackVs": "Đen gặp {{opponent}}",
+    "loadGamesFailed": "Không thể tải ván cờ Lichess",
+    "refused": "Lichess đã từ chối {{move}}. Hãy kiểm tra bàn cờ khớp với ván trên Lichess.",
+    "refusedReason": "Lichess đã từ chối {{move}} ({{reason}}). Hãy kiểm tra bàn cờ khớp với ván trên Lichess.",
+    "sendFailed": "Không thể gửi nước đi của bạn lên Lichess. {{reason}}",
+    "retrying": "{{message}} Đang thử lại...",
+    "lostConnection": "Mất kết nối với ván cờ Lichess. {{reason}}",
+    "reconnecting": "{{message}} Đang kết nối lại...",
+    "followFailed": "Không thể theo dõi ván cờ Lichess."
+  },
+  "broadcast": {
+    "updateFailed": "Không thể cập nhật buổi phát sóng Lichess. {{reason}}",
+    "willRetry": "{{message}} Sẽ thử lại ở nước đi tiếp theo."
+  },
+  "lichess": {
+    "title": "Lichess",
+    "signInFailed": "Không thể đăng nhập Lichess. {{reason}}",
+    "needsAccount": "Việc này cần tài khoản Lichess của bạn.",
+    "playReason": "ChessCam đi các nước bạn đi trên bàn cờ vào ván Lichess của bạn, nên cần tài khoản Lichess của bạn.",
+    "broadcastReason": "ChessCam phát ván cờ trên bàn của bạn lên một buổi phát sóng Lichess của bạn, nên cần tài khoản Lichess của bạn.",
+    "expired": "Phiên đăng nhập Lichess đã hết hạn. Vui lòng đăng nhập lại.",
+    "forbidden": "Lichess không cho phép việc này. Đăng nhập lại có thể giúp ích.",
+    "notFound": "Lichess không tìm thấy mục này.",
+    "rateLimited": "Lichess đang giới hạn yêu cầu. Thử lại sau một phút.",
+    "serverError": "Lichess đang gặp sự cố. Thử lại sau ít phút.",
+    "refusedReason": "Lichess đã từ chối yêu cầu: {{reason}}",
+    "refusedStatus": "Lichess đã từ chối yêu cầu ({{status}}).",
+    "unreachable": "Không thể kết nối tới Lichess. Hãy kiểm tra kết nối."
+  },
+  "detection": {
+    "failed": "Nhận dạng quân cờ thất bại",
+    "stopped": "Nhận dạng quân cờ đã dừng. Vui lòng tải lại trang."
+  },
+  "engine": {
+    "failed": "Không thể chạy Stockfish trong trình duyệt này."
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "sections": {
+      "gettingStarted": "Bắt đầu",
+      "modes": "Chế độ",
+      "detection": "Nhận dạng",
+      "saving": "Lưu ván cờ",
+      "about": "Về ChessCam"
+    },
+    "stand": {
+      "question": "Tôi có thể mua giá đỡ ở đâu?",
+      "answer": "Bạn có thể mua giá đỡ với giá £12,99 tại <stand>https://www.amazon.co.uk/dp/B07NVBXYPJ</stand>."
+    },
+    "videos": {
+      "question": "Có video hướng dẫn không?",
+      "answer": "Có. Danh sách phát \"How to use ChessCam\" trên YouTube có một video ngắn cho mỗi chế độ. Mở nó bằng <b>Video hướng dẫn</b> trong menu ở góc trên bên phải."
+    },
+    "camera": {
+      "question": "Tôi đặt camera thế nào?",
+      "step1": "Đặt điện thoại hoặc camera lên giá đỡ ở bên cạnh bàn cờ, theo chiều ngang.",
+      "step2": "Đảm bảo giá đỡ chắc chắn và camera nhìn thấy toàn bộ bàn cờ.",
+      "step3": "Đảm bảo quân cao nhất (vua hoặc hậu) vẫn nằm trong khung hình khi đặt ở ô xa camera nhất.",
+      "step4": "ChessCam tự tìm bàn cờ. Khi đã tìm thấy, phần còn lại của video sẽ bị làm tối.",
+      "step5": "ChessCam thu nhỏ camera hết mức có thể. Để dùng camera khác, hãy chọn trong menu <b>Thiết bị</b>.",
+      "halfZoom": "Cách đặt với zoom 0,5x",
+      "halfZoomCaption": "Cách tôi đặt với zoom 0,5x",
+      "fullZoom": "Cách đặt với zoom 1x",
+      "fullZoomCaption": "Cách tôi đặt với zoom 1x"
+    },
+    "moving": {
+      "question": "Ứng dụng có hoạt động nếu bàn cờ hoặc camera bị xê dịch giữa ván không?",
+      "answer": "Có. Nếu bàn cờ hoặc camera di chuyển, ChessCam sẽ tìm lại bàn cờ. Trong lúc tìm, nước đi không được đọc, vì vậy hãy giữ toàn bộ bàn cờ trong khung hình."
+    },
+    "power": {
+      "question": "Thiết bị của tôi cần mạnh đến mức nào?",
+      "answer": "Ứng dụng cần chạy ít nhất 1 FPS. Tốc độ được hiển thị ở góc trên bên phải video."
+    },
+    "record": {
+      "question": "Tôi ghi ván cờ thế nào?",
+      "step1": "Nhấn <b>Ghi</b> trên trang chủ, hoặc vào thẳng <record>https://www.chesscam.net/record</record>.",
+      "step2": "Đặt camera (xem \"Tôi đặt camera thế nào?\").",
+      "step3": "Nhấn nút ghi màu đỏ trên video, hoặc nhấn <b>K</b>, để bắt đầu ghi. Nhấn lần nữa để tạm dừng.",
+      "reset": "Để bắt đầu lại từ đầu, nhấn nút cục tẩy trên video. Nếu ván cờ đã có nước đi, nhấn lần thứ hai để xác nhận."
+    },
+    "upload": {
+      "question": "Tôi tải ván cờ lên thế nào?",
+      "step1": "Nhấn <b>Tải lên</b> trên trang chủ, hoặc vào thẳng <upload>https://www.chesscam.net/upload</upload>.",
+      "step2": "Nhấn <b>Chọn video</b> và chọn video ván cờ. Tệp MP4 (H.264/AAC) và WebM hoạt động trên hầu hết trình duyệt.",
+      "step3": "Nhấn nút phát trên video, hoặc nhấn <b>K</b>, để bắt đầu nhận dạng nước đi.",
+      "speed": "Nút tốc độ trên video chuyển giữa 1x, 2x và 4x.",
+      "seek": "Dùng thanh tua hoặc phím mũi tên để tua video. Tua sẽ tạm dừng video, để bạn kiểm tra bàn cờ trước khi tiếp tục. Nút cục tẩy đặt lại ván cờ về thế cờ ban đầu.",
+      "eval": "Thanh bên cạnh video hiển thị đánh giá thế cờ của Stockfish. Nó bật khi bạn mở Tải lên, và tắt khi bạn mở Ghi hoặc Phát sóng, vì người chơi tại bàn có thể nhìn thấy. Bật tắt nó bằng <b>Đánh giá của engine</b> trong menu ở góc trên bên phải. Nó không bao giờ hiện khi chơi trên Lichess."
+    },
+    "play": {
+      "question": "Tôi chơi ván Lichess trên bàn cờ thật thế nào?",
+      "step1": "Bắt đầu một ván trên Lichess.",
+      "step2": "Nhấn <b>Chơi</b> trên trang chủ, hoặc vào thẳng <play>https://www.chesscam.net/play</play>. Đăng nhập bằng Lichess nếu được yêu cầu.",
+      "step3": "Đặt camera (xem \"Tôi đặt camera thế nào?\").",
+      "step4": "Chọn ván của bạn trong <b>Chọn ván cờ</b>.",
+      "step5": "Nhấn nút phát trên video, hoặc nhấn <b>K</b>, để bắt đầu nhận dạng nước đi.",
+      "moves": "Các nước bạn đi trên bàn cờ được gửi lên Lichess. Nước đi của đối thủ hiện trên bàn cờ ở thanh bên, để bạn đi lại trên bàn cờ của mình.",
+      "limits": "Lichess chỉ cho phép điều này với ván Cờ nhanh, Cờ tiêu chuẩn và Cờ thư."
+    },
+    "broadcast": {
+      "question": "Tôi phát sóng ván cờ lên Lichess thế nào?",
+      "step1": "Tạo một buổi phát sóng trên trang Lichess, nếu bạn chưa có.",
+      "step2": "Nhấn <b>Phát sóng</b> trên trang chủ, hoặc vào thẳng <broadcast>https://www.chesscam.net/broadcast</broadcast>. Đăng nhập bằng Lichess nếu được yêu cầu.",
+      "step3": "Đặt camera (xem \"Tôi đặt camera thế nào?\").",
+      "step4": "Chọn vòng phát sóng trong <b>Chọn nghiên cứu</b>. Chỉ những vòng bạn có thể chỉnh sửa mới được liệt kê.",
+      "step5": "Chọn số bàn, từ 1 đến 64, trong <b>Chọn bàn</b>.",
+      "step6": "Nhấn nút ghi màu đỏ trên video, hoặc nhấn <b>K</b>, để bắt đầu phát sóng.",
+      "moves": "Mỗi nước đi được gửi tới buổi phát sóng ngay khi được nhận dạng, kèm toàn bộ ván cờ tới lúc đó. Nếu gửi thất bại do lỗi kết nối, một lỗi hiện ở đầu màn hình, và nước đi tiếp theo sẽ bù phần bị thiếu. Không có gì được gửi lại cho tới lúc đó, nên nếu nước đi cuối cùng của ván không gửi được, hãy kiểm tra buổi phát sóng trên Lichess."
+    },
+    "position": {
+      "question": "Tôi có thể bắt đầu từ một thế cờ tùy chọn không?",
+      "intro": "Có, khi ghi hoặc tải lên. Trước khi bắt đầu, hãy xếp thế cờ trên bàn, rồi chọn một tùy chọn trong menu <b>Thế cờ</b>:",
+      "standard": "<b>Tiêu chuẩn</b>: thế cờ ban đầu thông thường.",
+      "white": "<b>Nhận dạng (Trắng đi)</b>: đọc thế cờ từ camera, Trắng đi trước.",
+      "black": "<b>Nhận dạng (Đen đi)</b>: đọc thế cờ từ camera, Đen đi trước.",
+      "check": "Hãy kiểm tra bàn cờ ở thanh bên sau khi nhận dạng, vì một quân bị đọc sai sẽ khiến các nước sau không được nhận ra."
+    },
+    "save": {
+      "question": "Tôi lưu ván cờ thế nào?",
+      "answer": "Nhấn <b>Sao chép PGN</b> ở thanh bên để sao chép ván cờ vào bộ nhớ tạm. Ván được ghi có kèm thời gian của mỗi nước, tính từ lúc nó được nhìn thấy, chính xác tới khoảng một giây. Thời gian tạm dừng không được tính."
+    },
+    "export": {
+      "question": "Tôi gửi ván cờ lên Lichess thế nào?",
+      "intro": "Sau khi ghi hoặc tải lên ván cờ, nhấn <b>Lichess</b> ở thanh bên, cạnh <b>Sao chép PGN</b>:",
+      "open": "<b>Mở trên Lichess</b> nhập ván cờ vào Lichess và mở trong thẻ mới. Bạn không cần đăng nhập.",
+      "study": "<b>Thêm vào nghiên cứu</b> lưu ván cờ vào một nghiên cứu Lichess của bạn, đặt tên theo ngày giờ hiện tại. Hãy đăng nhập bằng Lichess từ menu trước. Nếu không có nghiên cứu nào, hãy tạo một cái trên trang Lichess.",
+      "signIn": "Đăng nhập sẽ rời khỏi trang, nên ván cờ đang diễn ra sẽ mất. Hãy sao chép PGN trước để giữ lại."
+    },
+    "offline": {
+      "question": "Ứng dụng có hoạt động ngoại tuyến không?",
+      "answer": "Sau khi bạn đã dùng Ghi hoặc Tải lên khi có internet, chúng cũng hoạt động ngoại tuyến. Chơi, phát sóng và gửi ván cờ lên Lichess cần kết nối, nhưng bạn vẫn có thể sao chép PGN."
+    },
+    "illegal": {
+      "question": "Nước đi không hợp lệ được xử lý thế nào?",
+      "answer": "Ứng dụng bỏ qua các nước đi không hợp lệ."
+    },
+    "variants": {
+      "question": "Có hỗ trợ biến thể không?",
+      "answer": "Hiện tại thì chưa."
+    },
+    "privacy": {
+      "question": "Video của tôi có được giữ riêng tư không?",
+      "answer": "Có. Video tải lên và hình ảnh camera được xử lý trên thiết bị của bạn. ChessCam không bao giờ nhận chúng."
+    },
+    "licences": {
+      "question": "Mô hình nhận dạng bàn cờ dùng giấy phép nào?",
+      "answer": "Mô hình là một bộ mã hóa MobileNetV4 với bộ giải mã transformer tùy chỉnh, được công bố trên <hf>Hugging Face</hf>. Trọng số của nó được cung cấp theo <license>giấy phép MIT</license>. Xem <notice>NOTICE</notice> để biết chi tiết."
+    },
+    "openSource": {
+      "question": "ChessCam có mã nguồn mở không?",
+      "answer": "Có. Mã nguồn ở trên <github>GitHub</github>, theo giấy phép AGPL-3.0, và mô hình nhận dạng bàn cờ ở trên <hf>Hugging Face</hf>. Bạn cũng có thể báo lỗi và đề xuất ý tưởng trên GitHub."
+    },
+    "contact": {
+      "question": "Làm sao để liên hệ với tôi?",
+      "answer": "Nhắn tin cho tôi trên Lichess: <lichess>https://lichess.org/@/BlindfoldBlunderer</lichess>",
+      "happy": "Tôi luôn sẵn lòng trò chuyện về mọi ý tưởng hay vấn đề bạn gặp phải!"
+    }
+  }
+}
